@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-11-28T17:27:15.973Z",
+  "generated_at": "2026-11-29T01:46:45.418Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-11-29T01:46:36.355Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-11-28T17:27:06.144Z",
+      "published_at": "2026-11-29T01:46:36.355Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -25,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-11-28T17:27:06.144Z",
+      "published_at": "2026-11-29T01:46:36.355Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,95 @@
       "priority_score": 60
     },
     {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-11-28T17:27:06.143Z",
-      "summary": "",
+      "id": "item_5bbea02201d60ff8",
+      "title": "一億総“標的”時代　Googleアカウントを「高度な保護」で死守する",
+      "url": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-29T00:30:00.000Z",
+      "summary": "膨大な規模の個人情報の漏えいが相次いでおり、多くの国民がフィッシング詐欺などの攻撃に晒される危険性が出てきています。攻撃者はAIを駆使しているとされ、その手法や表現も進化していて、例えば「不審なメールには気をつける」といった“人間の注意力”に頼る行動は、早晩限界が来ると専門家から警鐘が鳴らされています。",
       "starred": false,
-      "category": "admin",
+      "category": "security",
       "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル"
       ],
-      "priority_score": 60
+      "priority_score": 50
+    },
+    {
+      "id": "item_5a2e8aa197c4db9b",
+      "title": "JR新宿・秋葉原駅、山手線の発車メロディが「ヨドバシカメラの歌」に",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160222.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-28T23:45:00.000Z",
+      "summary": "11月28日の始発から、JR新宿駅とJR秋葉原駅の山手線ホームの発車メロディとして、ヨドバシカメラのCMソングが放送開始した。また、12月上旬から順次、JR新宿駅のホーム駅名標に「ヨドバシカメラ 新宿西口駅前」が追加される。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c30c7f41bb81e7aa",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-11-28T23:00:00.000Z",
+      "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7d3b260790802bcd",
+      "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-11-28T23:00:00.000Z",
+      "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "校務DX",
+        "GIGA",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_3257dde180aae690",
+      "title": "アカウントと端末を守る　1Passwordが44％オフ、ノートン30％オフ【Amazonブラックフライデー】",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160112.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-28T23:00:00.000Z",
+      "summary": "Amazonは、11月30日～12月7日に「Amazon ブラックフライデー」を開催します。これに先立ち、11月27日から先行セールが始まっています。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_d67dc5b5b68d67e7",
@@ -490,22 +581,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_920e15b26d5437a2",
-      "title": "「ららアリーナ名古屋」建設現場を見た 「イベント×ららぽ」で名古屋飛ばし解消へ",
-      "url": "https://www.watch.impress.co.jp/docs/news/2159792.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T02:17:11.000Z",
-      "summary": "音楽ライブの“名古屋飛ばし”解消へ!! ……1万人規模を収容できる「ららアリーナ名古屋」(LaLa arena NAGOYA 名古屋市港区金川町101番22)が、2028年1月の開業を目指して建設中だ。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_58b028b7cb78a2e5",
       "title": "iFLYTEKのAI電子ノートやボイスレコーダーが安い！ Amazonブラックフライデー　手書き入力や音声文字起こしもできる10.65インチ電子ノートが7万8800円から",
       "url": "https://internet.watch.impress.co.jp/docs/shopping/2159817.html",
@@ -534,22 +609,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e236386ff3832113",
-      "title": "レジなし「Lawson Go」、中国・四国地区初出店　県立広島病院",
-      "url": "https://www.watch.impress.co.jp/docs/news/2159678.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T01:56:46.000Z",
-      "summary": "ローソンは、商品を手に取って店を出ると自動で決済される「Lawson Go 県立広島病院店」を12月1日にオープンする。病院職員専用で、24時間営業。中国・四国地区への「Lawson Go」出店は初となる。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
@@ -944,22 +1003,6 @@
         "AI活用"
       ],
       "priority_score": 60
-    },
-    {
-      "id": "item_51b080894fd37044",
-      "title": "「言語の壁を挑戦の壁にしない」DeepLが描く翻訳の未来",
-      "url": "https://www.watch.impress.co.jp/docs/news/2159722.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "summary": "DeepLは26日、年次イベント「Unmute Tokyo 26」を開催した。イベントでは、DeepL 創業者兼CEOのヤレック・クテロフスキー氏や、同社 アジア太平洋統括社長の高山清光氏などが登壇。同社の事業戦略や最新技術・サービスなどについて説明した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
     },
     {
       "id": "item_ab85de1648151169",
@@ -1431,42 +1474,6 @@
         "AI",
         "LLM",
         "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_21b6323432dde8da",
-      "title": "国内造船業再生の鍵はフィジカルAI、デジタルシップヤード開発の現状を知る",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/26/news018.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-25T23:00:00.000Z",
-      "summary": "政府策定の「造船業再生ロードマップ」では、AIとロボット技術を組み合わせたフィジカルAIによる建造工程の自動化が求められている。「造船業界におけるAI・ロボティクス普及に向けたシンポジウム」では、ジャパン マリンユナイテッドや川崎重工業、ソフトバンクロボティクス、日立の取り組みが紹介された。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_6acd3f245ac7dde6",
-      "title": "管理職の約7割が黙認するシャドーAIの現実　「相談すると禁止されそう」「承認が遅い」",
-      "url": "https://kn.itmedia.co.jp/kn/article/2611/26/2000003428/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-25T22:00:00.000Z",
-      "summary": "企業が安全なAI環境を整備する一方で、現場では非公式なツールの利用がまん延している。ルールの順守よりも業務スピードを優先せざるを得ない現場のジレンマと、IT統制の限界が調査で浮き彫りになった。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "教材",
-        "ツール"
       ],
       "priority_score": 50
     },
