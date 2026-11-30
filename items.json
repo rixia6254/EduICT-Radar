@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-11-30T13:07:42.219Z",
+  "generated_at": "2026-11-30T22:15:30.471Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-11-30T22:15:20.794Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-11-30T13:07:32.653Z",
+      "published_at": "2026-11-30T22:15:20.794Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -25,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-11-30T13:07:32.653Z",
+      "published_at": "2026-11-30T22:15:20.794Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,73 @@
       "priority_score": 60
     },
     {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-11-30T13:07:32.652Z",
-      "summary": "",
+      "id": "item_0176febbc02c50eb",
+      "title": "米ニューヨーク・タイムズ紙、Photoshop最新版を利用しないよう関係者に通達。その理由は？ やじうまWatchの記事に注目が集まる【アクセスランキング】",
+      "url": "https://internet.watch.impress.co.jp/docs/news/ranking/2160323.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T21:55:00.000Z",
+      "summary": "前週に閲覧数の多かった記事を、カテゴリーごとに上位5位までレポートします。",
       "starred": false,
-      "category": "admin",
+      "category": "tech",
       "tags": [
-        "行政",
-        "文科省",
-        "制度",
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_abef87b75168964b",
+      "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-11-30T21:45:54.000Z",
+      "summary": "Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで明らかにした。セキュリティやアライメント強化のための自主措置で、連邦レベルのAI規制5原則も提案。公開は同社の暗号解読に関するうわさが広がる最中だった。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "セキュリティ",
+        "情報モラル",
         "教育ニュース"
       ],
-      "priority_score": 60
+      "priority_score": 50
+    },
+    {
+      "id": "item_e3cea78d4a5f2d0d",
+      "title": "バッファロー、10GbE×2ポートを標準搭載した法人向けNAS「TeraStation WS6010」シリーズ発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2159979.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T21:05:00.000Z",
+      "summary": "株式会社バッファローは、「Windows Server IoT 2025 for Storage」を搭載し、10GbE×2ポートとDDR5 8GBメモリを標準搭載した法人向けNAS「TeraStation WS6010」シリーズの4ドライブラックマウントモデルを12月中旬より順次発売する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_9fef59ec69c6fce8",
+      "title": "Scale-up Network（6）「UALoE」とは何か？　その意外な出自と、Helios発表を急いたAMDの事情【ネット新技術】",
+      "url": "https://internet.watch.impress.co.jp/docs/column/nettech/2156777.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T21:00:00.000Z",
+      "summary": "前回はUALinkの概要を紹介したが、ここで触れていなかったのがUALoEである。UALoEは「UALink over Ethernet」であるが、実はこの規格は、UALink Consortiumで策定されているものではない。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_f2ceed9c6fb575ba",
@@ -118,6 +187,22 @@
       "tags": [
         "テクノロジー",
         "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_e5d8305e06d8829b",
+      "title": "「TDXラジオ」Teacher’s ［Shift］File.295  つくば市立みどりの学園義務教育学校 中村 めぐみ 先生（前編）を公開",
+      "url": "https://ict-enews.net/2026/11/30tdxradio-9/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-11-30T10:00:15.000Z",
+      "summary": "TDXラジオは30日、教育ICTを活用した「新しい学び」と「先生の働き方改革」を応援するTeacher’s ［Shift］ File.295「つくば市立みどりの学園義務教育学校 中 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
       ],
       "priority_score": 50
     },
@@ -857,22 +942,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_e18b4e096d0d117a",
-      "title": "ケアネット、医学生向けLINEサービス「ケアネット医師国試」提供開始",
-      "url": "https://ict-enews.net/2026/11/30carenet/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-11-30T01:15:58.000Z",
-      "summary": "ケアネットは、医学生の医師国家試験合格を支援するLINEサービス「ケアネット医師国試」の提供を11月12日から開始した。 「CareNet.com」の会員登録をしなくても無料で利用 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_b127433010e74ee2",
       "title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
@@ -1290,56 +1359,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_00a768f641164ce6",
-      "title": "Amazonブラックフライデーでセールじゃないけどお買い得!!　SwitchBot ロックUltra Maxが爆速すぎて、あの「開けようとしたらまだ解錠しきってなかった」が解決 期間限定の15％分のポイントにさらにブラックフライデーでポイントアップ【テレワークグッズ・ミニレビュー 第173回】",
-      "url": "https://internet.watch.impress.co.jp/docs/column/teleworkgoods/2159899.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-27T08:06:00.000Z",
-      "summary": "SwitchBotからスマートロックの最新モデル「ロックUltra Max」が登場した。一般にはまだ予約中の段階だが一足先に送ってもらい使ってみたところ、結論から言って、メチャスゴい!! 先代の「ロックUltra」と比べて、見た目もほとんど同じだからマイナーチェンジレベルかと思っていたが、筆者の予想の3倍スゴかった。しかも期間限定の15％ポイントバックとAmazonブラックフライデーのポイントアッ…",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_52cc0e7d672b4056",
-      "title": "「Microsoft Office」「Microsoft 365」がお買い得！Amazonブラックフライデー　買い切りの「Microsoft Office Home ＆ Business 2024」が3万5623円",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2159843.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-27T03:30:00.000Z",
-      "summary": "Amazon.co.jpでは11月30日から期間限定のビッグセール「ブラックフライデー」を開催。それに先駆けて27日より先行セールを開始している。",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "校務DX",
-        "GIGA"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_cece1ec33003085f",
-      "title": "X、ペアレンタルコントロール機能の導入を決定。しかし保護者であるユーザーの反応は冷ややか？【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2159856.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-27T03:00:36.000Z",
-      "summary": "Xにペアレンタルコントロール機能が導入されることが明らかになった。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_5467237fac415e6b",
       "title": "AIリスク監査の実施、わずか5.7％　内部監査が追い付かない「もう一つのリスク」とは？",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
@@ -1441,26 +1460,6 @@
         "生成AI",
         "AI",
         "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_eea9ca31104cd06d",
-      "title": "「Gemini 4 Neon」が実際の標高データからスキーシミュレーターを開発――Google公式が勧める利用例まとめ",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003494/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-26T09:00:00.000Z",
-      "summary": "Googleが新発表したAIモデル「Gemini 4 Neon」について、公式ブログで披露されたデモや日常での活用場面をまとめて紹介する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用",
-        "教材",
-        "ツール"
       ],
       "priority_score": 50
     },
