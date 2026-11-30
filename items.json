@@ -1,14 +1,31 @@
 {
-  "generated_at": "2026-11-30T02:21:14.452Z",
+  "generated_at": "2026-11-30T13:07:42.219Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_bd1951ae70f98dac",
+      "title": "サイトマップはこちら",
+      "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-11-30T13:07:32.653Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度"
+      ],
+      "priority_score": 50
+    },
     {
       "id": "item_5a2c7864b68dcd43",
       "title": "過去の文部科学省ホームページ（※国立国会図書館ホームページへリンク）",
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-11-30T02:21:04.365Z",
+      "published_at": "2026-11-30T13:07:32.653Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +43,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-11-30T02:21:04.364Z",
+      "published_at": "2026-11-30T13:07:32.652Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -39,19 +56,418 @@
       "priority_score": 60
     },
     {
-      "id": "item_bd1951ae70f98dac",
-      "title": "サイトマップはこちら",
-      "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-11-30T02:21:04.364Z",
-      "summary": "",
+      "id": "item_f2ceed9c6fb575ba",
+      "title": "渋谷区役所の隣に34階タワーマンション　小学校と一体で再開発",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160607.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T12:26:40.000Z",
+      "summary": "東京 渋谷の渋谷区役所に隣接した小学校とタワーマンションなどの一体整備がスタートする。東京渋谷区で計画を進めている「公園通り西地区第一種市街地再開発事業」が、11月27日に東京都知事より権利変換計画の認可を受けた。再開発組合に特定業務代行者/参加組合員として参画している東急不動産が発表し、2032年度の完成を目指す。",
       "starred": false,
-      "category": "admin",
+      "category": "edu_news",
       "tags": [
-        "行政",
-        "文科省",
-        "制度"
+        "テクノロジー",
+        "デジタル",
+        "教育ニュース"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_47aecd5298653271",
+      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開　人間は「人にしかできない作業を全力で」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-11-30T12:07:52.000Z",
+      "summary": "ハンバーグチェーン「びっくりドンキー」の公式Xアカウントは、ロボットが人間の代わりに調理する「ハンバーグロボットシステム」の実機映像を公開した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_042e510f8eb3f32c",
+      "title": "スズキ、自律走行ロボの“足”を提供する新事業「ミトラ」",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160616.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T11:01:14.000Z",
+      "summary": "スズキは、さまざまな現場で自律走行ロボットなどの“足”になるという多目的電動台車「MITRA(ミトラ)」の出荷を2027年2月より開始する。スズキの新事業で、2028年度までの2年間は段階的に、2029年度からは本格的に展開する計画。2030年度に年間売上収益50億円、2040年度にはスズキの既存事業に並ぶ柱へと成長させることを目指す。海外ではインドでも展開を検討する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_0b090c9ac569e3c4",
+      "title": "日清どん兵衛、「飲む出汁缶」「おあげ風アイス」誕生",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160620.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T10:37:04.000Z",
+      "summary": "日清食品は、「日清の飲むどん兵衛 出汁缶」を12月2日、「日清のどん兵衛 おあげ風アイス」を12月8日に、全国のセブン-イレブンで数量限定で発売する。価格は、出汁缶が158円、おあげ風アイスが228円(ともに税別)。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_0b0773d0cf0f2b4b",
+      "title": "GREEN×EXPO、イベントカレンダー公開　昼とは異なる感動を届ける夜の演出",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160596.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T09:54:12.000Z",
+      "summary": "GREEN×EXPO協会(2027年国際園芸博覧会協会)は、会期中に実施するイベントを紹介する「GREEN×EXPO 2027 イベントカレンダー」を初公開した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_29a4465616fb87e6",
+      "title": "新船橋駅西側に大規模マンション「船橋山手レジデンス」　総戸数1226戸",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160564.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T09:16:46.000Z",
+      "summary": "野村不動産、住友不動産、総合地所は11月30日、東武アーバンパークライン「新船橋」駅西側で開発を進める、総戸数1,226戸の分譲マンション「船橋山手レジデンス」を発表し、マンションギャラリーでの案内を開始した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_21819e65588a407f",
+      "title": "IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2160549.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T07:44:47.000Z",
+      "summary": "株式会社インターネットイニシアティブ（IIJ）は11月30日、一部のISP・ケーブルテレビ事業者に提供する「ISP向けMailSaaSソリューション」のサーバー1台が第三者による不正アクセスを受けたと発表した。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_f240582fb980e63c",
+      "title": "au、ネトフリ・Apple Musicのセットプラン値上げ　ネトフリ単体も",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160482.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T06:48:11.000Z",
+      "summary": "KDDIと沖縄セルラーは、NetflixおよびApple Musicの料金改定に伴い、2027年6月1日から、各サービスがセットになったau料金プランの月額料金やサービス内容を改定する。au/UQ mobileから個別に加入するNetflixについても、同日から月額料金を改定する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_0d4c4fe6317afc0d",
+      "title": "「ゴールドブレンド」などネスカフェのインスタントコーヒーがAmazonブラックフライデーで安い！　定番「ゴールドブレンド」瓶入り115gは1020円から",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2160287.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T06:30:00.000Z",
+      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、ネスカフェストアでは同ブランドのインスタントコーヒーなどがセール対象となっている。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_3a197c6f2d8b245a",
+      "title": "日本企業のAIエージェント活用、なぜ部分最適で止まるのか？　ServiceNow Japan社長に聞いた",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-11-30T05:55:00.000Z",
+      "summary": "AIエージェントの活用は広がり始めたが、日本企業ではサイロ化した業務やシステムが壁となり、部分最適にとどまる懸念がある。全体最適に広げ、ROIを出すための勘所はどこにあるのか。ServiceNow Japan社長に聞いた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_394a0e37cfb4f832",
+      "title": "JR6社、長距離の磁気切符を2031年春廃止 「QRきっぷ」へ移行",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160492.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T05:50:08.000Z",
+      "summary": "JR 6社は、2031年春を目途に駅の窓口や指定席券売機等で発売している磁気きっぷの乗車券をQRコードを使用した乗車券に切り替える。JR北海道、JR東日本、JR東海、JR西日本、JR四国、JR九州の6社で取り組む。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_2d165396b4ac5574",
+      "title": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160456.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T04:50:09.000Z",
+      "summary": "Googleは29日(米国時間)、コーディングエージェント「Google Antigravity」の利用で、Googleアカウントが「停止・無効化(BAN)」されることはないとの声明を発表した。あわせて、誤検知による停止については、改善に取り組む姿勢を示した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6edf83691dbf7069",
+      "title": "【先着10名100円】共通テストの科目、保護者が知っておくこと｜7教科21科目・「情報Ⅰ」・国公立と私立の使い方のちがい・試験時間と2日間の時間割（高1・高2の保護者へ）",
+      "url": "https://note.com/shiboko_real/n/nb5f2f9366c6e",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-11-30T04:31:28.000Z",
+      "summary": "※ この記事は、高1・高2のお子さんがいる保護者の方に向けて書いています。途中の会話は、よくある場面をもとにした例です（特定のご家庭の話ではありません）。 ※ 科目・試験時間・配点は、大学入試センターが公表している2027年1月の試験（令和9年度）と、2028年1月の試験（令和10年度）の「出題教科・科目の出題方法等」で確かめたものです。大学がどの科目を使うかは、大学・学部ごとに違うので「確認」と…",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 80
+    },
+    {
+      "id": "item_7d0cfa4c24975cff",
+      "title": "ワークマンが海外進出　台湾に4店舗　30店舗・売上200億円目指す",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160415.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T04:25:00.000Z",
+      "summary": "ワークマンは30日、海外展開を当初の計画から2年前倒しし、27年9月に台湾に初出店すると発表した。高雄、台北、台中などに年内に「Workman Colors」4店舗を出店する。将来的に30店舗、売上200億円規模を目指す。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_5947f524b73bbecc",
+      "title": "NHK文化センター、不正アクセスで受講者の氏名・住所など個人情報約121万人分漏えい、サイトは閉鎖中",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2160435.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T04:14:32.000Z",
+      "summary": "NHK文化センターは11月29日、公式Xアカウントで個人情報漏えいについて情報を発表した。ウェブサイトは、記事公開時点では緊急メンテナンスのため閉鎖中。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_060fbf7e9d2636b1",
+      "title": "SUUMO、理想の家をAI生成する無料アプリ「おうちメーカー」",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160392.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T04:06:42.000Z",
+      "summary": "リクルートは11月30日、理想の住まいの外観や内観、間取りのイメージをAIで立体的に作成できる無料アプリ「おうちメーカー by SUUMO」を提供開始した。対応OSはiOSのみ。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_219bc801e717845f",
+      "title": "Sakana AIが防衛子会社「Sakana Defense」設立　代表は伊藤錬氏",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-11-30T04:02:32.000Z",
+      "summary": "Sakana AIが防衛・インテリジェンス領域に特化した子会社「Sakana Defense」を設立。代表取締役社長には共同創業者で社長の伊藤錬氏が就いた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c2ff302f2caa3456",
+      "title": "3D CADモデル上で設計リスクとその根拠を可視化、AI設計レビュー技術で特許取得",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news012.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-11-30T04:00:00.000Z",
+      "summary": "AIONAは、製造業向け設計支援AIエージェント「REVY」に関連する技術で特許を取得した。3D CADモデルの形状や部位と技術文書に蓄積された知見を結び付け、設計上のリスクがある箇所とその根拠を提示する技術だ。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_043d42e0f8da61d6",
+      "title": "日本橋～豊洲の客船が豊洲市場まで延伸",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160395.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T03:39:35.000Z",
+      "summary": "日本橋船着場～豊洲船着場(ららぽーと豊洲)を運航するフル電動旅客船「日本橋イーライナー」が、12月7日から豊洲市場まで航路を延伸する。運賃は、日本橋～豊洲間が1,200円、豊洲～豊洲市場間が300円、日本橋～豊洲市場間が1,500円で、小学生は半額。",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "教育ニュース"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_97f9f5b56dc4264c",
+      "title": "「iPhone」SIMフリーモデルがAmazonブラックフライデーに登場！　「iPhone 16 Plus」128GB版が12万1900円など",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2160284.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T03:30:00.000Z",
+      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、Appleストアページでは現在、同社のSIMフリースマートフォン「iPhone Air」がセール中だ。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_45a0dee299eba263",
+      "title": "AIエージェントの横暴が原因？ レストラン予約がオンラインから電話へと回帰する兆候【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2160355.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T03:01:26.000Z",
+      "summary": "AIエージェントが引き起こす数々のトラブルが原因で、レストランの予約がオンラインから電話に回帰する兆候があることを、海外メディアが報じている。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_960e55b4f05e9002",
+      "title": "キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは",
+      "url": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-11-30T03:00:00.000Z",
+      "summary": "キオクシアは11月26日、NVIDIAと手を組んで「AIシステムが抱える課題」の解決に取り組むと発表した。キオクシアの高性能SSDをどう生かそうとしているのか。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_ce6d3279418e46cd",
+      "title": "破産した米AIチャットサービス、未成年者を含むユーザーの会話ログを競売にかける計画が波紋【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2160353.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T02:59:20.000Z",
+      "summary": "破産したAIチャットサービスがユーザーのプライベートな会話ログを競売を通じて売却しようとしていることが分かり、波紋を呼んでいる。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_121587373d467938",
+      "title": "東京メトロ・都営地下鉄、クレカ乗車で30%還元キャンペーン",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160366.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-11-30T02:57:26.000Z",
+      "summary": "東京メトロと都営地下鉄にて、期間中にVisaの「クレカ乗車」で利用すると30%がキャッシュバックされるキャンペーンが開催されている。期間は11月26日～2027年1月11日。キャッシュバック金額は最大600円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_92e3beec9e3cc471",
+      "title": "QNAPのNASキットがAmazonブラックフライデーでお得に　メモリ4GBを搭載した2ベイNASキット「TS-216G/AZ」は5万1500円",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2160280.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-11-30T02:30:00.000Z",
+      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、QNAPストアページでは同社のNASキットがセール価格で販売中だ。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
       ],
       "priority_score": 50
     },
@@ -68,6 +484,23 @@
       "tags": [
         "インターネット",
         "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_181a67ae60bbee86",
+      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-11-30T02:00:49.000Z",
+      "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
       ],
       "priority_score": 50
     },
@@ -823,22 +1256,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_a7c4e37ccb837e48",
-      "title": "Amazonブラックフライデーのオススメは?　注目商品を編集部がセレクト",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160168.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-28T09:30:00.000Z",
-      "summary": "Amazonの大型セール「Amazon ブラックフライデー」が11月30日から12月7日まで開催されます。期間は8日間ですが、27日から「先行セール」が開始されており、実質11日間のセールとなります。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_2b1a842f26f6037e",
       "title": "カフェのベテランに学ぶ仕事術（アヤ編）── 「先読み」と分岐予測【英語会話・対訳つき】",
       "url": "https://note.com/plum_tree/n/n77de1beebba4",
@@ -852,106 +1269,6 @@
         "授業実践",
         "情報Ⅰ",
         "教材"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_863530e01b8e66ec",
-      "title": "シチズン、サファイアガラスの奥に白蝶貝を閉じ込めた黒と白の限定モデル",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160126.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-28T01:00:00.000Z",
-      "summary": "シチズン時計は、「CITIZEN ATTESA」(シチズン アテッサ)の新作として、白蝶貝とサファイアガラスの組み合わせが特徴の限定2機種を12月3日に発売する。電波ソーラーのクオーツ式腕時計で、価格は253,000円と275,000円。ブラックの「AT8404-52E」が世界限定2,600本、ホワイトの「AT8400-53L」が世界限定2,400本。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8de0dde2c0b37ed4",
-      "title": "【小寺信良のくらしDX】腰を守ろう。座り仕事にエルゴノミクスチェアが最適解なわけ",
-      "url": "https://www.watch.impress.co.jp/docs/series/kodera/2159299.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-28T00:30:00.000Z",
-      "summary": "筆者が腰痛持ちになったのはかなり早く、今から約40年前の、22歳ぐらいのときだ。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_a80fcf6679037ae1",
-      "title": "あとから後悔しないための「Amazonブラックフライデー5つの誓い」(2026)",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160152.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-28T00:00:00.000Z",
-      "summary": "最近は年中セールを実施しているイメージが強いせいで、ひとつひとつのセールの価値が薄れつつある気がしなくもないAmazonですが、それでも年間を通じて行なわれる2大セール、すなわち「プライムデー」と「ブラックフライデー」は規模も大きく、要チェックの存在であることに変わりはありません。セールの対象製品は400万点にも及ぶとのことで、見て回っていれば必ず欲しいものが見つかる規模と言えます。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_02f9165e4227d381",
-      "title": "Microsoft 365が21％オフ、Dropbox Plusが24％オフ【Amazonブラックフライデー】",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160111.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T23:45:00.000Z",
-      "summary": "Amazonは、11月30日～12月7日に「Amazon ブラックフライデー」を開催します。これに先立ち、11月27日から先行セールが始まっています。今回は、WordやExcelが使えるMicrosoft Officeシリーズと、クラウドストレージ「Dropbox Plus」の注目商品をピックアップしました。",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "校務DX",
-        "GIGA"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0fe1db9bc9356be0",
-      "title": "木造タワーから「カールおじさん」まで　16社がGREEN×EXPO出展テーマ発表",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160164.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T13:45:46.000Z",
-      "summary": "「GREEN×EXPO 2027(2027年国際園芸博覧会)」に出展する国内16社が、出展テーマを発表した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_a64b79d2ba5fc860",
-      "title": "マネックス証券、免許証など本人確認書類画像462件漏えい　見舞金5000円",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160160.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T12:44:58.000Z",
-      "summary": "マネックス証券は27日、外部委託先が運営・管理する口座開設システムにおける不正アクセス問題で、462人分の運転免許証やマイナンバーカードの画像など合計1,592件が漏えいしたと発表した。本人確認書類画像データの漏えいが確認された利用者に対しては、見舞金として現金5,000円を支払う。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
@@ -973,70 +1290,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_c5464b511fc1a57b",
-      "title": "アドビ製品が特価　Creative Cloud Proは58％オフ【Amazonブラックフライデー】",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160181.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T10:04:00.000Z",
-      "summary": "Amazonは、11月30日～12月7日に「Amazon ブラックフライデー」を開催します。これに先立ち、11月27日から先行セールが始まっています。今回は、写真編集やイラスト制作、動画編集に使えるAdobe製品をピックアップしました。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_18dd2cfc808586c2",
-      "title": "三菱UFJニコス、三菱UFJカードに社名変更　27年4月から",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160089.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T09:25:57.000Z",
-      "summary": "三菱UFJニコスは27日、2027年4月1日付で、社名を「三菱UFJカード株式会社」へ変更すると発表した。英語名称はMitsubishi UFJ Card Co., Ltd.。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_7086626967e12fb0",
-      "title": "NTT東ら5者、ドローン活用のヒグマ対策を実証　出没リスクの予測も",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160081.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T09:20:13.000Z",
-      "summary": "NTT東日本、北海道斜里町、知床財団、NTT ME、NTT e-Drone Technologyは26日、ヒグマ対策における人的負担軽減・課題解決にむけた技術実証の開始を発表した。北海道斜里町の知床国立公園で、ヒグマの出没リスク可視化とドローンによる警戒・巡回業務の効率化などを検証する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_1189efbb089a1049",
-      "title": "JR中野駅、南北通路・新改札が12月6日開通　南北の移動がスムーズに",
-      "url": "https://www.watch.impress.co.jp/docs/news/2159954.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T08:08:42.000Z",
-      "summary": "JR東日本は、東京・中野駅で整備を進めていた新設の西改札「新北口・新南口(桃園口)」と、自由に通行できる南北通路について、12月6日の12時にオープンすると案内している。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_00a768f641164ce6",
       "title": "Amazonブラックフライデーでセールじゃないけどお買い得!!　SwitchBot ロックUltra Maxが爆速すぎて、あの「開けようとしたらまだ解錠しきってなかった」が解決 期間限定の15％分のポイントにさらにブラックフライデーでポイントアップ【テレワークグッズ・ミニレビュー 第173回】",
       "url": "https://internet.watch.impress.co.jp/docs/column/teleworkgoods/2159899.html",
@@ -1049,22 +1302,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0b41f2e48e62a099",
-      "title": "資格試験でマイナカード本人確認・結果証明　英検や日商簿記で実証",
-      "url": "https://www.watch.impress.co.jp/docs/news/2159973.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-27T05:59:42.000Z",
-      "summary": "英検や日商簿記、統計検定などの資格試験において、マイナンバーカードを活用した本人確認と結果証明に関する実証実験を行なう。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
@@ -1103,86 +1340,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_b684994480a71d9b",
-      "title": "Microsoft、Windowsに搭載されているTelnetクライアント（telnet.exe）の廃止を決定【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2159849.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-27T03:00:22.000Z",
-      "summary": "Windowsに搭載されているTelnetクライアントが、近い将来に廃止されることが明らかになった。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_417202d2eb901578",
-      "title": "バッファローのWi-Fi 7/6Eルーターが安い！Amazonブラックフライデー　最大通信速度5764＋2882＋688Mbpsの「WXR9300BE6P/N」が2万9730円",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2159833.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-27T03:00:00.000Z",
-      "summary": "Amazon.co.jpでは11月30日から期間限定のビッグセール「ブラックフライデー」を開催。それに先駆けて27日より先行セールを開始している。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e55aee6d02fad5a6",
-      "title": "NEC「Aterm」のWi-Fiルーターが安い！Amazonブラックフライデー　Wi-Fi 7対応の「AM-7200D8BE」は3万1000円",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2159821.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-27T02:30:00.000Z",
-      "summary": "Amazon.co.jpでは11月30日から期間限定のビッグセール「ブラックフライデー」を開催。それに先駆けて27日より先行セールを開始している。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_58b028b7cb78a2e5",
-      "title": "iFLYTEKのAI電子ノートやボイスレコーダーが安い！ Amazonブラックフライデー　手書き入力や音声文字起こしもできる10.65インチ電子ノートが7万8800円から",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2159817.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-27T02:00:00.000Z",
-      "summary": "Amazon.co.jpでは11月30日から期間限定のビッグセール「ブラックフライデー」を開催。それに先駆けて27日より先行セールを開始している。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_d2676cbce71e54c9",
-      "title": "Athlon 3000G搭載で93,280円のスリムPCが人気。98,780円のディスプレイセットモデルも【MousePro 売れ筋ビジネスPCランキング デスクトップ編 2026/11/27版】",
-      "url": "https://internet.watch.impress.co.jp/docs/ranking/mousepro/2158633.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-27T02:00:00.000Z",
-      "summary": "本記事では、マウスコンピューターの法人向けブランド「MousePro」の売れ筋PCを紹介しています。なお、順位、価格、構成は随時変動しており、最新情報はリンク先にてご確認ください。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_5467237fac415e6b",
       "title": "AIリスク監査の実施、わずか5.7％　内部監査が追い付かない「もう一つのリスク」とは？",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
@@ -1199,22 +1356,6 @@
         "AI活用"
       ],
       "priority_score": 60
-    },
-    {
-      "id": "item_5d85143e45362a54",
-      "title": "TP-LinkのWi-Fi7ルーターが限定セール中！ Amazonブラックフライデー　トライバンド対応ゲーミングルーター「Archer GE800」は5万9999円",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2159800.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-27T01:41:26.000Z",
-      "summary": "Amazon.co.jpでは11月30日から期間限定のビッグセール「ブラックフライデー」を開催。それに先駆けて27日より先行セールを開始している。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
     },
     {
       "id": "item_45b14487e2084d4f",
@@ -1287,22 +1428,6 @@
       "priority_score": 60
     },
     {
-      "id": "item_f28ac110dfbcd217",
-      "title": "エレコム、高速USB 10Gbps対応でUSB PDとHDMI出力を搭載するドッキングステーション2モデル発売",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2159421.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-26T23:00:00.000Z",
-      "summary": "エレコム株式会社は、USB 10Gbpsに対応し、USB PDとHDMI映像出力にも対応したドッキングステーション2モデルを発売した。ラインアップは5 in 1モデルの「DST-053BPESV」と6 in 1モデルの「DST-060BPESV」。市場想定価格は2490円と2890円。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_f1fde3fe05af0af7",
       "title": "アマダと日立、AIエージェントのPoCで効果確認 フィジカルAIの現場実装へ",
       "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html",
@@ -1336,116 +1461,6 @@
         "AI活用",
         "教材",
         "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_dd16aa4ee4341ecb",
-      "title": "Obsidian公式の「エージェント向け」スキル集が登場　Vault操作法とファイル形式をひとまとめに",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003470/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-26T08:06:20.000Z",
-      "summary": "マークダウンエディタ「Obsidian」に「エージェント向けの公式コネクタ」機能が登場した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_65290391dc695bd5",
-      "title": "GPT-6.2の使用量「誤って割引されていた」　修正後はAstraで上限に40％早く達する見込み",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-26T07:43:35.000Z",
-      "summary": "OpenAIのプロダクト責任者ティボー・ソティオ氏（通称Tibo）は「GPT-6.2 Astra」と「GPT-6.2 Sol」の使用量の計算に誤りがあり、実際よりも少なく計算されていたとXで明かした。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_71a1cc6231537202",
-      "title": "飲食店の“AI商品画像”は景品表示法違反にならないの？　弁護士の見解",
-      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003447/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-26T07:06:43.000Z",
-      "summary": "飲食店のメニューにAIで生成した画像を使用した場合を例に、生成AIによる商品画像と景品表示法の関係について考える。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_9a60e8d2db4b9a8f",
-      "title": "家計データをなぜ「Muse」「ChatGPT」に渡すのか？　マネーフォワードに聞いた狙いと安全策",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003490/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-26T06:09:25.000Z",
-      "summary": "頼んでもいないのに、AIが朝一番にカードの引き落としと預金を照らし合わせて知らせてくる。家計簿アプリ「マネーフォワード ME」のデータがMetaのMuseに届くようになったからだ。だが家計の記録は、マネーフォワードにとって最大の資産のはず。なぜ外のAIに差し出したのか。安全は誰が守るのか。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_2bb0a3a06539a155",
-      "title": "「Claude Duet」日本でも開始　AnthropicのAIエージェント、研究プレビューを米国外に拡大",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-26T05:09:57.000Z",
-      "summary": "前にウェイトリストに登録していた「Pro」「Max」「Ultra」ユーザー向けに招待が届き始めており、「招待が来た」と報告する日本のユーザーが相次いでいる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_4910737bdead0f22",
-      "title": "脆弱性の発見数、1年で2倍超　Microsoft製品も月100件から1000件超に……AIで一変",
-      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003446/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-26T05:04:44.000Z",
-      "summary": "米Microsoftが毎月公開しているWindowsのセキュリティ更新プログラム。11月は1000件以上の脆弱性が修正された。他社の製品も含めると、2026年に入って発見された脆弱性は10万件を超え、すでに25年の倍以上だ。AIの進化に伴い脆弱性の発見とそれを悪用した攻撃が激増する中で、パッチを適用する側はどう対処すればいいのか。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
@@ -1751,26 +1766,6 @@
       "source_name": "note（情報科教員）",
       "published_at": "2026-11-02T17:01:28.000Z",
       "summary": "共通テスト「情報I」の第4問（データの活用）について、題材ごとに、何を聞かれるか、考え方と手順、例題（答えと途中計算つき）、よくある間違いをまとめました。例題はこの記事のために作った小さなデータで、答えは Python で計算して確かめてあります。 この記事は大学入試センターとは関係ありません。共通テストの形式は2026年度実施のものです（試験時間 60 分・100 点・大問 4 題・マーク数 6…",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材",
-        "共通テスト",
-        "入試",
-        "ツール"
-      ],
-      "priority_score": 80
-    },
-    {
-      "id": "item_27aa648d4ee39ca7",
-      "title": "【2027年度入試】共通テスト 情報I 第2問の解き方｜情報デザイン・ネットワーク・モデル化とシミュレーション（例題つき）",
-      "url": "https://note.com/open_yak4980/n/n89d06d91c901",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-11-02T16:59:12.000Z",
-      "summary": "共通テスト「情報I」の第2問で出やすい題材を並べました。題材ごとに、何を聞かれるか、考え方と手順、例題 1 問（答えと途中の考え方つき）、よくある間違いの順に書いています。例題はこの記事のために作った問題で、計算とシミュレーションの答えは Python で確かめてあります。 この記事は大学入試センターとは関係ありません。共通テストの形式は2026年度実施のものです（試験時間 60 分・100 点・…",
       "starred": false,
       "category": "exam",
       "tags": [
