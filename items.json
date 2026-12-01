@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:40:14.656Z",
+  "generated_at": "2026-12-01T20:37:14.060Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-01T09:40:04.231Z",
+      "published_at": "2026-12-01T20:37:04.737Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-01T09:40:04.231Z",
+      "published_at": "2026-12-01T20:37:04.737Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-01T09:40:04.231Z",
+      "published_at": "2026-12-01T20:37:04.737Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,59 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_4fd1011392bee7d1",
+      "title": "【Pythonで学ぶデータ分析】一元配置分散分析をベイズ統計で行う ～ 人は他者の意見にどれぐらい引きずられるか？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news015.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-01T20:00:00.000Z",
+      "summary": "3群以上の平均値の差を調べるには、古典的な統計では分散分析を使いますが、今回はこれをベイズ統計で行ってみましょう。事例として、偽の意見をそれとなく言う人（いわゆるサクラ）の発言に、人がどれぐらい引きずられるかを調べる架空の実験を取り上げます。『社会人1年生から学ぶやさしいデータ分析』ベイズ統計編（第13回）です。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_95b4fbba69ebd660",
+      "title": "アップル、Siri AIの回答で報道機関のニュースコンテンツに対応",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160982.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-01T11:15:00.000Z",
+      "summary": "アップルは30日(米国時間)、AIアシスタント「Siri AI」の回答においてニュースコンテンツを提供開始する。まずは米国の報道機関から開始し、AP通信やAxios、BBCなどが対応する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c8fade26dd64805f",
+      "title": "ローソン、瀬戸内の離島「生名島」に24時間営業店舗",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160968.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-01T09:39:28.000Z",
+      "summary": "ローソンは、愛媛県上島町の生名島に「ローソン上島町生名店」を12月3日にオープンする。上島町は瀬戸内海のほぼ中央に浮かぶ25の離島(うち有人島は7島)で構成される町で、24時間営業のコンビニエンスストアが出店するのは初となる。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_769d1d73b1f97a63",
@@ -1117,38 +1170,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_042e510f8eb3f32c",
-      "title": "スズキ、自律走行ロボの“足”を提供する新事業「ミトラ」",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160616.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-30T11:01:14.000Z",
-      "summary": "スズキは、さまざまな現場で自律走行ロボットなどの“足”になるという多目的電動台車「MITRA(ミトラ)」の出荷を2027年2月より開始する。スズキの新事業で、2028年度までの2年間は段階的に、2029年度からは本格的に展開する計画。2030年度に年間売上収益50億円、2040年度にはスズキの既存事業に並ぶ柱へと成長させることを目指す。海外ではインドでも展開を検討する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0b090c9ac569e3c4",
-      "title": "日清どん兵衛、「飲む出汁缶」「おあげ風アイス」誕生",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160620.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-30T10:37:04.000Z",
-      "summary": "日清食品は、「日清の飲むどん兵衛 出汁缶」を12月2日、「日清のどん兵衛 おあげ風アイス」を12月8日に、全国のセブン-イレブンで数量限定で発売する。価格は、出汁缶が158円、おあげ風アイスが228円(ともに税別)。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_21819e65588a407f",
       "title": "IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性",
       "url": "https://internet.watch.impress.co.jp/docs/news/2160549.html",
@@ -1434,24 +1455,6 @@
         "生成AI",
         "AI",
         "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b8804fb3cfd07942",
-      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-29T21:30:00.000Z",
-      "summary": "眼科領域の医薬品で知られる参天製薬は、マイクロソフトのMicrosoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成。MRの面談練習を担う医師役AIの運用や、1人当たりの業務時間削減を実現した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
       ],
       "priority_score": 50
     },
