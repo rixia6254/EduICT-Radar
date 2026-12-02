@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-01T20:37:14.060Z",
+  "generated_at": "2026-12-02T06:43:58.732Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_5a2c7864b68dcd43",
+      "title": "過去の文部科学省ホームページ（※国立国会図書館ホームページへリンク）",
+      "url": "https://warp.ndl.go.jp/waid/3475",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-02T06:43:48.476Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_21f8651de3f2baea",
       "title": "文部科学省ホームページトップはこちら",
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-01T20:37:04.737Z",
+      "published_at": "2026-12-02T06:43:48.475Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +44,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-01T20:37:04.737Z",
+      "published_at": "2026-12-02T06:43:48.475Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,31 +56,13 @@
       "priority_score": 50
     },
     {
-      "id": "item_5a2c7864b68dcd43",
-      "title": "過去の文部科学省ホームページ（※国立国会図書館ホームページへリンク）",
-      "url": "https://warp.ndl.go.jp/waid/3475",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-01T20:37:04.737Z",
-      "summary": "",
-      "starred": false,
-      "category": "admin",
-      "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_4fd1011392bee7d1",
-      "title": "【Pythonで学ぶデータ分析】一元配置分散分析をベイズ統計で行う ～ 人は他者の意見にどれぐらい引きずられるか？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news015.html",
+      "id": "item_ec570e5ce59b9ab5",
+      "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
       "source_id": "itmedia_ai",
       "source_name": "ITmedia AI+",
-      "published_at": "2026-12-01T20:00:00.000Z",
-      "summary": "3群以上の平均値の差を調べるには、古典的な統計では分散分析を使いますが、今回はこれをベイズ統計で行ってみましょう。事例として、偽の意見をそれとなく言う人（いわゆるサクラ）の発言に、人がどれぐらい引きずられるかを調べる架空の実験を取り上げます。『社会人1年生から学ぶやさしいデータ分析』ベイズ統計編（第13回）です。",
+      "published_at": "2026-12-02T06:21:43.000Z",
+      "summary": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。",
       "starred": false,
       "category": "tools",
       "tags": [
@@ -71,6 +71,1124 @@
         "LLM",
         "教材",
         "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_463a7f30584c07fd",
+      "title": "グーグル、AI検索からの流入をサイト運営者が確認できる新機能",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161196.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T06:00:09.000Z",
+      "summary": "Googleは1日(米国時間)、Google 検索における新しいオーディエンスロイヤリティ機能を発表したほか、「Search Console」の新機能を発表した。これにより、自社のサイトが検索のAIモードやAI Overviews(AIによる概要)でどのように表示されるかを把握できるようにする。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_130ed8a4823e3721",
+      "title": "クアルコム、日本にロボット開発拠点　フィジカルAIの社会実装へ",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161216.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T05:50:20.000Z",
+      "summary": "クアルコムは12月1日、日本にロボティクス開発拠点「Qualcomm Japan Robotics Center」(QJRC)を2027年初頭までに開設すると発表した。日本で培われてきたロボティクスや製造業の知見と、クアルコムのAI・半導体技術を組み合わせ、フィジカルAIやロボティクス分野の技術開発と社会実装を推進する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_92633e52d401146e",
+      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T05:32:51.000Z",
+      "summary": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、検索の「優先するニュース提供元」とDiscoverの「フォロー」を「Favorites」に統合する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_905d1eae3dd4cb83",
+      "title": "SanDisk製microSD/SDカードがセール中！　Amazonブラックフライデー　UHS-I・U1・Class10対応のmicroSD「SanDisk Ultra」（128GB）が3867円",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2161065.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-02T05:30:00.000Z",
+      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、SanDiskストアページでは同社のmicroSD/SDカードがセール中だ。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b86da49b1cd73733",
+      "title": "AWSからオープンモデル「Amazon Ergo」登場　ねらうは“中国の牙城”切り崩し？",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T05:02:58.000Z",
+      "summary": "米Amazon Web Services（AWS）は、米国ラスベガスで開催中の年次イベント「re:Invent 2026」で、オープンモデル「Amazon Ergo」を発表した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_5055824b20755140",
+      "title": "「しまむら」がロゴを刷新　「ファッションセンター」なくなる",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161201.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T05:00:00.000Z",
+      "summary": "「ファッションセンターしまむら」を運営する株式会社しまむらは、しまむら事業の新ロゴを制定した。ロゴから「ファッションセンター」の表記を外した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_944fa586a5e64cf2",
+      "title": "メルカリ、AI新サービスの実験場「mercari0」　商品提案やトレカ査定など",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161199.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T04:40:01.000Z",
+      "summary": "メルカリは2日、AIを前提としたサービスを開発・公開する取り組み「mercari0(メルカリゼロ)」を始動した。第1弾として、AIとの会話を通じて商品を探せる「Q by mercari0」と、トレーディングカードの市場価格を確認できる「T by mercari0」の2つのベータサービスを提供開始した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_e619d9823ca93096",
+      "title": "Google フォトにタップ共有や動画作成など　12月のAndroidアプデ",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161183.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T04:26:39.000Z",
+      "summary": "Googleは、「Android Drop」として提供される、12月のAndroidのアップデート内容を案内している。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_953397ab366c8adc",
+      "title": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T04:00:00.000Z",
+      "summary": "bestatは、アイ・ディー・クロスリンクと産業現場における3Dデータ活用の推進に向けた協業を開始した。現場の計測からデジタルツイン上での検証、最適化までを一貫して支援し、製造現場におけるフィジカルAIの導入を見据えた取り組みを進める。",
+      "starred": false,
+      "category": "lesson",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "授業実践",
+        "情報Ⅰ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_97b2b520bc441eb9",
+      "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T03:45:00.000Z",
+      "summary": "AIエージェントの市民開発が広がると、業務システムへのアクセス権限や大規模言語モデル（LLM）の利用コストなどをどう管理するかが課題になる。将来的に数千規模のAIエージェントの活用を構想するみずほフィナンシャルグループは、どのような仕組みを整備しているのか。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_08d9faf564e15128",
+      "title": "福岡・天神駅直結の再開発始動　パルコ後継商業・ライブハウス・ホテル",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161162.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T03:32:55.000Z",
+      "summary": "天神駅に直結するエリアの再開発において、「天神二丁目南ブロック駅前東街区第一種市街地再開発組合」が設立された。福岡PARCOの後継となる商業施設に加え、ライブハウス、ミュージアム、ハイグレードホテル、オフィス、公園などを整備する。施設規模は地上22階・地下4階・高さ約110m。2031年度竣工予定。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7ebc99486168eb2f",
+      "title": "電動ドライバーなど、メイカーズ製品がセール中。Amazonブラックフライデー　3段階可変トルクに対応した電動ドライバーは7104円に",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2161063.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-02T03:30:00.000Z",
+      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、メイカーズ（MAKERZ）ストアページでは同社製品がセール価格で販売されている。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_54c5fb3eb14565ac",
+      "title": "Oxford今年の言葉は「スロパガンダ」　AIが量産する“質の低いプロパガンダ”",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003629/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T03:20:24.000Z",
+      "summary": "この1年で使用頻度が1300％増加したという。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_026c5b6abdf97ea0",
+      "title": "核融合発電の実証へ「FAST Alliance」発足　関電や三菱重工など57社",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161164.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T03:19:34.000Z",
+      "summary": "Starlight Engineは11月30日、2030年代の核融合(フュージョン)発電の実証と、その後の商用化に向けた企業連携組織「FAST Alliance(FASTA)」を発足した。関西電力、JERA、三菱重工業、鹿島建設、NTTなど57社が参画する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_2c7d9755cbb4c24f",
+      "title": "【先着10名100円】情報系・データサイエンス系の学部とは｜情報学・情報工学・データサイエンスのちがい、入試の科目（数学・情報）、「数理・データサイエンス・AI教育プログラム」の認定の見方（高校生の保護者へ）",
+      "url": "https://note.com/shiboko_real/n/n6c98d42c15ac",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-12-02T03:13:20.000Z",
+      "summary": "※ この記事は、情報系・データサイエンス系の学部に興味があるお子さん（高1〜高3）の保護者の方に向けて書いています。途中の会話は、よくある場面をもとにした例です（特定のご家庭の話ではありません）。 ※ 共通テストと認定制度のことは、大学入試センター、文部科学省、内閣府、国立大学協会の公表で確かめたものです（2026年12月時点）。学部の中身や入試の科目は大学ごとに違うので、「大学ごとに確認」と書い…",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "共通テスト",
+        "入試",
+        "行政",
+        "文科省",
+        "教育ニュース"
+      ],
+      "priority_score": 90
+    },
+    {
+      "id": "item_95c4d9dc751f6228",
+      "title": "109シネマズ、不正アクセスの可能性　オンラインチケット販売停止",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161142.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T03:02:38.000Z",
+      "summary": "109シネマズは1日、運営するシステムが第三者による不正アクセスを受けた可能性があると発表した。調査・対応のため、当面の間、オンラインチケット販売を停止する。個人情報への影響の有無については確認中。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_eb1ec5916084f865",
+      "title": "「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T03:00:00.000Z",
+      "summary": "香港大学に所属する研究者らが発表した論文「When Less Is More: Managing AI Adoption with Adaptive Incentive Design」は、従業員に社内AIの利用ノルマを与えた場合、現場の利用実態や業績がどう変化するかを分析した研究報告だ。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_9f3f99cebf6f60da",
+      "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T03:00:00.000Z",
+      "summary": "パスワード管理ツール「1Password」のセキュリティ研究チーム「Off-by-1 Labs」が8月に発表した論文「LLM-Generated Patches for Complex, Novel Vulnerabilities are Often F.L.A.W.E.D.」は、AIが生成する修正パッチが、脆弱性をどこまで正しく塞げるかを検証した研究報告だ。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "セキュリティ",
+        "情報モラル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_7e82aa1f75e9da9b",
+      "title": "アマゾン、米国最強のオープンウェイトモデル「Ergo」",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161125.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T02:46:14.000Z",
+      "summary": "Amazonは1日(米国時間)、米国製で最も優れた性能をもつオープンウェイトモデル「Amazon Ergo」を公開した。誰でも利用可能で、Amazon Bedrock上でも提供される。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b8bdd753db41b771",
+      "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T02:40:52.000Z",
+      "summary": "Amazonは、総パラメータ数1.1兆のオープンウェイトAIモデル「Ergo」を発表した。コーディングやAIエージェント向けで、Hugging Faceで重みを公開しており、商用利用も可能だ。Amazon Bedrockでは独自チップ「Trainium3」で毎秒400トークン以上を出力し、入力1ドル／出力3ドル（100万トークン当たり）で提供する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_4a85f97a86366832",
+      "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-02T02:32:39.000Z",
+      "summary": "AmazonがインドでのKindleストアの提供を終了するという衝撃的な発表を行い、波紋が広がっている。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_ea1438e87be688eb",
+      "title": "プリンターに貼られているサポート用QRコードからアダルトサイトに転送される事例が英国で発生【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161095.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-02T02:31:45.000Z",
+      "summary": "プリンターに貼られているサポート用のQRコードを読み込むとアダルトサイトに転送される事例が英国で発生し、メーカーが対策に追われている。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_fd0976da7e0fc4ee",
+      "title": "日本通信の格安SIM/eSIMの申込パックが2100円に！　Amazonブラックフライデー　音声＋データ、またはネットだけの4プランから選択できる「NT-ST2-P」が安い",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2161062.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-02T02:30:00.000Z",
+      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、定期契約SIMカードコーナーでは現在、日本通信SIMのスターターパックが2100円のセール価格で販売されている。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_9007a5a9fd9722b0",
+      "title": "メディアプレイヤー「Fire TV」シリーズが安い！　Amazonブラックフライデー　4K／Wi-Fi 6対応の「Fire TV Stick 4K Plus」は46％OFFの6980円",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2161059.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-02T01:30:00.000Z",
+      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、同社の「Fire TV」シリーズがセール価格で販売されている。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7351a46096a2cbc3",
+      "title": "宿題でつまずいたとき、答えではなく「次の一歩」を ─ 大阪在住のフランス人が作った小学生向け学習コンパニオン「MeetTomo」",
+      "url": "https://ict-enews.net/2026/12/02meettomo/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:23:57.000Z",
+      "summary": "【寄稿】 ロイック・サンチェス（MeetTomo 代表・開発者） 私はフランス出身で、大阪に住んで3年半になります。小学生が家で自分で考えて学ぶための学習コンパニオン「MeetTo […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_dcdeaa9ac90b91c7",
+      "title": "LINEヤフー、秋田市立小中学校の保護者連絡システムに「LINEスクール 連絡帳」採用",
+      "url": "https://ict-enews.net/2026/12/02lycorp/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:22:51.000Z",
+      "summary": "LINEヤフーは2日、学校と保護者のコミュニケーションを円滑にする学校・教育機関向けのパッケージ「LINEスクール 連絡帳」が、秋田県秋田市の市立小中学校の保護者連絡システムとして […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_731912418bb3655d",
+      "title": "ヒューマンアカデミー、次期学習指導要領「情報の領域」新設見据え公立小学校で教員向けAIリテラシー研修実施",
+      "url": "https://ict-enews.net/2026/12/02athuman-5/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:22:40.000Z",
+      "summary": "ヒューマンアカデミーは11月30日、板橋区立志村第二小学校（東京都板橋区）で実施された教員向けAIリテラシー研修で、教員向け教材・研修プログラムの作成・提供と研修運営を担ったと発表 […]",
+      "starred": false,
+      "category": "lesson",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "ツール",
+        "行政",
+        "文科省"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_cecdeb896bddd464",
+      "title": "千葉県流山市立中学校4校が「Inspire High」を導入　生徒が探究している「問い」とは",
+      "url": "https://ict-enews.net/2026/12/02inspire-high-2/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:22:19.000Z",
+      "summary": "「世界とつながる探究的な学びを手軽に教室で」をコンセプトとしたEdTech教材を提供するInspire Highは11月30日、2026年4月から千葉県流山市立中学校4校（おおたか […]",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_e5dbabe06cb71cab",
+      "title": "VISH、茨城県守谷市の教育機関向け連絡システム「Chimelee」導入事例を公開",
+      "url": "https://ict-enews.net/2026/12/02vish-10/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:22:03.000Z",
+      "summary": "VISHは1日、同社が開発・提供する教育機関向け連絡システム「Chimelee（チャイムリー）」の、茨城県守谷市教育委員会における導入事例を公開した。 守谷市教育委員会では、「特定 […]",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "行政",
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_caa377e1027dbb46",
+      "title": "コドモン、青森県つがる市の放課後児童クラブ等2施設保育ICTサービス「CoDMON」導入",
+      "url": "https://ict-enews.net/2026/12/02codmon-20/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:21:47.000Z",
+      "summary": "コドモンは11月30日、青森県つがる市の放課後児童クラブや児童館に、同社が展開している保育・教育施設向けICTサービス「CoDMON」（コドモン）を、12月1日から導入すると発表し […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_02730b5ce464f412",
+      "title": "Polimill、自治体向け生成AI「QommonsAI」活用研修（中級編）を群馬県甘楽町で実施",
+      "url": "https://ict-enews.net/2026/12/02polimill-6/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:21:33.000Z",
+      "summary": "Polimillは1日、群馬県甘楽町の職員を対象に、自治体向け生成AI「QommonsAI（コモンズAI）」の活用研修（中級編）を実施したと発表した。 今回の研修は群馬県庁との共同 […]",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "生成AI",
+        "AI活用"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_0d2e494396394fff",
+      "title": "エッジ、「ディスレクシア」を知る人が増えれば子どもたちの未来は変わる　クラファン開始",
+      "url": "https://ict-enews.net/2026/12/02npo-edge-3/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:21:06.000Z",
+      "summary": "ディスレクシア当事者支援団体のエッジは1日、クラウドファンディング（READYFOR）を開始した。 ディスレクシアとは、「読み書きに困難のある学習障害」をいい、日本では約7～8％の […]",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_992c752247b2f3e5",
+      "title": "キャリア教育総研、新渡戸文化高校が進路・キャリア探究支援AI「キャリタンAI」導入",
+      "url": "https://ict-enews.net/2026/12/02career-edu-soken/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:20:53.000Z",
+      "summary": "キャリア教育総研は11月30日、新渡戸文化高等学校に、進路・キャリア探究支援AI「キャリタンAI」を2026年10月から導入したと発表した。 同校は、探究学習の成果物や活動の記録を […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_03607d009741aa09",
+      "title": "コードタクト、教育特化AI「タクトAI」が日本e-Learning大賞「文部科学大臣賞」受賞",
+      "url": "https://ict-enews.net/2026/12/02codetakt-3/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:20:42.000Z",
+      "summary": "コードタクトは11月30日、同社が提供する授業支援クラウド「スクールタクト」搭載の教育特化AI「タクトAI」が、第23回 日本e-Learning大賞で「文部科学大臣賞」を受賞した […]",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c73dabf82222346e",
+      "title": "クラシエ、受験期の子どもの体調に不安を抱える保護者に向け特設サイトを公開",
+      "url": "https://ict-enews.net/2026/12/02kracie/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:20:30.000Z",
+      "summary": "漢方薬を中心としたOTC医薬品と医療用医薬品を販売するクラシエ薬品が運営する「クラシエの漢方オンラインショップ」は11月30日、受験期の子どもの体調に不安を抱える保護者に向けた特設 […]",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_cb55068696d9bdb8",
+      "title": "数理の翼、「数理の翼伊計島セミナー2027」2027年3月沖縄県で開催",
+      "url": "https://ict-enews.net/2026/12/02npo-tsubasa/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:19:52.000Z",
+      "summary": "数理の翼は11月30日、「数理の翼伊計島セミナー2027」を2027年3月に沖縄県・伊計島にて開催すると発表した。 数理の翼は、フィールズ賞受賞者である数学者の広中平祐先生が始めた […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_9b88d30a4450ec9e",
+      "title": "オンライン完全個別指導塾Soleado、「2026年冬期講習」＆「冬期朝活講座」受講生募集を開始",
+      "url": "https://ict-enews.net/2026/12/02soleado/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:19:33.000Z",
+      "summary": "オンライン・完全個別指導塾「Soleado（ソレアド）」（運営： SUN）は11月30日、中学受験を目指す小学5・6年生を対象に、「冬期講習」と「冬期朝活講座」の受講生募集を開始し […]",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c9f06a1121415ab4",
+      "title": "磁気研究所、ノートPCも充電できるPD65WとスマホにちょうどいいPD20Wを発売",
+      "url": "https://ict-enews.net/2026/12/02mag-labo/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:19:20.000Z",
+      "summary": "磁気研究所は1日、窒化ガリウム（GaN）ICを採用した「HIDISC 薄型USB充電器」のPD65WモデルとPD20Wモデルを発売すると発表した。 PD65Wモデル（HD-ACSL […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b568c482494f74df",
+      "title": "教科書対応の「ナレッジタイピング for 中学英語」、塾・英語教室にも無料開放",
+      "url": "https://ict-enews.net/2026/12/02knowledge-p-3/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:19:09.000Z",
+      "summary": "ナレッジ・プログラミングスクールは1日、英単語タイピング教材「ナレッジタイピング for 中学英語」を、塾・英語教室にも無料開放した。アカウント登録は不要。 イラストを見ながら発音 […]",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_572b7b0cd00f4f47",
+      "title": "駿台×Studyplus、「共テ漢字力チャレンジ〜解いた分だけ未来の得点力に変わる！〜」今年も開催",
+      "url": "https://ict-enews.net/2026/12/02studyplus-15/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:18:54.000Z",
+      "summary": "スタディプラスは、駿河台学園が運営する「駿台予備学校」（駿台）とのコラボイベント「共テ漢字力チャレンジ〜解いた分だけ未来の得点力に変わる！〜」を、学習管理アプリ「Studyplus […]",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_58a1f21e235bc487",
+      "title": "小中高生が主役の「NIJIN教育万博2026」に2000名以上が参加",
+      "url": "https://ict-enews.net/2026/12/02nijin-8/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:18:44.000Z",
+      "summary": "不登校の子どもが通うオルタナティブスクール「NIJINアカデミー」を運営するNIJINは1日、11月21日・22日（日）の2日間、DMM六本木本社24階とメタバース会場で「NIJI […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_d73f488170be6fbc",
+      "title": "ルミノート、中学受験オンライン「入試直前 過去問特訓」12月・1月の最終枠の募集",
+      "url": "https://ict-enews.net/2026/12/02luminaut/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:18:33.000Z",
+      "summary": "中学受験専門のオンライン個別指導塾「ルミノートアカデミー」を運営するルミノートは11月30日、小学6年生を対象とした「入試直前 過去問特訓」において、国語の担当に大手集団塾出身のベ […]",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_38716d8f398ec9e4",
+      "title": "learningBOX、「第23回日本e-Learning大賞」で「AI特別部門賞（個別最適な学び）」受賞",
+      "url": "https://ict-enews.net/2026/12/02learningbox-2/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:18:18.000Z",
+      "summary": "learningBOXは11月30日、鹿島教育グループと共同で取り組んだ「通信制高校における『評価の公平性』と『個別最適フィードバック』の実現」により、産経新聞社、日本オンライン教 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_3c941f76b57dc1ab",
+      "title": "旺文社、Webサービス「受験生のための英検カコモン」の冬割キャンペーン",
+      "url": "https://ict-enews.net/2026/12/02obunsha-9/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-02T01:18:09.000Z",
+      "summary": "旺文社は11月30日、実用英語技能検定（英検）の過去問で学習できるWebサービス「受験生のための英検カコモン」で、6カ月プランと12カ月プランを通常価格の45％OFFで利用できる「 […]",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c642a24ecea4d67c",
+      "title": "今年の新語大賞は「ギュられる」　例文：私の仕事もギュられそうだ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003620/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T01:09:56.000Z",
+      "summary": "国語辞典編集者による例文：「そんなんじゃ、AIにまた仕事をギュられるぞ」「いくらプログラミングを学んで手に職付けたとしても詰まるところギュられるだけだ」",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_a2b960fade51f4c3",
+      "title": "ミズノ、WAVE PROPHECY MOCのスエードブラウンがリバイバル",
+      "url": "https://www.watch.impress.co.jp/docs/news/2160808.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-02T01:01:17.000Z",
+      "summary": "ミズノは、モカシンというクラシックな意匠とミズノのソールテクノロジーを融合させた「WAVE PROPHECY MOC(ウエーブプロフェシーモック)」のスエード仕様のブラウンカラーを12月4日に再販する。価格は33,000円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_d3e6f4ad53242ed6",
+      "title": "Sakana AIがモバイルアプリを配信　現行機能は無料　有料プランの提供も予定",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T01:00:00.000Z",
+      "summary": "Sakana AIがモバイルアプリ「Sakana AI アプリ」の配信を開始した。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_a5760bc74ed304fc",
+      "title": "Metaのたまごっちのような「Muse Charm」、299ドルで発売",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003618/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T00:30:41.000Z",
+      "summary": "Metaは、パーソナルAIエージェント「Muse」を搭載した小型ガジェット「Muse Charm」を米国で発売した。価格は299ドル（約4万8000円）。小型タッチスクリーンやカメラ、指紋センサーを備え、Verizonの5G通信が1年間無料で付帯する。米国以外での販売予定は不明だ。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_52289a99427fd32c",
+      "title": "ZTEのWi-Fiルーターが安い！　Amazonブラックフライデー　Wi-Fi 7ゲーミングルーター「Inazuma BE7200 Pro＋」は1万6999円",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2161053.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-02T00:30:00.000Z",
+      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、ZTEストアページでは、Wi-Fiルーター各種がセール価格で販売されている。なお、紹介する製品はいずれもメッシュ標準規格「Wi-Fi EasyMesh」に対応している。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_907caec5aa4aca31",
+      "title": "Excel、Word、パワポの牙城崩すか――AWS Quick、「AIと共同編集」できるOffice製品群追加",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "summary": "AWSはAIワークスペース「AWS Quick」のアップデートを発表した。「AIエージェントとの共同編集」ができる「Quick Docs」といったオフィスツール群や7業界向け特化型カタログ、HPと連携したオフラインAI機能などを追加する。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_f4005e38b4fdaa70",
+      "title": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-01T23:43:53.000Z",
+      "summary": "AWSは、AIエージェントが企業の定めたルールに従って動作するよう制御する新サービス「AWS Greenlight」をプレビュー公開した。数理論理を用いる自動推論でルールの有効性を検証し、実行時に違反するツール呼び出しを外部からブロックする。自然言語でルールを記述でき、Salesforceなどが検証や導入を進めている。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_a228a2038f5a2c87",
+      "title": "発売150日で1億本　「ギルティ炭酸 NOPE」はなぜ健康志向の時代にヒットしたのか",
+      "url": "https://www.watch.impress.co.jp/docs/topic/2158985.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-01T23:40:00.000Z",
+      "summary": "サントリーが3月に発売した「ギルティ炭酸 NOPE」は、発売から150日で出荷本数1億本を突破しました。令和以降に発売した同社の飲料新商品では、1億本到達までの期間が最短。発売から5カ月時点の調査では、認知率も6割を超えたといいます。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_32454779d5afb1a2",
+      "title": "プラグが180°回転して向きを自在に調整できる回転タップ、サンワサプライが発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2160828.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-01T23:30:00.000Z",
+      "summary": "サンワサプライ株式会社は11月30日、プラグの向きを自由に変えられる180°回転タップ「TAP-B59」（雷ガードなし）と「TAP-B59SP」（雷ガード付き）を発売した。2個セットで、直販サイト「サンワダイレクト」での販売価格は1580円、1880円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_30cf5a8d4b850dc9",
+      "title": "視界に情報がある生活　スマートグラス「Even G2」を7カ月使ってみた【ミニレビュー】",
+      "url": "https://www.watch.impress.co.jp/docs/review/minireview/2159130.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-01T23:20:00.000Z",
+      "summary": "一口にスマートグラスと言っても、大画面で動画や作業に没頭できる画面投影型ARグラスや、通話と音楽に特化したオーディオグラスなど、用途に応じた多様な製品が登場しています。そうした中で、筆者が7カ月前の購入以来、日常的に身につけているのがEven Realitiesの「Even G2」です。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_57afb118901714ed",
+      "title": "今年のMicrosoft年次イベントはなぜ「驚きが少ない」のか　Copilotの注目アプデを総まとめ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003611/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-01T23:00:00.000Z",
+      "summary": "Microsoftの年次イベント「Microsoft Ignite」に参加したMicrosoft MVPの浅田和明氏が注目したCopilotのアップデートとは。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_d7982e13c5679e80",
+      "title": "IT部門の半数超、「AIのROI目標未達」　Forrester予測",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news021.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-01T23:00:00.000Z",
+      "summary": "2027年には半数超のCIOがAI関連のROI目標を達成できないと、Forresterは予測する。AI関連の意思決定者の45％は1年以内にプラスのリターンを見込むが、何が成果を阻むのか。同社が指摘する要因を整理する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_a31e990727aa4ad3",
+      "title": "AIに「人間性」や「道徳」は宿るか、東大・國吉氏が語るフィジカルAIの未来",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news004.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-01T23:00:00.000Z",
+      "summary": "東京大学AIセンター長の國吉康夫氏（ムーンショット目標3のPD）が、フィジカルAIの未来について特別講演を行った。膨大な資源で先行する米中に対し、日本が探るべき独自の「勝ち筋」とは何か。本稿では、國吉氏が次世代ロボットの鍵として掲げる「身体性」「認知発達」「人間性」の3つの視点から日本の戦略をひもとく。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6aa06479fe5140de",
+      "title": "NVIDIA、宇宙AIデータセンターのプラットフォーム「Space Computing」発表",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161040.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-01T23:00:00.000Z",
+      "summary": "NVIDIAは1日(米国時間)、軌道上データセンター向けのコンピューティング・プラットフォーム「NVIDIA Space Computing」を発表した。AIインフラ「NVIDIA Kyber Galaxy」を中核に、ソフトウェアを含めたフルスタックで構成し、衛星データを地球に関する知見へと変換することで、災害対応、気候モニタリング、地理空間研究を支援する。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_78f8b11381624d3c",
+      "title": "6口個々に「オン／オフする曜日・時間」を設定できるコンセントタイマー「TAP-RT1N」、サンワサプライ発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2160825.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-01T22:30:00.000Z",
+      "summary": "サンワサプライ株式会社は12月1日、差込口ごとに電源のオン／オフのタイマー設定ができるコンセントタイマー「TAP-RT1N」を発売した。直販サイト「サンワダイレクト」での販売価格は3万5780円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_62e54bbb88c8b943",
+      "title": "生成AI社員研修、70コース・795レッスンを無料提供　社員の進捗も無料で管理",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/02/2000003590/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-01T22:00:00.000Z",
+      "summary": "多くの企業で生成AIの業務活用が模索される中、社内教育の設計と運用が課題になっている。従来の集合研修や画一的なマニュアル配布では、職種や習熟度に応じた学びを届けるのは難しい。そうした中、こうした課題を解決する無料のAI研修が登場した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_7e2b146903fd22bb",
+      "title": "清水建設は「月200分の作業を10分に短縮」するAIエージェントをどう内製開発した？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/02/2000003595/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-01T22:00:00.000Z",
+      "summary": "多くの企業がAIエージェントの導入を模索するも「自社のどの業務に使えるのか」を見極められずにいる。こうした中、清水建設は2カ月で5つのエージェントを内製開発して月200分の作業を10分に短縮する試算を得た。同社が内製開発を選んだ狙いと、AIエージェントの構築を通じて見えた全社展開の課題とは。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6192c0e2ac2f96d3",
+      "title": "AIがコードを書く時代に、なぜエンジニアを増やす？　Agodaが「下請け開発」を拒絶する理由",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/02/news033.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-01T22:00:00.000Z",
+      "summary": "使うコードの大半をAIが生成し、社員の85％超が毎週AI基盤を使うオンライン旅行大手Agoda。業務効率化が進む一方、同社はエンジニアを増員し、バンコクの約4000人規模の拠点を中心に開発の完全内製化を貫く。外部ベンダーに頼る「下請け開発」を、なぜ拒絶するのか。120種類のAIエージェントが連携する次世代の旅行体験とともに、ダミアン・フィルシュCCOに組織戦略を聞いた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_78184ede80001e77",
+      "title": "TP-Link、挿したままでも邪魔になりにくい小型USB Wi-Fi 6子機「Archer TX10U Nano」発売　12月9日までの予約で15％オフ",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2160950.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-01T22:00:00.000Z",
+      "summary": "ティーピーリンクジャパン株式会社（TP-Link）は、Wi-Fi 6対応で小型のUSB Wi-Fi子機「Archer TX10U Nano」を、12月10日にAmazon.co.jp限定で発売する。販売価格は1800円。12月9日までの予約で15％引きとなる。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_9c99b63037735101",
+      "title": "全国の都道府県警察に、法人からのサイバー攻撃被害通報を受け付ける「サイバー被害110番」開設",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2160954.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-01T21:30:00.000Z",
+      "summary": "警察庁は12月1日、全国の都道府県警察に、法人からのサイバー攻撃による被害通報を受け付ける「法人専用相談・通報窓口サイバー被害110番」を開設した。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_2e860891d9f055f9",
+      "title": "NTTら3社、Open APNに対応する光ネットワークコントローラ技術を開発、大規模実証を実施",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2160866.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-01T21:00:00.000Z",
+      "summary": "NTT株式会社、1FINITY株式会社、日本電気株式会社（NEC）の3社は12月1日、異なるベンダーの光伝送装置を一元的に運用管理できる光ネットワークコントローラ技術を開発し、100万パス規模の実証実験を実施したと発表した。災害による大規模障害の復旧オペレーションを検証し、運用業務工数を従来比で50％削減できることを確認したという。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
       ],
       "priority_score": 50
     },
@@ -176,26 +1294,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_fed78b09b2825b31",
-      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-01T07:00:00.000Z",
-      "summary": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時間削減などを確認した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 60
-    },
-    {
       "id": "item_12a5c82adf960486",
       "title": "NVIDIA、米国外のAIクラウドにGPUの所在地確認ツールを義務化",
       "url": "https://www.watch.impress.co.jp/docs/news/2160848.html",
@@ -235,105 +1333,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_5befa7cac2c07bd5",
-      "title": "アマゾン、AIと共同作業できるオフィスツール　文書・表計算・スライド作成",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160839.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T05:15:00.000Z",
-      "summary": "AWSは11月30日(米国時間)、ビジネス向けAIワークスペース「AWS Quick」の新機能として、AIエージェントとの共同作業を前提とした文書作成ツール「Quick Docs」、表計算ツール「Quick Sheets」、プレゼンテーション作成ツール「Quick Slides」を発表した。Quick Docsは12月、Quick SheetsとQuick Slidesは2027年1月にプレビュー…",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_fe9d2d9aa9897e3a",
-      "title": "L.L.Bean日本支社、27年2月に事業終了　店舗は閉店",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160844.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T05:00:06.000Z",
-      "summary": "エル・エル・ビーン・インターナショナル日本支社(L.L.Bean日本支社)は、2027年2月をもって事業を終了すると発表した。L.L.Beanオンラインストア、直営店舗、Amazon店、ZOZOTOWN店、楽天市場店、Rakuten Fashion店は順次営業を終了する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_ec656583a679351f",
-      "title": "AIコードエディタ「Cursor」改め「Grok Build」に　チーム開発を強化",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160834.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T04:56:15.000Z",
-      "summary": "SpaceX Super Intelligence(SpaceXSI)は30日(現地時間)、AIコードエディタ「Cursor」を「Grok Build」に名称変更した。SpaceXSIとCursorのAIコーディング製品を同ブランドに統合するとともに、パフォーマンスの向上やチームでの共同開発に向けた機能強化を行なう。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_131997f4293bb824",
-      "title": "東急「電車とバスの博物館」休館",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160819.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T04:25:44.000Z",
-      "summary": "東急は、田園都市線 宮崎台駅に直結する「電車とバスの博物館」について、27年3月1日から休館する。現在はリニューアルに向けた検討を進めている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_d034d18cbcddb2e3",
-      "title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-01T04:07:26.000Z",
-      "summary": "ここ数年は応募数・AIを活用した作品数ともに増え続けていた。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8e4072f0e982d228",
-      "title": "アップル、(RED)の新製品5モデルを発売　AirPodsやApple Watch",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160793.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T03:50:23.000Z",
-      "summary": "Appleは、世界エイズデーと(RED)との連携20周年にあわせ、AirPods Max 2やApple Watch Series 12など5製品の(RED)モデルを発売した。(RED)は、企業と連携してエイズ対策の資金を集める取り組みで、対象製品の売上の一部がグローバルファンドに寄付される。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_e0c715ea309d2e6b",
       "title": "ケーブルトレーなど、サンワダイレクトのデスクまわり整理グッズがAmazonブラックフライデーに　天板の下に設置できるキーボードスライダーも",
       "url": "https://internet.watch.impress.co.jp/docs/shopping/2160674.html",
@@ -346,38 +1345,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_90925cb08e79de11",
-      "title": "三井住友カード、Oliveなど2つのVisa Infiniteにメタルカード",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160785.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T03:30:20.000Z",
-      "summary": "三井住友カードは、「Oliveフレキシブルペイ Visa Infinite」と「三井住友カード Visa Infinite」のユーザー向けに、12月1日からメタルカードの提供を開始した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_88f0d8e039c0c96d",
-      "title": "三井住友カード、物理カード決済でもコンビニ7%還元の55歳以上向けプラン",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160768.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T03:14:45.000Z",
-      "summary": "三井住友カードは、55歳以上限定の「55プラン(ゴーゴープラン)」を12月1日に開始する。「三井住友カード(NL)」「三井住友カード ゴールド(NL)」の商品性を維持しながら、対象のコンビニ・飲食店でカード現物によるタッチ決済や差し込みでの支払いでも7%ポイント還元の対象となるほか、紙の利用代金明細書の無料発行や券面へのカード番号印字に対応する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
@@ -434,22 +1401,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_b764cc1e0666fb1a",
-      "title": "LINE、プロフィール閲覧を防ぐ「プレミアムブロック」　当面無料",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160752.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T02:53:31.000Z",
-      "summary": "LINEヤフーは、通常の「ブロック」機能に加え、自分のプロフィールが相手の「友だちリスト」上に表示されなくなる「プレミアムブロック」を12月2日から「LINEラボ」で提供開始する。LINEラボでの提供期間中は、すべてのLINEユーザーが無料で利用できる。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_37c2401cc8ef3c35",
       "title": "エレコムの無線・有線トラックボールマウスがセール中！　Amazonブラックフライデー　直径52mmの大型ボール採用の静音トラックボールマウス「HUGE PLUS」は1万6800円",
       "url": "https://internet.watch.impress.co.jp/docs/shopping/2160672.html",
@@ -462,25 +1413,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_d304a760b30ddb7b",
-      "title": "Cursorが「Grok Build」にリニューアル　「イチから書き直した」ことで高速化",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-01T02:24:24.000Z",
-      "summary": "SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "教材",
-        "ツール"
       ],
       "priority_score": 50
     },
@@ -517,366 +1449,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_31b9d841393a42a6",
-      "title": "すららネット、ICT教材「すらら」を活用した自宅学習による出席扱い47都道府県で認定確認",
-      "url": "https://ict-enews.net/2026/12/01surala-23/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:20:13.000Z",
-      "summary": "AIを活用したアダプティブなICT教材を開発・提供するすららネットは11月30日、ICT教材「すらら」を活用した自宅での学習が、学校長の判断により指導要録上の出席扱いとして認められ […]",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_9f449d488191d135",
-      "title": "不登校生の理想の学習支援は「学校復帰を強制しない伴走指導」が78% =スタディチェーン調べ=",
-      "url": "https://ict-enews.net/2026/12/01studychain-3/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:20:02.000Z",
-      "summary": "HUSTARは11日28日、不登校の中高生とその保護者を対象に、現在の主な学習方法、学習再開の障壁、学習を継続できた要因、理想の学習支援を尋ねた、家庭学習の実態を発表した。 それに […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_489ef8b63f38858a",
-      "title": "中高一貫生の62%が一般的な塾で「学校の進度・教材と合わない」経験 =スタディチェーン調べ=",
-      "url": "https://ict-enews.net/2026/12/01studychain-2/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:19:50.000Z",
-      "summary": "HUSTARは11月28日、中高一貫生を対象に、学校独自教材の理解度、現在の通塾状況、一般的な塾でのミスマッチ経験、塾に求める指導内容、独自教材の対策で困っている点を尋ねた学校教材 […]",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_ee098cb505ae8c15",
-      "title": "障がい者支援施設職員向けeラーニング「サポカレ」新コンテンツ「感染症予防（新版）」制作",
-      "url": "https://ict-enews.net/2026/12/01npo-jinzai-2/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:19:21.000Z",
-      "summary": "障がい福祉サービス施設で働く支援員のためのeラーニング「サポーターズカレッジ（サポカレ）」を運営するNPO人材開発機構は11月30日、新たな研修コンテンツ「感染症予防」を制作したと […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_a15c11da80c03799",
-      "title": "Yozora Finance、富士見中・高の日経STOCKリーグ勉強会に「モモンガサーチ」提供",
-      "url": "https://ict-enews.net/2026/12/01yozora-finance/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:19:10.000Z",
-      "summary": "Yozora Financeは11月30日、山崎学園 富士見中学校高等学校で開かれた日経STOCKリーグに向けた勉強会にて「モモンガサーチ」の一部機能を提供したと発表した。 勉強会 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_9b2f8203daf838a7",
-      "title": "京都先端科学大学、工学部の学生がセンサー応用技術の国際コンテストで優勝",
-      "url": "https://ict-enews.net/2026/12/01kuas/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:18:57.000Z",
-      "summary": "京都先端科学大学は11月27日、同学 工学部 機械電気システム工学科4年のKoo Joseph Arthurさん（インドネシア出身）がリーダーを務めるチームが、11月11日～13日 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c41283327c98e9e4",
-      "title": "岡山県立笠岡工業高校、半導体教育に「GAKUSEE MI」を導入　コンテストで好成績",
-      "url": "https://ict-enews.net/2026/12/01k-idea/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:18:47.000Z",
-      "summary": "木村情報技術は11月27日、2026年10月に開催された「さんフェアSAGA2026（第36回全国産業教育フェア佐賀大会）」の「全国高校生DI選手権大会」で、岡山県立笠岡工業高等学 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_a3fbff98b6ab1327",
-      "title": "東京大学 松尾・岩澤研究室、「AI Business Insights AI経営寄附講座 2027」開講",
-      "url": "https://ict-enews.net/2026/12/01u-tokyo-3/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:18:37.000Z",
-      "summary": "東京大学 大学院 工学系研究科 松尾・岩澤研究室（松尾研）は11月27日、AIを経営・ビジネスに活用するための最新知見を体系的に学ぶ「AI Business Insights AI […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_79cd7ba435286df0",
-      "title": "IIBC、2027年度のTOEIC Programの公開テスト試験日を公開",
-      "url": "https://ict-enews.net/2026/12/01iibc-4/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:18:26.000Z",
-      "summary": "国際ビジネスコミュニケーション協会（IIBC）は11月27日、2027年度のTOEIC Programの公開テスト試験日を公開した。 TOEIC Programは、TOEIC Li […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_57796de605d12e9d",
-      "title": "武蔵野大学、生成AIを活用した独自学修支援サービス「AI先輩」バージョンアップ",
-      "url": "https://ict-enews.net/2026/12/01musashino-u-2/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:18:16.000Z",
-      "summary": "武蔵野大学は11月27日、通信教育部の心理学専攻の学生を対象に、OpenAI社のGPTsをベースに開発した独自の学修支援サービス「AI先輩」のバージョンアップを発表した。 「AI先 […]",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "生成AI",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_391985bbdd090bbb",
-      "title": "DPVR、学校向けロボット実習キット「EduRobo VR Kit」を発表",
-      "url": "https://ict-enews.net/2026/12/01dpvr/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:18:06.000Z",
-      "summary": "DPVRは11月27日、学校やSTEM教育事業者向けの実習キット「EduRobo VR Kit」を発表した。連携対応済みのVR機器「E4」と卓上ロボットアームを、制御・連携用ソフト […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_2398024940bf7fca",
-      "title": "ルークス志塾、「名古屋大学 推薦入試対策無料相談会」をオンラインで開催",
-      "url": "https://ict-enews.net/2026/12/01loohcs-2/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:17:54.000Z",
-      "summary": "ルークス志塾は、名古屋大学の学校推薦型選抜を検討する受験生に向けて、「名古屋大学 推薦入試対策無料相談会」を12月7日・10日・15日にオンラインで開催する。 本相談会では、名古屋 […]",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "共通テスト",
-        "入試"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0e31a644735b0759",
-      "title": "DIT、北海道・七飯町で小学生向けドローン体験教室を12月25日開催",
-      "url": "https://ict-enews.net/2026/12/01dit/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:17:43.000Z",
-      "summary": "デジタル・インフォメーション・テクノロジー（DIT）は、12月25日北海道亀田郡七飯町の大沼婦人会館で開催される小学生向け体験イベント「大沼アクションワールド！」（主催：七飯町地域 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_3117c32b2bd6431f",
-      "title": "RATIO Lab.、情報処理安全確保支援士試験の学習アプリ「ゲームでセキスペ！」一般公開",
-      "url": "https://ict-enews.net/2026/12/01ratio-lab/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:17:31.000Z",
-      "summary": "RATIO Lab.（レシオラボ）は11月29日、情報処理安全確保支援士試験の学習Webアプリ「ゲームでセキスペ！」を一般公開していると発表した。 教材を読み、問題を解き、復習する […]",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_876cff9b917a1ded",
-      "title": "フロレンティナ、情報サイト「AI-Ready.jp」で無料オンライン研修「AI研修」提供開始",
-      "url": "https://ict-enews.net/2026/12/01florentyna/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:17:16.000Z",
-      "summary": "フロレンティナは11月30日、運営する情報サイト「AI-Ready.jp」で、無料のオンライン研修「AI研修」の提供を開始した。 生成AIを仕事で安全に使うための基礎から、職種別・ […]",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "生成AI",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_3e5a0ce10e2dde6a",
-      "title": "ウォーカー、3分で脳を追い込む脳トレアプリ「鬼の脳トレ」を配信開始",
-      "url": "https://ict-enews.net/2026/12/01walker/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:17:01.000Z",
-      "summary": "ウォーカーは11月30日、ゲームブランド「MukashiGames」の第3作として、脳トレアプリ「鬼の脳トレ」をApp Store で配信していると発表した。Android 版は準 […]",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_2f3d3c811a0c2171",
-      "title": "ネイティブキャンプ、友達と話すように英会話を楽しめる新アプリ「AMI」リリース",
-      "url": "https://ict-enews.net/2026/12/01nativecamp-11/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:16:49.000Z",
-      "summary": "レッスン回数無制限のオンライン英会話サービス「ネイティブキャンプ英会話」を展開するネイティブキャンプは11月30日、1回10分、友達と話すような感覚で英会話を楽しめる新サービス「A […]",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_1aa47b267ef8ccac",
-      "title": "まなクロ、自分たちの授業のために作ったビデオ通話アプリ「meeboard」公開",
-      "url": "https://ict-enews.net/2026/12/01manakuro/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:16:36.000Z",
-      "summary": "まなクロは11月30日、家庭教師と少人数授業のためのビデオ通話アプリ「meeboard（ミーボード）」を公開したと発表した。 先生と生徒が顔を見ながら同じボードに書き込め、板書はク […]",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_3de8d3ebfef05817",
-      "title": "イーオン、子ども向けにオンライン校キッズクラスで「はじめての英検4級/5級対策コース」開講",
-      "url": "https://ict-enews.net/2026/12/01aeonet-4/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:16:25.000Z",
-      "summary": "英会話教室を運営するイーオンは11月30日、初めて英検に挑戦する子どもに向けて、オンライン校のキッズクラスで「はじめての英検4級/5級対策コース」を開講していると発表した。 202 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8183fd86383ec643",
-      "title": "kumapri、学習教材「くまプリ」と定額制レンタルプリンター「スリホ」が業務提携",
-      "url": "https://ict-enews.net/2026/12/01kumapri/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-01T01:16:13.000Z",
-      "summary": "kumapriが提供する学習教材「くまプリ」と、C-mindが運営する定額制レンタルプリンター「スリホ」は11月30日、教育・発達支援の現場を支えるため業務提携を結んだと発表した。 […]",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_a3fa3efd6aa5bf10",
-      "title": "ChatGPT誕生から4年 12億人が使うプラットフォームの歩みと問われる課題",
-      "url": "https://www.watch.impress.co.jp/docs/topic/2160637.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T01:07:46.000Z",
-      "summary": "ChatGPTが誕生から4周年を迎えた。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "生成AI",
-        "AI活用",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 60
-    },
-    {
       "id": "item_7a84320c265f2564",
       "title": "WD（Western Digital）の内蔵HDDがAmazonブラックフライデーに！　「WD Blue」8TBが4万4990円など",
       "url": "https://internet.watch.impress.co.jp/docs/shopping/2160669.html",
@@ -889,333 +1461,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_7dc19797986cf296",
-      "title": "ステッドラー、六角軸「HEXAGONAL ボールペン」",
-      "url": "https://www.watch.impress.co.jp/docs/news/2158868.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-01T00:00:00.000Z",
-      "summary": "ステッドラーは、六角軸のヘキサゴナル シャープペンシルに続くヘキサゴナルシリーズのノック式油性ボールペン「HEXAGONAL ボールペン」を11月下旬に発売した。価格は3,960円。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_529ba999abaa6aa7",
-      "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約　BBCやAP通信など",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T23:31:38.000Z",
-      "summary": "Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれないが、今後提携を拡大する方針だ。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_6205f01b1924fbf5",
-      "title": "カード情報「非保持」でも安心ではない PCI DSSが問う“見逃しがちな保存場所”",
-      "url": "https://www.watch.impress.co.jp/docs/topic/2160162.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-30T23:20:00.000Z",
-      "summary": "クレジットカードの国際的なセキュリティ基準である「PCI DSS(Payment Card Industry Data Security Standard)」。アメリカン・エキスプレス、Discover、JCB、Mastercard、Visaという国際カードブランド5社が立ち上げて運用しているセキュリティ基準だ。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8794fbfc5c6afa07",
-      "title": "デジ庁のAI「源内」がまさかの擬人化　「メロい」「漫画出している場合じゃない」など賛否　「ネギま！」作者の政務官が描き下ろし",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T23:00:00.000Z",
-      "summary": "デジタル庁は、擬人化された政府職員向けのAI基盤「源内」が政府内の課題を解決する様子を描いた漫画を公式XやInstagramで公開した。",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "校務DX",
-        "GIGA",
-        "行政",
-        "文科省"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_f8341c9813e05d83",
-      "title": "大阪城東部でアリーナ整備へ　三菱地所ら5社が優先交渉権者に",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160613.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-30T23:00:00.000Z",
-      "summary": "Osaka Metroは、大阪城東部地区1.5期開発のB地区事業について、三菱地所を代表とする5社のグループを優先交渉権者に選定した。今後、5社とのパートナーシップのもと、収容規模1万人以上の多目的アリーナを核とした開発を進める。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_5f3d98e790faa09b",
-      "title": "「レバーを握って滑らせるだけ」各種光ファイバコネクタ対応のクリーナー、サンワサプライが発売",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2160476.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T23:00:00.000Z",
-      "summary": "サンワサプライ株式会社は11月26日、光ファイバコネクタクリーナー「HKB-CLEAN2」を発売した。直販サイト「サンワダイレクト」での販売価格は1万7050円。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_478c66af12288b48",
-      "title": "Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T22:52:34.000Z",
-      "summary": "Googleは、Google検索やマップ、ショッピングなどの利用履歴について、履歴の保存を維持したまま生成AIモデルのトレーニングへの利用だけを拒否できる新設定を追加すると発表した。今後数カ月かけて世界で段階的に提供する",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用",
-        "教育ニュース"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_e0c4e1398bd94a4a",
-      "title": "サンワサプライ、HDMI・DisplayPort兼用ポートを備えたUSB Type-Cハブ「400-HUBCP59BK」発売",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2160547.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T22:30:00.000Z",
-      "summary": "サンワサプライ株式会社は11月27日、HDMIとDisplayPortのどちらも1つの端子に接続できるUSB Type-Cハブ「400-HUBCP59BK」を発売した。直販サイト「サンワダイレクト」での販売価格は4580円。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8b628e52134bb8e6",
-      "title": "キオクシア技師長「夢というか野望がある」　AI時代に描く、SSDの勝ち筋",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/01/news019.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T22:00:00.000Z",
-      "summary": "キオクシアでSSD開発に携わる技師長が「夢というか野望がある」と語った。SSDが活躍する領域を広げたい同社は、AI時代にどのような勝ち筋を描いているのか。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_115181750cd2c089",
-      "title": "ロッテが挑む「AI駆動型変革」　現場主導の内製開発を共通基盤の改善につなぐ設計論",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T22:00:00.000Z",
-      "summary": "商品開発の中核を担う研究部門で、本来の業務に割ける時間が約2割にまで落ち込んでいたロッテ。部門をまたぐ調整や書類確認に忙殺される現状を打破するため、同社は6つのAIエージェントによる業務プロセスの再構築に踏み切った。ICT部門ではなく事業部門が主導する、内製開発の裏側に迫る。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0176febbc02c50eb",
-      "title": "米ニューヨーク・タイムズ紙、Photoshop最新版を利用しないよう関係者に通達。その理由は？ やじうまWatchの記事に注目が集まる【アクセスランキング】",
-      "url": "https://internet.watch.impress.co.jp/docs/news/ranking/2160323.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T21:55:00.000Z",
-      "summary": "前週に閲覧数の多かった記事を、カテゴリーごとに上位5位までレポートします。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_abef87b75168964b",
-      "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T21:45:54.000Z",
-      "summary": "Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで明らかにした。セキュリティやアライメント強化のための自主措置で、連邦レベルのAI規制5原則も提案。公開は同社の暗号解読に関するうわさが広がる最中だった。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用",
-        "セキュリティ",
-        "情報モラル",
-        "教育ニュース"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e3cea78d4a5f2d0d",
-      "title": "バッファロー、10GbE×2ポートを標準搭載した法人向けNAS「TeraStation WS6010」シリーズ発売",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2159979.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T21:05:00.000Z",
-      "summary": "株式会社バッファローは、「Windows Server IoT 2025 for Storage」を搭載し、10GbE×2ポートとDDR5 8GBメモリを標準搭載した法人向けNAS「TeraStation WS6010」シリーズの4ドライブラックマウントモデルを12月中旬より順次発売する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_9fef59ec69c6fce8",
-      "title": "Scale-up Network（6）「UALoE」とは何か？　その意外な出自と、Helios発表を急いたAMDの事情【ネット新技術】",
-      "url": "https://internet.watch.impress.co.jp/docs/column/nettech/2156777.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T21:00:00.000Z",
-      "summary": "前回はUALinkの概要を紹介したが、ここで触れていなかったのがUALoEである。UALoEは「UALink over Ethernet」であるが、実はこの規格は、UALink Consortiumで策定されているものではない。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_f2ceed9c6fb575ba",
-      "title": "渋谷区役所の隣に34階タワーマンション　小学校と一体で再開発",
-      "url": "https://www.watch.impress.co.jp/docs/news/2160607.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-11-30T12:26:40.000Z",
-      "summary": "東京 渋谷の渋谷区役所に隣接した小学校とタワーマンションなどの一体整備がスタートする。東京渋谷区で計画を進めている「公園通り西地区第一種市街地再開発事業」が、11月27日に東京都知事より権利変換計画の認可を受けた。再開発組合に特定業務代行者/参加組合員として参画している東急不動産が発表し、2032年度の完成を目指す。",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "教育ニュース"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_47aecd5298653271",
-      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開　人間は「人にしかできない作業を全力で」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T12:07:52.000Z",
-      "summary": "ハンバーグチェーン「びっくりドンキー」の公式Xアカウントは、ロボットが人間の代わりに調理する「ハンバーグロボットシステム」の実機映像を公開した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_21819e65588a407f",
-      "title": "IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2160549.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T07:44:47.000Z",
-      "summary": "株式会社インターネットイニシアティブ（IIJ）は11月30日、一部のISP・ケーブルテレビ事業者に提供する「ISP向けMailSaaSソリューション」のサーバー1台が第三者による不正アクセスを受けたと発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0d4c4fe6317afc0d",
-      "title": "「ゴールドブレンド」などネスカフェのインスタントコーヒーがAmazonブラックフライデーで安い！　定番「ゴールドブレンド」瓶入り115gは1020円から",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2160287.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T06:30:00.000Z",
-      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、ネスカフェストアでは同ブランドのインスタントコーヒーなどがセール対象となっている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_3a197c6f2d8b245a",
-      "title": "日本企業のAIエージェント活用、なぜ部分最適で止まるのか？　ServiceNow Japan社長に聞いた",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T05:55:00.000Z",
-      "summary": "AIエージェントの活用は広がり始めたが、日本企業ではサイロ化した業務やシステムが壁となり、部分最適にとどまる懸念がある。全体最適に広げ、ROIを出すための勘所はどこにあるのか。ServiceNow Japan社長に聞いた。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
       ],
       "priority_score": 50
     },
@@ -1237,226 +1482,6 @@
         "入試"
       ],
       "priority_score": 80
-    },
-    {
-      "id": "item_5947f524b73bbecc",
-      "title": "NHK文化センター、不正アクセスで受講者の氏名・住所など個人情報約121万人分漏えい、サイトは閉鎖中",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2160435.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T04:14:32.000Z",
-      "summary": "NHK文化センターは11月29日、公式Xアカウントで個人情報漏えいについて情報を発表した。ウェブサイトは、記事公開時点では緊急メンテナンスのため閉鎖中。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_219bc801e717845f",
-      "title": "Sakana AIが防衛子会社「Sakana Defense」設立　代表は伊藤錬氏",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T04:02:32.000Z",
-      "summary": "Sakana AIが防衛・インテリジェンス領域に特化した子会社「Sakana Defense」を設立。代表取締役社長には共同創業者で社長の伊藤錬氏が就いた。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c2ff302f2caa3456",
-      "title": "3D CADモデル上で設計リスクとその根拠を可視化、AI設計レビュー技術で特許取得",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news012.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T04:00:00.000Z",
-      "summary": "AIONAは、製造業向け設計支援AIエージェント「REVY」に関連する技術で特許を取得した。3D CADモデルの形状や部位と技術文書に蓄積された知見を結び付け、設計上のリスクがある箇所とその根拠を提示する技術だ。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_97f9f5b56dc4264c",
-      "title": "「iPhone」SIMフリーモデルがAmazonブラックフライデーに登場！　「iPhone 16 Plus」128GB版が12万1900円など",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2160284.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T03:30:00.000Z",
-      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、Appleストアページでは現在、同社のSIMフリースマートフォン「iPhone Air」がセール中だ。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_45a0dee299eba263",
-      "title": "AIエージェントの横暴が原因？ レストラン予約がオンラインから電話へと回帰する兆候【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2160355.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T03:01:26.000Z",
-      "summary": "AIエージェントが引き起こす数々のトラブルが原因で、レストランの予約がオンラインから電話に回帰する兆候があることを、海外メディアが報じている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_960e55b4f05e9002",
-      "title": "キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは",
-      "url": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T03:00:00.000Z",
-      "summary": "キオクシアは11月26日、NVIDIAと手を組んで「AIシステムが抱える課題」の解決に取り組むと発表した。キオクシアの高性能SSDをどう生かそうとしているのか。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_ce6d3279418e46cd",
-      "title": "破産した米AIチャットサービス、未成年者を含むユーザーの会話ログを競売にかける計画が波紋【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2160353.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T02:59:20.000Z",
-      "summary": "破産したAIチャットサービスがユーザーのプライベートな会話ログを競売を通じて売却しようとしていることが分かり、波紋を呼んでいる。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_92e3beec9e3cc471",
-      "title": "QNAPのNASキットがAmazonブラックフライデーでお得に　メモリ4GBを搭載した2ベイNASキット「TS-216G/AZ」は5万1500円",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2160280.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-11-30T02:30:00.000Z",
-      "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、QNAPストアページでは同社のNASキットがセール価格で販売中だ。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_181a67ae60bbee86",
-      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T02:00:49.000Z",
-      "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b127433010e74ee2",
-      "title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "summary": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_1c7a5acd6a678c35",
-      "title": "AI時代の「緊急パッチ」、どう対応？　企業が事前に決めておくべき3つのこと",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-29T23:00:00.000Z",
-      "summary": "AI時代に相次ぐ「緊急パッチ」にどのように対応すれば良いのか。直近の事例を踏まえ、企業が決めておくべきことを解説する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b8a0b2930e1db5ba",
-      "title": "プログラミングの楽しみは失われた？　Claude Codeで変わるエンジニアの役割と生き残り方",
-      "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-29T22:00:00.000Z",
-      "summary": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_046270b57542758e",
-      "title": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-11-29T22:00:00.000Z",
-      "summary": "米Autodeskは、イタリア・ローマで開催した鉄道業界向けの年次カンファレンス「Autodesk Rail Summit 2026」で、現行製品を連携させた鉄道設計のライブデモや開発中の機能を披露した。「データ基盤」「インテリジェントモデリング」「AI」の3層からなる技術戦略を軸に、点群からの線路形状の抽出や設計変更に追従するモデルの構築、AIによる設計支援などの取り組みを紹介する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
     },
     {
       "id": "item_d67dc5b5b68d67e7",
@@ -1766,26 +1791,6 @@
         "授業実践",
         "情報Ⅰ",
         "教材"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c95583b9b1a19f57",
-      "title": "「偏差値100超え」ってありえる？ ── 70点でもマイナスになるワケ【パソコン部・マンガ】",
-      "url": "https://note.com/plum_tree/n/n82267a6dad92",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-11-05T04:51:30.000Z",
-      "summary": "学校の模試で「数学の偏差値100が出た」という噂を聞きつけたパソコン部のカナさんとケンタさん。「偏差値って100を超えるの？」「ゼロもあるの？」と盛り上がっているところへ、山田先生がやってきて……。 続きをみる",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材",
-        "共通テスト",
-        "入試",
-        "教育ニュース"
       ],
       "priority_score": 50
     }
