@@ -1,32 +1,14 @@
 {
-  "generated_at": "2026-12-03T11:09:49.485Z",
+  "generated_at": "2026-12-03T20:48:22.194Z",
   "total": 103,
   "items": [
-    {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-03T11:09:40.750Z",
-      "summary": "",
-      "starred": false,
-      "category": "admin",
-      "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
-      ],
-      "priority_score": 60
-    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-03T11:09:40.750Z",
+      "published_at": "2026-12-03T20:48:12.404Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +25,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-03T11:09:40.750Z",
+      "published_at": "2026-12-03T20:48:12.404Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +36,42 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-03T20:48:12.403Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_195506b94ebb2189",
+      "title": "メルカリ、アカウントやパスキー復旧にスマホのマイナカード利用する新方式",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161728.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-03T12:31:59.000Z",
+      "summary": "フリマアプリ「メルカリ」は、Digital Credentials API(DC API)を活用し、スマートフォンのマイナンバーカードで、利用者本人の操作であることを確かめる仕組みを導入した。第1弾として、なりすましの標的になりやすいアカウントやパスキーの復旧時に適用し、利用者のアカウントが乗っ取られることを防ぐ。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_3adaefc114c4653d",
@@ -1274,22 +1292,6 @@
       "source_name": "Impress Watch",
       "published_at": "2026-12-02T11:22:00.000Z",
       "summary": "11月27日からスタートしたアマゾン年末最大のセール「Amazon ブラックフライデー」。Amazonプライム会員向けに、食品や家電、ファッション、Amazonデバイスなど多くの製品がセール価格になります。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_768bc68d607c9b65",
-      "title": "14万円のWi-Fi 8対応ハイエンドルーター　TP-Linkから27年1月登場",
-      "url": "https://www.watch.impress.co.jp/docs/news/2161343.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-02T09:44:45.000Z",
-      "summary": "ティーピーリンクジャパンは12月2日、次世代無線LAN規格「Wi-Fi 8」に対応する新製品12モデルを発表した。家庭向けの「Archer」「Deco」と法人向けの「Omada」で展開する。同社初のWi-Fi 8ルーター「ARCHER 8 ULTRA (Archer BN800)」は12月14日に予約受付を開始し、2027年1月28日に発売予定。価格は140,800円。",
       "starred": false,
       "category": "tech",
       "tags": [
