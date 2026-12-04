@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-04T10:29:12.486Z",
+  "generated_at": "2026-12-04T17:50:13.718Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-04T17:50:04.734Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-04T10:29:03.060Z",
+      "published_at": "2026-12-04T17:50:04.734Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -25,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-04T10:29:03.060Z",
+      "published_at": "2026-12-04T17:50:04.734Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,36 @@
       "priority_score": 60
     },
     {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-04T10:29:03.059Z",
-      "summary": "",
+      "id": "item_6cd155cf4aa25e1f",
+      "title": "楽天市場・楽天トラベル「スーパーSALE」開始　ヒーター半額・宿泊35%オフ",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162044.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-04T11:00:00.000Z",
+      "summary": "楽天市場・楽天トラベルは、12月4日20時から「スーパーSALE」を開始します。楽天市場では11日1時59分まで、楽天トラベルでは28日9時59分まで、多くのセールが実施されます。",
       "starred": false,
-      "category": "admin",
+      "category": "tech",
       "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
+        "テクノロジー",
+        "デジタル"
       ],
-      "priority_score": 60
+      "priority_score": 50
+    },
+    {
+      "id": "item_9621a4ff05216e4f",
+      "title": "割れない皿「ARAS」、鏡ピカッとクロス、スガキヤ　編集部：加藤【ブラックフライデーほしいもの】",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161787.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-04T10:25:00.000Z",
+      "summary": "11月27日からスタートしたアマゾン年末最大のセール「Amazon ブラックフライデー」。Amazonプライム会員向けに、食品や家電、ファッション、Amazonデバイスなど多くの製品がセール価格になります。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_12c92a555f53e60c",
@@ -1350,42 +1382,6 @@
         "教育ニュース"
       ],
       "priority_score": 70
-    },
-    {
-      "id": "item_0b80df0bfabdc2db",
-      "title": "109シネマズ、不正アクセス影響で週末の新規チケット販売を停止",
-      "url": "https://www.watch.impress.co.jp/docs/news/2161702.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-03T08:08:08.000Z",
-      "summary": "109シネマズは3日、運営するシステムが第三者による不正アクセスを受けた問題の影響で、12月4日(金)～6日(日)上映分の新規チケット販売を停止した。情報漏えいの調査や対応のための措置で、7日(月)以降のチケット販売や営業については改めて告知する。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_26fcaed56dbead12",
-      "title": "LINEカレンダー、スマホ内の写真からAIが予定を自動検出",
-      "url": "https://www.watch.impress.co.jp/docs/news/2161681.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-03T07:43:16.000Z",
-      "summary": "LINEヤフーは、「LINEカレンダー」アプリに、スマートフォン内の写真やスクリーンショットからAIが予定候補を自動で抽出する新機能「Calendar AI」を12月中旬から順次提供する。予定の登録忘れや入力の手間を減らす。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
     },
     {
       "id": "item_1b3fbbcf8ed44342",
