@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-05T17:51:41.755Z",
+  "generated_at": "2026-12-06T01:59:21.576Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-06T01:59:11.868Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-05T17:51:31.908Z",
+      "published_at": "2026-12-06T01:59:11.868Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -25,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-05T17:51:31.908Z",
+      "published_at": "2026-12-06T01:59:11.868Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,92 @@
       "priority_score": 60
     },
     {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-05T17:51:31.907Z",
-      "summary": "",
+      "id": "item_d0fb71b2e266eda5",
+      "title": "チープカシオにバー型グラフィック表示の新型「LF-40W」",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161350.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-06T01:00:00.000Z",
+      "summary": "カシオ計算機は、「CASIO CLASSIC」の新製品として、時刻表示とグラフィック表示を融合した液晶ディスプレイを搭載する「LF-40W」を発売した。電池駆動のクオーツ式腕時計。3色がラインナップされ、価格はそれぞれ4,400円。",
       "starred": false,
-      "category": "admin",
+      "category": "tech",
       "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
+        "テクノロジー",
+        "デジタル"
       ],
-      "priority_score": 60
+      "priority_score": 50
+    },
+    {
+      "id": "item_5baa80981fb6d4f0",
+      "title": "新型「iPad mini」は\"悲願\"の極小PCなるか? フォルダブル使いが試した作業力【ミニレビュー】",
+      "url": "https://www.watch.impress.co.jp/docs/review/minireview/2160558.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-06T00:30:00.000Z",
+      "summary": "アップルから11月6日に発売された、A20 Proチップ搭載の新型「iPad mini」。今回、シリーズ初となるNano-textureガラスを採用したWi-Fiモデル(256GB)を購入しました。価格はApple Storeで153,800円。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c675604db0f78c6d",
+      "title": "OpenAI「dots」の開放とエージェント分散化への不安",
+      "url": "https://www.watch.impress.co.jp/docs/topic/watchplus/2161795.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-06T00:00:00.000Z",
+      "summary": "Impress Watchニュースレターに掲載した記事です。ニュースレターは無料で、毎週編集部員が会員向けのコラムなどをお送りしています。登録はこちらから。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_ca2ef7c5b1f29da9",
+      "title": "109シネマズ、個人情報170万件漏えいの可能性　12月9日まで全劇場休館",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162284.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-05T23:00:00.000Z",
+      "summary": "映画館/シネマコンプレックスの109シネマズは5日、不正アクセスによる個人情報漏えいについて第2報を発表した。調査の結果、109シネマズ シネマポイントカードの会員情報約170万件の漏えいの可能性が高いという。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_106553dba535dc4b",
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-05T22:42:25.000Z",
+      "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_6695e48f8bfb6cce",
@@ -549,40 +637,6 @@
         "LLM",
         "AI活用",
         "教育ニュース"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_7c75e202ade5b611",
-      "title": "トライアル×西友 合体スーパー、埼玉初の小手指店　巣鴨も同日開業",
-      "url": "https://www.watch.impress.co.jp/docs/news/2161942.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-04T03:27:09.000Z",
-      "summary": "トライアルホールディングス傘下の西友は、トライアルと西友の強みを融合したフォーマットの「トライアル西友 小手指店」(埼玉県所沢市)、「トライアル西友 巣鴨店」(東京都豊島区)を、12月4日にオープンした。ともに24時間営業・年中無休。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_17d98a2db8a75bd8",
-      "title": "Meta、AIエージェント専用の小型端末「Muse Charm」　299ドル",
-      "url": "https://www.watch.impress.co.jp/docs/news/2161917.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-04T03:15:41.000Z",
-      "summary": "Metaは、パーソナルAIエージェント「Muse」専用の小型デバイス「Muse Charm」を米国で発売した。価格は299ドル(約4.8万円)。MuseのWebサイトで先行販売しており、3日(米国時間)からは直営店舗「Meta Lab」でも販売する。対象は18歳以上で、初回生産分は数量限定。",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "校務DX",
-        "GIGA"
       ],
       "priority_score": 50
     },
@@ -1108,22 +1162,6 @@
       "priority_score": 60
     },
     {
-      "id": "item_a263f040b28666b8",
-      "title": "タイガー、保冷ボトル×ウォーターサーバー連携で健康管理　給水を可視化",
-      "url": "https://www.watch.impress.co.jp/docs/news/2161696.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "summary": "タイガー魔法瓶とウォータースタンドは、タイガーが新開発したRFIDタグ内蔵「アルゴン断熱ボトル」と、ウォータースタンドの浄水型ウォーターサーバーをIoT連携させ、給水を記録・可視化する「TIGER Hydro-View」の実証実験を開始した。法人向けサービスとして2027年度の本格提供を目指している。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_61dcc9a0daad10b4",
       "title": "バッファロー、1536台同時接続可能な法人向けWi-Fi 7アクセスポイント「WAPM-BETRA」の無料モニターキャンペーン　給電用のPoEインジェクター「BIJ-POE-10GB3L」もセット",
       "url": "https://internet.watch.impress.co.jp/docs/news/2161775.html",
@@ -1136,22 +1174,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_a0c7f234e61be57e",
-      "title": "【鈴木淳也のPay Attention】JR6社の「長距離QRコード切符」はどう実現されるのか　不正利用も対策",
-      "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2161215.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-03T23:20:00.000Z",
-      "summary": "JR北海道、JR東日本、JR東海、JR西日本、JR四国、JR九州のJRグループ6社は11月30日、2031年春をめどに駅の窓口や指定席券売機等で販売している磁気切符をQRコードを利用したものに置き換えていくと発表した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
@@ -1387,24 +1409,6 @@
         "情報モラル",
         "教材",
         "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_212ce016706ca80c",
-      "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-03T08:44:05.000Z",
-      "summary": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
       ],
       "priority_score": 50
     },
