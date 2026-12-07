@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:52:02.286Z",
+  "generated_at": "2026-12-07T22:41:00.828Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-07T12:51:53.064Z",
+      "published_at": "2026-12-07T22:40:50.740Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-07T12:51:53.064Z",
+      "published_at": "2026-12-07T22:40:50.740Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-07T12:51:53.064Z",
+      "published_at": "2026-12-07T22:40:50.740Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,199 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_b1d4c0a4713def58",
+      "title": "HENNGE、企業向けのネットワークアクセス制御サービス「HENNGE Mesh Network」に海外から国内SaaSへの接続や固定IPの新機能を提供",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2162552.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-07T22:30:00.000Z",
+      "summary": "HENNGE株式会社は12月4日、企業向けのネットワークアクセス制御サービス「HENNGE Mesh Network」に海外利用者からの国内SaaSへのアクセスを可能にしたり、特定のIPアドレスで利用したりできる新機能の提供を開始した。同サービスを契約中の利用者は追加料金なしで新機能を利用できる。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_bc345cf8c15ae1ed",
+      "title": "日程調整「3時間→1時間」に　Anthropic日韓“1人広報”が明かすClaude実践術",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-07T22:00:00.000Z",
+      "summary": "米ナスダック上場を果たした生成AI大手Anthropicで、日本と韓国の広報を1人で担う寒田美緒氏。ZoomやSlackでも1人広報を立ち上げた経験を持つ同氏に、少人数チームでのClaude実践術を聞いた。3時間かかっていた日程調整を1時間以内に短縮した自動化ノウハウや、「アイデア出しの拡張より苦手業務の自動化から始めるべき」という鉄則、AI時代でも人間が担うべき判断の境界線に迫る。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_78b0a502a040ae61",
+      "title": "仕事まみれで超多忙な徳島県庁　「Gemini、Pythonの野放し開発」が現場を救ったワケ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-07T22:00:00.000Z",
+      "summary": "GeminiやPythonによる内製開発が広がる徳島県庁。この動きはトップダウンで号令をかけたわけではなく、現場から自然発生的に生じたという。細かなルールで現場を縛らずに、リスクをシステム側で制御して職員が自由に試行錯誤できる環境をどのように構築したのか。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_e4e4794fe67417d7",
+      "title": "ガーナチョコレート担当「業務に追われる日々」　目視やExcel作業→AI導入でどう変えた？　成果は「社員50人分」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news051.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-07T22:00:00.000Z",
+      "summary": "チョコレートの値上げを受け、付加価値の創出に挑むロッテ。しかし現場はアナログ作業に疲弊していた。作業をAIで代替できないか――ガーナチョコレート担当者が、ICT部門らとともにAIアプリ開発に挑んだ。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_1ff592635a4ef041",
+      "title": "昔からのシステムが“足かせ“に　マクロミル「システム刷新」、途中で“方針大転換“もうまくいったワケ",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news052.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-07T22:00:00.000Z",
+      "summary": "アンケート大手のマクロミルが、中核システムの刷新に取り組んでいる。当初は「全面刷新」を予定していたが、途中で方針を変更した。20年分に及ぶという「技術負債」をどう返そうとしているのか。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_99e3338e50dc20be",
+      "title": "数百ページの調査資料を「数分でパワポ化」　矢野経済が「レポート1400冊をAI化」したワケ",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news036.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-07T22:00:00.000Z",
+      "summary": "数百ページに及ぶ市場調査レポートを読み込み、要点を抜き出してPowerPoint（パワーポイント）にまとめるだけで数日が消える──。経営企画や新規事業開発の現場で繰り返されてきた「調査の苦役」を、生成AIが一変させようとしている。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_f2464b1d6fb99db9",
+      "title": "わが社の「基本的な対策」は大丈夫？　情シスも経営層も2027年に知っておきたいセキュリティ用語10選　自社のビジネスを守るための重要キーワード",
+      "url": "https://internet.watch.impress.co.jp/docs/special/2162573.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-07T22:00:00.000Z",
+      "summary": "2026年は後半から特に不正アクセス・情報漏えい事案が相次ぎ、11月には国が「サイバーセキュリティ緊急対策パッケージ」を発表するに至った。関連して国家サイバー統括室（NCO）や独立行政法人情報処理推進機構（IPA）など関連機関からは「基本的な対策」の徹底を、との呼び掛けが繰り返し行われた。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル",
+        "行政",
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_26101e61f518ba3d",
+      "title": "楽天証券、不正アクセスの原因はWAFの設定不備とデータの管理不備。第3報発表の記事に注目が集まる【アクセスランキング】",
+      "url": "https://internet.watch.impress.co.jp/docs/news/ranking/2162422.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-07T21:55:00.000Z",
+      "summary": "前週に閲覧数の多かった記事を、カテゴリーごとに上位5位までレポートします。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_06b176b81639ecc0",
+      "title": "IIJら3社、白井データセンターで再エネ利用をラック別・時間単位で可視化する実証を開始",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2162609.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-07T21:30:00.000Z",
+      "summary": "株式会社インターネットイニシアティブ（IIJ）、TISI株式会社、株式会社UPDATERの3社は12月7日、千葉県白井市の白井データセンターキャンパス（白井DCC）で、ラックごとの電力使用量と再生可能エネルギー（再エネ）の利用状況を1時間単位で可視化する「アワリーマッチング」の共同実証を12月から開始すると発表した。実証期間は2027年3月までを予定する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6aad4f688f93a2a1",
+      "title": "脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題【海の向こうの“セキュリティ”】",
+      "url": "https://internet.watch.impress.co.jp/docs/column/security/2160979.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-07T21:00:00.000Z",
+      "summary": "10月11日と11月2日を中心に、欧州でスーパーマーケットなどの冷凍・冷蔵設備を狙ったサイバー攻撃が相次ぎました。攻撃者がインターネット経由で設備の管理インターフェースにアクセスし、冷却設備の設定を変更したり、意図しない除霜運転を実行させたりした結果、保管されていた食品を廃棄せざるを得なくなるなどの被害が発生しています。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_18627d22a99076fc",
+      "title": "Suicaのペンギン、カード券面から卒業　14駅で卒業イベント",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162653.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-07T15:06:16.000Z",
+      "summary": "JR東日本は7日、カード型の「Suica」について、発売箇所における在庫がなくなり次第発売を終了し、以降キャラクターを用いない無地のSuicaカードに切り替えると発表した。8月に在庫限りと発表していたが、Suicaのペンギン卒業イベント発表にあわせて改めて告知した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_76bfcc602087f0c9",
@@ -990,40 +1183,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_8701109cf60d0d28",
-      "title": "AIで企業システムの開発・保守・改修を行うサービス「Genisys」、Sky Netが提供　脆弱性診断の費用は10万円程度から",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162212.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-06T23:00:00.000Z",
-      "summary": "株式会社Sky Netは12月4日、企業システムの開発・保守・改修をAIが行うサービス「Genisys」の提供を開始した。同社のウェブサイトにおいて、先行利用の申し込み（ウェイトリスト登録）を受け付けている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_9b75ec00119c7f6e",
-      "title": "Anthropic、OpenAIら米テック大手9社、ポスト量子暗号へ早期移行を支持する共同声明。米政府3機関の声明を受け",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162211.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-06T22:30:00.000Z",
-      "summary": "米国のテクノロジー企業9社（Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle）は12月2日（現地時間）、ポスト量子暗号（PQC：post-quantum cryptography）への早期移行を求める米政府の方針を強く支持するとの共同声明を発表した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "生成AI",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_34bce75475c2bc7d",
       "title": "「書ける言語」はもう武器にならない？　元ニコ動のエンジニアが語るAI時代の生存戦略",
       "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
@@ -1111,55 +1270,6 @@
         "デジタル",
         "生成AI",
         "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b905ff49528e1a7d",
-      "title": "顧客志向で先進的な取り組みをリード。「日本のメーカーとして、日本のユーザーを守り続ける」～バッファロー　「AOSS」から「JC-STAR」まで、高い品質を分かりやすく提供することに注力",
-      "url": "https://internet.watch.impress.co.jp/docs/special/30thinterview/2159144.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-06T22:00:00.000Z",
-      "summary": "バッファローの歴史は、1975年に音響機器製品専業メーカーとして創業した「メルコ」から始まる。この社名は創業者である牧誠氏の名字を取った「牧技術研究所」（Maki Engineering Laboratory Company）の頭文字「MELCO」に由来している。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0047962c6dff7d33",
-      "title": "キヤノン、新開発インクで印刷品質が向上し、多様な用紙に対応できる法人向けA4インクジェットプリンター2製品発売　「MJ773Cdw」と「SJ713Cdw」。セキュリティ機能「プリンターEDR」も採用",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162207.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-06T21:30:00.000Z",
-      "summary": "キヤノンはビジネス向けA4インクジェットプリンターとして、複合機「MJ773Cdw」とプリンター「SJ713Cdw」を発表した。2027年1月下旬から順次発売する。価格はいずれもオープン。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_ccb02f0b8487b7df",
-      "title": "ついに登場！ 1万円を切る10GbEアダプター、バッファロー「LUA-U3-C10G」。ただし接続するUSBポートに注意【イニシャルB】",
-      "url": "https://internet.watch.impress.co.jp/docs/column/shimizu/2156185.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-06T21:00:00.000Z",
-      "summary": "10Gbps対応のUSB接続有線LANアダプターが、国内メーカーから、しかも実売1万円以下で登場した。バッファローの「LUA-U3-C10G」は、USB Type-Cで接続可能なコンパクトな有線LANアダプターだ。“きちんと接続すれば”、実効で約9.4Gbpsの通信も可能になる。実際に製品を試してみた。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
       ],
       "priority_score": 50
     },
@@ -1334,111 +1444,6 @@
         "授業実践",
         "情報Ⅰ",
         "教材"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_7fa7c330d3e06864",
-      "title": "Kindleマンガ・本もブラックフライデー 「ハンターハンター」など集英社50%OFFクーポン",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162255.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-05T11:02:00.000Z",
-      "summary": "11月27日から開催中のアマゾン年末最大のセール「Amazon ブラックフライデー」。Amazonプライム会員向けに、食品や家電、ファッション、Amazonデバイスなど多くの製品がセール価格になります。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_5ff8b8fa02737c6f",
-      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-04T23:00:00.000Z",
-      "summary": "ローソンはロボットを使用して調理したラーメンを販売する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8711f53ce12ed7c8",
-      "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-04T22:00:00.000Z",
-      "summary": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_349546b5f6d2dba5",
-      "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-04T07:36:58.000Z",
-      "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_ef8bbaf0192069be",
-      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-04T07:00:00.000Z",
-      "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_362bbce29adebfe2",
-      "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-04T06:00:00.000Z",
-      "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
