@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:01:10.393Z",
+  "generated_at": "2026-12-08T21:16:03.442Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-08T14:00:59.865Z",
+      "published_at": "2026-12-08T21:15:52.824Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-08T14:00:59.865Z",
+      "published_at": "2026-12-08T21:15:52.824Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-08T14:00:59.865Z",
+      "published_at": "2026-12-08T21:15:52.824Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,42 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_514a8b020db9d5d9",
+      "title": "Canva、デザイン制作から公開まで担う新AI「Cora」　AIコスト90%減",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162853.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-08T21:00:00.000Z",
+      "summary": "Canvaは9日、情報収集や企画からデザイン制作、編集、公開までを担う新たなAIエージェント「Cora(コラ)」を発表した。プレゼンテーションやWebサイト、SNS投稿、動画など、Canvaの各種制作ツールを横断して利用できる。無料・有料プランのユーザー向けに提供を開始し、今後数週間にわたり対応市場を順次拡大する。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_60354af798b8dcfb",
+      "title": "NTTと東芝、IOWN APNとクラウド型PLCで工場設備を遠隔制御、900km相当の遠隔地で制御応答性能20ms以内を達成",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2162949.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-08T21:00:00.000Z",
+      "summary": "NTT株式会社と株式会社東芝は12月7日、IOWN APN（All-Photonics Network）とクラウド型PLCを利用した工場の生産設備の遠隔制御について、共同実験の結果を発表した。通信距離900km相当の環境で、制御応答時間が20ms以内に収まることを確認したという。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_cbf0fe12a740254b",
@@ -1080,22 +1116,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_96532839ec73c0fc",
-      "title": "【レビュー】Museと暮らすためのデバイス「Muse Charm」を試した かわいさと通信の価値",
-      "url": "https://www.watch.impress.co.jp/docs/review/review/2162522.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-07T23:20:00.000Z",
-      "summary": "先日、AWSの開発者会議「re:Invent 2026」取材のために渡米したが、それにあわせて、ちょうどアメリカで販売が始まったMetaの「Muse Charm」を購入した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_60368b9cfdec367f",
       "title": "「AIの自己監視、制限を一切信じない」　“形式手法”で変更を検証するOSS「OpenShell」の仕組み",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
@@ -1457,22 +1477,6 @@
       "source_name": "INTERNET Watch",
       "published_at": "2026-12-07T03:00:00.000Z",
       "summary": "ノートPCを10GbE化するのに必要なUSB接続の有線LANアダプター。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_5ae40e1023843359",
-      "title": "サーモスの真空断熱マグカップが、Amazonブラックフライデー最終日で安い！　コーヒーやお茶の飲みごろをキープできる軽量ケータイマグは2596円から",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2162338.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-07T02:30:00.000Z",
-      "summary": "Amazon.co.jpのビッグセール「ブラックフライデー」も本日が最終日。現在、サーモスブランドページでは、マグカップ・スープジャーなどの各種製品がタイムセール中となっている。",
       "starred": false,
       "category": "tech",
       "tags": [
