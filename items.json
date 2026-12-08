@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:56:47.205Z",
+  "generated_at": "2026-12-08T14:01:10.393Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-08T06:56:37.393Z",
+      "published_at": "2026-12-08T14:00:59.865Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-08T06:56:37.393Z",
+      "published_at": "2026-12-08T14:00:59.865Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-08T06:56:37.393Z",
+      "published_at": "2026-12-08T14:00:59.865Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,235 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_cbf0fe12a740254b",
+      "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴　「Grokがペイウォールを回避して記事を出力」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-08T13:34:50.000Z",
+      "summary": "The New York Timesは、SpaceXのAI部門SpaceX Super Intelligenceを著作権侵害で連邦地裁に提訴した。AIアシスタント「Grok」の学習に数百万件の記事が無断利用され、有料記事のペイウォールを回避して全文出力する事例もあったと主張。損害賠償やモデルの破棄を求めている。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "セキュリティ",
+        "情報モラル",
+        "教育ニュース"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_ba48c2306bc5f944",
+      "title": "カフェのベテランに学ぶ仕事術（お母さん編）── 「心の余裕」とバッファ【英語会話・対訳つき】",
+      "url": "https://note.com/plum_tree/n/n5599e9199624",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-12-08T12:39:23.000Z",
+      "summary": "どんなに忙しい日でも、お店のSNSを毎日欠かさず更新し、笑顔でお客さんを迎え続けるお母さん。その余裕を生み出す「事前の仕込み」の秘訣に、ケンタさんはコンピューターの負荷を平準化する「バッファ」の仕組みを見出して……。 ※この記事は「シフト作りの悩み、XORで解決」「カフェのベテランに学ぶ仕事術（アヤ編）」「カフェのベテランに学ぶ仕事術（ユミ編）」の続編です。単独でもお楽しみいただけます。 続きをみ…",
+      "starred": false,
+      "category": "lesson",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_2ea508d4cc8df7ca",
+      "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」　人間の関与度を示す「Liner Notes」導入へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-08T12:30:06.000Z",
+      "summary": "音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張。今後数週間で、人間の関与度を示す「Liner Notes」機能やバッジを導入する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_d6838f3e9a6e81d6",
+      "title": "PASMOカードのAndroid移行が停止　西武の情報漏えいで",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162993.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-08T10:29:45.000Z",
+      "summary": "パスモは8日、PASMOカードからAndroid版モバイルPASMOへの移行機能を7日に停止したと発表した。「SEIBU PRINCE CLUB」会員約286万人の個人情報漏えい事案で、漏えいした情報にPASMO ID番号が含まれていたことを受けた措置となる。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_fa4361aff5f6e7a8",
+      "title": "ワンバンク、AIエージェント専用のプリペイドカード　MuseやGrok Bot対応",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162956.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-08T10:12:25.000Z",
+      "summary": "スマートバンクは8日、ウォレットアプリ「ワンバンク」において、AIエージェント専用のVisaプリペイドカード「ワンバンク AIカード」を提供開始した。普段使うクレジットカードとは別に、AIに支払いを任せるためのカードを発行できる。利用枠は最大10万円で、1回・1日・1カ月ごとの利用上限も設定できる。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_282dbf4ec5cfbe31",
+      "title": "JR東、全席個室の夜行特急「ルナ・アズール」 品川～青森で4月16日から",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162950.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-08T09:45:24.000Z",
+      "summary": "JR東日本は、全席個室の特急「ルナ・アズール」を2027年4月16日に運行開始する。初日は品川発青森行きの夜行便で、品川を20時48分に出発し、翌朝9時28分に青森に到着する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7d0903c5f1cc80fa",
+      "title": "「ご当地Suica」27年3月13日開始  モバイルSuicaが現地で切り替わる",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162926.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-08T09:01:43.000Z",
+      "summary": "JR東日本は、地域連携機能を高めた「ご当地Suica」について、群馬県・宮城県・長野県にて、2027年3月13日から順次開始すると発表した。群馬県は3月13日に、宮城県と長野県は4月1日にスタートする。県外から訪れるユーザーも、改札通過やQRコードの読み取りでご当地Suicaに切り替えられる。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b927a960e0dfeb8d",
+      "title": "変数は「箱」じゃなく「名札」｜代入が分かる見方",
+      "url": "https://note.com/rum_informant/n/nbbf5190728ff",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-12-08T08:42:48.000Z",
+      "summary": "この手紙を読んでくれている、あなたへ。 こんにちは。情報屋らむです🐏 今日は、「変数は箱」という説明で一度つまずいた人のための手紙です。販売中のPythonではじめる高校生のためのプログラミング第1部では変数を「名前のついた箱」と説明しました。最初はそれで十分なのですが、少し進むと、箱のイメージでは説明できない動きが出てきます。 今日お渡しする見方はこちらです👀 変数は「箱」ではなく「名札」 …",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "ツール",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_179f3cdbc9a0d9c5",
+      "title": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足　「サイロ間の連携に過ぎない」とObsidianが反論",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003835/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-08T08:39:01.000Z",
+      "summary": "OpenAI、Notion、Microsoft、NVIDIAの4社が、AIツール間でコンテキストを共有するためのワーキンググループを設立。ObsidianのCEOは「真の相互運用性は既に存在しており、グループは必要ない」と反論した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_092601e5bf40ba1e",
+      "title": "「3COINS」展開のパル、約960万件の個人情報漏えい",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162925.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-08T08:33:32.000Z",
+      "summary": "パルは8日、「3COINS」などの商品を取り扱うECサイト「PAL CLOSET」への不正アクセスにより、約960万件の会員情報が外部に流出したと発表した。約408万件の注文情報や退会者の情報も含まれる。クレジットカード情報は同社で保持していないため、漏えいの対象には含まれない。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_a5b3b6d120a4822e",
+      "title": "山手線と上越新幹線、35年頃に運転士なしの自動運転へ",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162917.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-08T08:08:12.000Z",
+      "summary": "JR東日本は、山手線と上越新幹線でドライバレス運転の導入を目指すと発表した。山手線は2035年頃までに、上越新幹線は2035年頃に東京〜新潟間での導入を目指す。これに向け、両路線で2027年から地上・車上設備の工事に着手する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b32fe96ec10f9ab5",
+      "title": "新生「大阪マルビル」着工　高層階にパークハイアット",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162907.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-08T07:50:12.000Z",
+      "summary": "大和ハウス工業は、新生「大阪マルビル」に着工したと発表した。ホテル、イノベーションオフィス、コンサートホール、商業などで構成される複合施設で、ホテルは「パーク ハイアット 大阪」に決定した。2032年完成予定。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_a17fd1cfd3825a56",
+      "title": "三菱UFJやNTTデータ、大塚商会など、エージェンティックコマース社会実装を共同検証",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162887.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-08T07:15:14.000Z",
+      "summary": "三菱UFJ銀行やNTTデータなど7社は8日、エージェンティックコマース(Agentic Commerce)の社会実装に向けた、認証・権限管理・決済などの仕組みの検討・検証を共同で行なうと発表した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_b754c79aa5c54fa2",
@@ -77,7 +306,7 @@
     },
     {
       "id": "item_476210181f25cd62",
-      "title": "銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」施工",
+      "title": "銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」",
       "url": "https://www.watch.impress.co.jp/docs/news/2162852.html",
       "source_id": "impress_watch",
       "source_name": "Impress Watch",
@@ -921,22 +1150,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_de7753e760876214",
-      "title": "「ユニボール ワン 3」新色　リフィルの組み合わせ自由なホルダーも",
-      "url": "https://www.watch.impress.co.jp/docs/news/2161576.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-07T23:00:00.000Z",
-      "summary": "三菱鉛筆は、ゲルインクボールペン「ユニボール ワン 3」から、軸のワンポイントカラーが特徴的な新色と、好みのリフィルを選んで組み合わせられる「ユニボール ワン 3 ホルダー」を12月11日に発売する。価格はユニボール ワン 3が1,430円、ホルダーが1,100円。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_99c950a805c79c7a",
       "title": "USB Type-A/C対応のギガビットLAN変換アダプター、サンワサプライが発売",
       "url": "https://internet.watch.impress.co.jp/docs/news/2161954.html",
@@ -1130,22 +1343,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_18627d22a99076fc",
-      "title": "Suicaのペンギン、カード券面から卒業　14駅で卒業イベント",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162653.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-07T15:06:16.000Z",
-      "summary": "JR東日本は7日、カード型の「Suica」について、発売箇所における在庫がなくなり次第発売を終了し、以降キャラクターを用いない無地のSuicaカードに切り替えると発表した。8月に在庫限りと発表していたが、Suicaのペンギン卒業イベント発表にあわせて改めて告知した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_76bfcc602087f0c9",
       "title": "大塚商会、「アルファメール2」に不正アクセス。顧客のアカウント情報が漏えいした可能性",
       "url": "https://internet.watch.impress.co.jp/docs/news/2162645.html",
@@ -1159,54 +1356,6 @@
         "インターネット",
         "セキュリティ",
         "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_d0c3b324ce59c2e9",
-      "title": "LINE、トークルームのみんなで使えるAI　「お願い」機能",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162641.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-07T11:13:10.000Z",
-      "summary": "LINEヤフーは、「LINE」のトークルーム内でAIエージェントの「Agent i」を呼び出して、友だちや家族と一緒にAIを使える「お願い」機能の提供を順次開始した。「トークルームの新しい友だち」と謳っている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_a57d016050e5aeff",
-      "title": "駅直結「アトレ中野」12月9日オープン　全70店舗を見てきた",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162635.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-07T10:44:01.000Z",
-      "summary": "JR中野駅直結の駅ビル商業施設「アトレ中野」が12月9日にオープンする。27年春開業予定の4店舗を含めて全73店舗が出店する。アトレは開業に先立ち、内覧会を実施した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_01842c85e282a057",
-      "title": "ファーウェイ、血圧を測れるスマートウォッチ「WATCH D3」 運動前後の測定が可能に",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162603.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-07T09:43:29.000Z",
-      "summary": "ファーウェイ・ジャパンは7日、血圧を測定できるスマートウォッチ「HUAWEI WATCH D3ウェアラブル血圧計」(HUAWEI WATCH D3)を発表した。新たに運動前後の血圧測定に対応するほか、本体の薄型化やディスプレイの大型化を図った。発売日や価格は後日発表される予定。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
@@ -1230,56 +1379,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_42bc1a0ee0ad40c0",
-      "title": "【まもなく終了】Amazonブラックフライデーは買い忘れに注意!　人気商品や日用品",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162316.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "summary": "アマゾンの年末セール「Amazon ブラックフライデー」が12月7日に終了します。食品や家電、ファッション、Amazonデバイスなど多くの製品がセール価格になっていますが、買い逃しはないでしょうか?",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_cb159e0dfe4c48ce",
-      "title": "JR中野駅の新改札「西改札」を見てきた　中央線を横断・アトレ直結",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162549.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-07T07:54:24.000Z",
-      "summary": "JR中野駅の新改札「西改札」が12月6日に開業した。中野駅西改札を出た後に、中野通りを横断することなく中野区役所方面に行くことができる。新改札および同日開業した中央線を横断する南北通路を見てきた。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0210586552a15d18",
-      "title": "Android 18「Daifuku」ベータ版公開　メモリ管理を改善、アプリ再起動を削減",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162531.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-07T06:33:05.000Z",
-      "summary": "Googleは4日、次期OS「Android 18」の最初のベータ版を公開した。開発コードネームは日本の和菓子である大福にちなんだ「Daifuku」。メモリ管理の改善や写真選択機能の拡充、デスクトップウィンドウの改良などを行なう。正式リリースは2027年第2四半期を予定している。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_ebd7c1ec8792ab28",
       "title": "AIエージェントの「マルチベンダー連携」、何が足りない？　ERP最大手SAPの答えは",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
@@ -1295,24 +1394,6 @@
         "LLM",
         "教材",
         "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8dd09c7b12bee59d",
-      "title": "国産AI×複数エンジンで“発言裏取りチェッカー”を作ってみた #Sarashina #Haas-ja #PLaMo #LLM-jp",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003768/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-07T06:08:25.000Z",
-      "summary": "「複数の国産AIを材料に、GeminiやNotebookLMの弱点を補った“発言裏取りチェッカー”が作れるのでは？」と思い立って作ってみた。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
       ],
       "priority_score": 50
     },
@@ -1353,24 +1434,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_274f1c42f85fe631",
-      "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-07T04:15:08.000Z",
-      "summary": "「3B規模のモデルを用いて学習データを徹底的に選別することで、この精度を実現した」",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "教育ニュース"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_dd2b68ad48d833f4",
       "title": "ゼンハイザー製完全ワイヤレスイヤホンが安い！　Amazonブラックフライデー最終日　スポーツ向け完全ワイヤレスイヤホン「SPORT True Wireless」が9800円",
       "url": "https://internet.watch.impress.co.jp/docs/shopping/2162339.html",
@@ -1385,24 +1448,6 @@
         "セキュリティ"
       ],
       "priority_score": 50
-    },
-    {
-      "id": "item_d5de3d143e40608b",
-      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-07T03:00:00.000Z",
-      "summary": "韓国銀行に所属する研究者らが2月に発表した論文「Generative AI and the Reallocation of Time: Productivity, Leisure, and Fulfilling Work」は、生成AIによる業務時間の短縮が、なぜ実際の生産性向上に結びつかないのかを韓国の労働者調査から分析した研究報告だ。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 60
     },
     {
       "id": "item_1bb17964a775b289",
@@ -1772,42 +1817,6 @@
         "教材"
       ],
       "priority_score": 60
-    },
-    {
-      "id": "item_4c60d8e8c427f14d",
-      "title": "共通テスト「情報Ⅰ」プログラムをスマホで動かして確かめる｜2027年1月試験向け",
-      "url": "https://note.com/boki_lab/n/nca3b926bbb46",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-11-15T05:02:00.000Z",
-      "summary": "令和9年度の大学入学共通テストは、2027年1月16日（土）・17日（日）です。『情報Ⅰ』は2日目の17:00〜18:00、2日間の最後の時間に行われます。 試験は60分・100点です。大問は4つで、そのうち第3問（25点）はプログラムの問題です（試作問題・令和7年度・令和8年度の形）。 続きをみる",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材",
-        "共通テスト",
-        "入試"
-      ],
-      "priority_score": 70
-    },
-    {
-      "id": "item_be57b50ca697100f",
-      "title": "東京都市大学　2026年度　一般選抜",
-      "url": "https://note.com/infosaito/n/n31c6a0295eff",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-11-11T01:07:04.000Z",
-      "summary": "問題は下記からダウンロード可能です！ https://www.comm.tcu.ac.jp/nyushi/wordpress/wp-content/uploads/2026/07/%E7%90%86%E6%83%85%E3%83%A1%E3%83%87%E3%83%BB%E5%89%8D0804I.pdf いやぁ。難しぃ。情報の知識はもちろんのこと。数学の力も求められる試験内容。さすが、四工大。「…",
-      "starred": false,
-      "category": "lesson",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材"
-      ],
-      "priority_score": 50
     }
   ],
   "clips": []
