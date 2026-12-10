@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-09T23:58:27.493Z",
-  "total": 103,
+  "generated_at": "2026-12-10T09:08:09.598Z",
+  "total": 102,
   "items": [
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-10T09:07:59.136Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-09T23:58:17.589Z",
+      "published_at": "2026-12-10T09:07:59.136Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -25,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-09T23:58:17.589Z",
+      "published_at": "2026-12-10T09:07:59.136Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,739 @@
       "priority_score": 60
     },
     {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-09T23:58:17.588Z",
-      "summary": "",
+      "id": "item_ff881ddf2a54caf4",
+      "title": "スズキは「次世代の公共交通」にも注力　SkyDriveの量産を支援",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163731.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T08:40:00.000Z",
+      "summary": "米Glydways、SkyDrive、スズキの3社は10日、「次世代の公共交通」への取り組みについて共同会見を開催した。スズキは2社への出資に加えて開発・量産体制にも関わっており、2社それぞれと一体になって事業を進めている。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_ce81a515ad3296ac",
+      "title": "Gemini Notebook、Gemini 4で誤答93%減　Web検索の無効化も",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163741.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T08:20:23.000Z",
+      "summary": "Googleは、AIを活用した情報整理・リサーチツール「Gemini Notebook」のチャット機能を強化した。最新の推論モデル「Gemini 4」の採用により、回答の精度や情報検索能力、応答速度を向上。Google AIの有料会員向けに順次提供している。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c2d67b1201edc3c8",
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-10T08:15:00.000Z",
+      "summary": "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った。産官学を挙げたAI開発は、さながら総力戦の様相を呈している。GENIACやノエトラなど“最強の布陣”の全容は？",
       "starred": false,
       "category": "admin",
       "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
         "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7561367c715264ab",
+      "title": "グーグル、MITに同社初のオンプレ型商用量子コンピュータを導入",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163723.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T07:56:36.000Z",
+      "summary": "Googleは9日(米国時間)、量子コンピューティングシステムを手掛けるGoogle Quantum AIがマサチューセッツ工科大学(MIT)と、初の商用オンプレミス型量子コンピューティング契約を締結したと発表した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_a3c4695f351ee94b",
+      "title": "OpenAIのサイバー防御戦略「Daybreak」　次世代モデルはミュトスの2倍の能力",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163639.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T06:52:57.000Z",
+      "summary": "OpenAIは9日、サイバーセキュリティイベント「Intelligence at Work: Cyber Tokyo 2026」を開催した。AIを活用したサイバー防御の取り組み「Daybreak」の全体像や最新のサイバー特化モデルなどを紹介した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c8f55ee63633abe8",
+      "title": "関内駅周辺の公園一帯開発は「ODORI GARDEN by BASEGATE」に　27年7月開業",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163609.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T05:50:00.000Z",
+      "summary": "横浜市初の大型Park-PFI事業で、関内駅周辺に新たな賑わいを創出する「大通り公園1区～3区リニューアル事業」の名称が、「ODORI GARDEN by BASEGATE」に決定した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_1cb881aba2ebb2ce",
+      "title": "秋葉原UDX、グルメゾーンがリニューアル開業　トレインビューやフードホール",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163606.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T05:32:24.000Z",
+      "summary": "大規模リニューアルを行なった秋葉原UDXの商業ゾーン「UDX DINING&SHOP」が、12月10日にオープンした。商業ゾーンの大部分にあたる27店舗を刷新するとともに、トレインビューのテラス席やフードホールなど共用スペースを新設した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_ac3a204fc24c73e0",
+      "title": "「WAON POINT」10周年　INIを起用し「つかいたいポイント」を目指す",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163569.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T05:10:00.000Z",
+      "summary": "イオンマーケティングは10日、「WAON POINT」の10周年を記念した説明会を開催した。ボーイズグループの「INI」を起用した「ワクワク企画部」などの施策により、若年層を中心に「日常で使えるWAON POINT」を訴求していく。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6b628acb93da374f",
+      "title": "LINE「メッセージ予約」がLYP特典に　1年先まで送信予約",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163594.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T04:57:10.000Z",
+      "summary": "LINEヤフーは9日、LINEで指定した日時にメッセージを送信できる「メッセージ予約」を、LYPプレミアムの会員特典として提供開始した。11月から「LINEラボ」で無料の先行体験を提供していたが、正式機能として有料の会員特典に移行する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_0f0c1eeba812a877",
+      "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日までの試験提供",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-10T04:33:20.000Z",
+      "summary": "Googleは、「Hermes Agent」や「OpenClaw」など特定のサードパーティAIエージェントで、個人向けの最上位プラン「Google AI Ultra」の利用枠が使えるようになったと発表した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_407675651f30a602",
+      "title": "「AIエージェント」を他社はどう生かしている？　全国62事例の「用途＆サービス名」Excelリスト",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-10T04:00:00.000Z",
+      "summary": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。その内容とは。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_97ead45e7e71b5c9",
+      "title": "アラビックヤマトがスタンプに　押すだけでのり付け、紙のシワ抑制",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163530.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T03:32:00.000Z",
+      "summary": "ヤマトは、液状のり「アラビックヤマト」シリーズの新商品として、スタンプ型の液状のり「アラビックヤマト スタンプ」を2027年1月27日に発売する。価格は792円。全国の文具店や量販店、通販などで順次販売する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b2929ce5a653b4c0",
+      "title": "吉祥寺で一般乗客を乗せた自動運転サービスの公道実証　NTTモビリティ",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163527.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T03:21:59.000Z",
+      "summary": "NTTモビリティは、東京都武蔵野市内において一般乗客を乗せた自動運転レベル2による実証運行を、吉祥寺駅と武蔵野市役所を結ぶ周回ルートで実施する。実証運行開始日は27年1月18日、一般試乗は2月1日～3月31日。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_9bb773834a5d2210",
+      "title": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-10T02:32:30.000Z",
+      "summary": "AmazonがKindleのソフトウェアアップデートで従来のコレクション機能を廃止し、新たにタグ機能をサポートしたことが明らかになった。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b3d9dc539aa011b1",
+      "title": "コダックが発売予定の「数世紀保存でき、サイバー攻撃にも無類の強さを誇るメディア」とは？【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163487.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-10T02:31:29.000Z",
+      "summary": "イーストマン・コダック社が、いったんは終了していたマイクロフィルムの生産を再開することを発表し、話題になっている。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_afa5bb6d35cae832",
+      "title": "ガーミン（Garmin）のスマートウォッチがAmazonでセール中！　ソーラー充電対応モデルも　Suicaにも対応したフィットネスGPSウォッチ「vivoactive 6」は4万2491円から",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2163447.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-10T02:30:00.000Z",
+      "summary": "Amazon.co.jpのガーミン（Garmin）ストアページでは同社のスマートウォッチがタイムセール中だ。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_f94f189628665b21",
+      "title": "マウスコンピューター、981gのモバイルノートPC「mouse X2」特別デザインモデルを販売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2163376.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-10T02:00:00.000Z",
+      "summary": "株式会社マウスコンピューターは、1kgを切る12.2型モバイルノートPC「mouse X2」シリーズの特別デザインモデル「mouse X2-A5A01FG-A」の販売を開始した。販売価格はメモリ標準容量16GBで25万4800円。カラーはフロストゴールド。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_e6eec68723b77447",
+      "title": "Dellの23.8インチモニターが1万8980円から！　Amazonでセール中　27インチQHDの「S2725DSM」は2万8480円",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2163443.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-10T01:30:00.000Z",
+      "summary": "Amazon.co.jpのDellストアページでは現在、同社のモニター製品がタイムセール中だ。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_01b0597870746e28",
+      "title": "●絵も文もAIが作ったペラペラ漫画● 【ちゃのまのAIプロト】  第18話 「たかし、ああまた忘れてた」の巻",
+      "url": "https://ict-enews.net/movie/10chanomaai-2/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T01:00:31.000Z",
+      "summary": "【ちゃのまのAIプロト】 第18話 「たかし、ああまた忘れてた」の巻 「大事な仕事のプレゼン」の裏で、高校時代の友人との飲み会を完璧にダブルブッキングしていた父・たかし！ 妻・ひさ […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_004e086e21d70f34",
+      "title": "シチズン「ツノクロノ」にワントーンのメタリックカラー",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162170.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T01:00:00.000Z",
+      "summary": "シチズン時計は、「シチズンコレクション」の「RECORD LABEL」の新作として、「ツノクロノ」をワントーンのメタリックカラーに仕上げたカラーバリエーション3機種を発売した。電池駆動のクオーツ式腕時計で、価格は33,000円～35,200円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b752d74acaf9e880",
+      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-10T00:47:46.000Z",
+      "summary": "Google Cloudは、クラウドで動作するマルチエージェントツール「Gemini agent」と、業務特化エージェント「minis」を「Google Workspace」の法人向けプランに順次展開すると発表した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "校務DX",
+        "GIGA",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6e18cdca94a8c398",
+      "title": "LINEヤフー、ソフトバンク・静岡大学と共同開発した情報モラル教材「AI情報訓練」の無償提供開始",
+      "url": "https://ict-enews.net/2026/12/10lycorp/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:42:11.000Z",
+      "summary": "LINEヤフーは9日、ソフトバンクおよび静岡大学と共同で開発した情報モラル教材「AI情報訓練」の提供を開始したと発表した。 本教材は、小学校高学年向けの「スタンダード版」と中学生・ […]",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "セキュリティ",
+        "情報モラル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_be8e8806ef32aa88",
+      "title": "AI型教材「キュビナ」、兵庫県西宮市で正式採用され小中学校60校約3万4500人が利用開始",
+      "url": "https://ict-enews.net/2026/12/10compass-4/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:41:17.000Z",
+      "summary": "COMPASSは9日、提供するAI型教材「キュビナ」が兵庫県西宮市の市立全小中学校における指導の一環として正式採用され、2026年度から利用が開始されたことを発表した。 西宮市では […]",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_ea079415e3d0ceb9",
+      "title": "LoiLo、授業支援プラットフォーム「ロイロノート・スクール」の公式note開設",
+      "url": "https://ict-enews.net/2026/12/10loilo-9/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:41:04.000Z",
+      "summary": "LoiLoは9日、授業支援プラットフォーム「ロイロノート・スクール」の公式noteを開設したと発表した。 全国の学校の授業実践や教育関連イベントの取材レポート、ロイロノートの新機能 […]",
+      "starred": false,
+      "category": "lesson",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b2dfc00ea73acf9a",
+      "title": "大学パワーランキング、「弁理士試験の合格者が多い大学ランキング」を発表",
+      "url": "https://ict-enews.net/2026/12/10ppcn/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:40:46.000Z",
+      "summary": "ポップコーンは8日、Webメディア「大学パワーランキング」で「弁理士試験の合格者が多い大学ランキング【2026年最新版】」を公開した。 特許庁が公表した「令和8年度弁理士試験最終合 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_2ef52c4a6557aeea",
+      "title": "東京大学 吉田塁研究室、教育における生成AI活用を推進するリーダー育成プログラム 受講生の募集開始",
+      "url": "https://ict-enews.net/2026/12/10u-tokyo-3/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:40:34.000Z",
+      "summary": "東京大学 吉田塁研究室は9日、教育における生成AI活用を推進するリーダー育成プログラムの受講生の募集を開始した（締切: 2026年12月25日(金)）。 本プログラムは全期間を通し […]",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "生成AI",
+        "AI活用"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_f97ed3ae8c7bbaef",
+      "title": "国際基督教大学（ICU）、TOKIUM導入で請求書処理をペーパーレス化へ",
+      "url": "https://ict-enews.net/2026/12/10tokium/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:40:21.000Z",
+      "summary": "経理AIエージェントを提供するTOKIUMは9日、国際基督教大学（ICU）が、TOKIUMインボイスおよびTOKIUM電子帳簿保存の導入を決定したことを発表した。 ICUでは、月約 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_9b5d29483904707d",
+      "title": "12言語・98冊の無料電子図書館「OurDAISY」、開発と運用を支える個人・団体を募集",
+      "url": "https://ict-enews.net/2026/12/10efa-japan/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:40:09.000Z",
+      "summary": "エファジャパンは8日、電子図書館「OurDAISY（アワデイジー）」で、4月の公開から8カ月で、蔵書が12言語・98冊となったことを発表した。 エファジャパンは、外国にルーツをもつ […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6a4f5823fd129f70",
+      "title": "全国の私立小学校が集う教育イベント「192Cafe #8」、1月16日宝仙学園小学校 で開催",
+      "url": "https://ict-enews.net/2026/12/10192cafe-2/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:39:45.000Z",
+      "summary": "192Cafeは、宝仙学園小学校（東京都中野区）で、教育イベント「192Cafe #8」を2027年1月16日に開催する。 今回のテーマは「私立小は、もっとおもしろくなる」。 全国 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b0a41500b3587f18",
+      "title": "千葉大学教育学部附属中学校 、ICT実践交流会「デジタル学習基盤を前提とした学びの在り方を問う」2月開催",
+      "url": "https://ict-enews.net/2026/12/10chiba-u-2/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:39:33.000Z",
+      "summary": "千葉大学教育学部附属中学校は、令和8年度ICT実践交流会「デジタル学習基盤を前提とした学びの在り方を問う」を2027年2月5日に開催する。 次期学習指導要領に向けた議論の中で「デジ […]",
+      "starred": false,
+      "category": "lesson",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "授業実践",
+        "情報Ⅰ",
+        "行政",
+        "文科省"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_b405e00d56bf3106",
+      "title": "モータ×センサ攻略 全10演習「ロボット時代のマイコン・プログラミング入門」18日開催",
+      "url": "https://ict-enews.net/2026/12/10zep/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:39:21.000Z",
+      "summary": "ZEPエンジニアリングは、DigiKey主催、ルネサス エレクトロニクス協賛、ピーバンドットコム協力の技術セミナー「モータ×センサ攻略 全10演習！ロボット時代のマイコン・プログラ […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_ed14b57ab39cce5f",
+      "title": "ラインズ、学童クラブ向け「安心でんしょばと」導入自治体数が累計100自治体を突破",
+      "url": "https://ict-enews.net/2026/12/10education-2/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:38:51.000Z",
+      "summary": "ラインズは9日、同社が提供する学童クラブ向け入退室管理システム「安心でんしょばと」の導入自治体数が、2026 年度に累計 100 自治体を突破したと発表した。導入施設数は 3000 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6d34d4467e1fa63e",
+      "title": "ローラス発のオンラインスクール「Laurus Online Academy」、2月の体験レッスン参加者募集",
+      "url": "https://ict-enews.net/2026/12/10laurus-school-2/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:38:38.000Z",
+      "summary": "東京のSTEMインターナショナルスクール「ローラス インターナショナルスクール オブ サイエンス」が手がけるオンラインスクール、Laurus Online Academy（LOA） […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_0ce167ecbdffe935",
+      "title": "ワコム、Z会がワコムのポータブルパッドを通信教育向け端末として採用",
+      "url": "https://ict-enews.net/2026/12/10wacom-3/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:38:18.000Z",
+      "summary": "ワコムは9日、Z会が 2027年度（2027年4月）から「Z会の通信教育」の小学生・中学生・高校生向けコースに導入する「Z会専用タブレット第 3 世代」として、ワコムの EMR（電 […]",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_fed68ea6265a8133",
+      "title": "AI採点「testus」、問題用紙から解答用紙を自動で作る技術で特許取得",
+      "url": "https://ict-enews.net/2026/12/10microsimulation/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:38:07.000Z",
+      "summary": "マイクロシミュレーションは8日、同社が開発した、問題用紙から解答用紙を自動で作る技術について、特許公報が発行されたことを発表した。 この技術は、生成AIを活用したAI採点システム「 […]",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "生成AI",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_695ebfee84ab00ab",
+      "title": "WICH、小学生から中学生向けの学習サイト「うごくシリーズ」10サイトを公開",
+      "url": "https://ict-enews.net/2026/12/10wich/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:37:55.000Z",
+      "summary": "WICHは9日、小学生から中学生向けの学習サイト「うごくシリーズ」10サイトを公開したと発表した。 源平・戦国・幕末の歴史、都道府県、百人一首、月と星、理科、算数、お金のしくみ、タ […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7bb88df4ea2e27a0",
+      "title": "Gakken、『最短ルートで完全攻略』シリーズから「日本史探究」と「世界史探究」発売",
+      "url": "https://ict-enews.net/2026/12/10gakken-30/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:37:49.000Z",
+      "summary": "学研ホールディングスのグループ会社Gakkenは9日、『共通テスト歴史総合、日本史探究 最短ルートで完全攻略』と『共通テスト歴史総合、世界史探究 最短ルートで完全攻略』を発売したと […]",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_a0dddccc5be6c39c",
+      "title": "チエル、シングルサインオンシステム「ExtraConsole Secure Network」Version 2.0で多要素認証を拡充",
+      "url": "https://ict-enews.net/2026/12/10chieru-9/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:37:32.000Z",
+      "summary": "チエルは8日、シングルサインオンシステム「ExtraConsole Secure Network」の最新版「Version 2.0」を2027年2月にリリースすることを発表した。 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_050733e165ea15eb",
+      "title": "おうち受験、小中高生向けオンライン自習室「冬のおうち教室」26日開始",
+      "url": "https://ict-enews.net/2026/12/10reservestock/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-10T00:37:20.000Z",
+      "summary": "おうち受験は、4000家庭を支援した専門家が贈る小中高生向けオンライン自習室「冬のおうち教室」を12月26日から開始する。 共働き世帯の増加で高まる、冬休みの「家庭学習の悩み」 厚 […]",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_373d7209449f465f",
+      "title": "グーグル、「Geminiエージェント」本格展開　同僚AIは「minis」",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163421.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T00:35:06.000Z",
+      "summary": "Googleは9日(米国時間)、企業向けに新しい「Geminiエージェント」の提供をグローバルに拡大すると発表した。Google Workspaceの対象プランから利用可能で、ユーザーのビジネスコンテキストを把握した上で、質問への回答、ナレッジワークの処理、画像やメディアの作成、コードの記述と実行までを、単一のプロンプトボックスから行なえるようにする。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_e2dc286ccab0de04",
+      "title": "現役クラウドアーキテクトが解説する「クラウドアプリケーション 10の設計原則」がKindleストアの日替わりセールに",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2163431.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-10T00:30:00.000Z",
+      "summary": "Amazon.co.jpKindleストアの日替わりセールで、「クラウドアプリケーション 10の設計原則」がセール対象になっている。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "校務DX",
+        "GIGA",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6ad7cc5329ca5fd1",
+      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-10T00:05:07.000Z",
+      "summary": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプランも用意する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "校務DX",
+        "GIGA",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_03075add25e9b88f",
@@ -139,28 +874,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_6ad7cc5329ca5fd1",
-      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-09T22:38:59.000Z",
-      "summary": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプランも用意する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用",
-        "校務DX",
-        "GIGA",
-        "教材",
-        "ツール"
       ],
       "priority_score": 50
     },
@@ -495,40 +1208,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_47311660d149b5d6",
-      "title": "個人情報漏えい6億件　被害は“異次元“、AIによる攻撃は“初級編”",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163273.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T07:36:13.000Z",
-      "summary": "マクニカは9日、AIを活用したサイバー攻撃の実態と今後の対策に関するメディア向け勉強会を開催した。12月7日時点で、2026年に公表された個人情報漏えい事案は569件、漏えいした情報は延べ6億件を超え、前年の18倍に達した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_a26ed843cb880c30",
-      "title": "JR東「Tabi-CONNECT」、27年3月末に終了　地域の移動サービスはモバイルSuicaへ",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163284.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T07:18:59.000Z",
-      "summary": "JR東日本は12月9日、地域・観光型MaaS「Tabi-CONNECT」を2027年3月31日に終了すると発表した。チケットの販売は3月10日18時まで。購入済みのチケットはサービス終了まで利用できる。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_89d7cd0bf52850ee",
       "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
       "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
@@ -547,74 +1226,6 @@
         "ツール"
       ],
       "priority_score": 60
-    },
-    {
-      "id": "item_79ece7807aedaa74",
-      "title": "大阪にドーミーインの新ブランド1号店　天然温泉を手頃な価格で",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163213.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T05:11:03.000Z",
-      "summary": "共立メンテナンスは、大阪市北区でドーミーインの新ブランド「ドーミーSTAY」の1号店「堂島川温泉 天神の湯 ドーミーSTAY梅田東」を2027年2月17日にプレオープンする。公式サイトで12月7日から宿泊予約を受け付けている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_85600e3312bc8c80",
-      "title": "アンソロピック、Claudeにおける暗号解読利用を禁止",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163183.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T05:00:00.000Z",
-      "summary": "Anthropicは8日(米国時間)、高度なAIモデルの数学的能力の急速な向上に対応するため、サイバーセーフガードを拡充し、利用規約を更新した。規約更新の狙いは、Claudeをつかった暗号技術を解読する手法の進歩を防止すること。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "生成AI",
-        "AI活用",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e486f894ba41957e",
-      "title": "客室がトレーラーハウスのホテル、香川にオープン　専用庭にサウナ・露天風呂",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163198.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T04:38:39.000Z",
-      "summary": "大東建託は、移設可能なトレーラーハウスを客室として活用した宿泊施設「The Trailer Stay AJI(ザ・トレーラー・ステイ・アジ)」を、12月11日に香川県高松市庵治町で開業する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_138f735220bd540c",
-      "title": "Microsoft「AIの安全対策は待ったなし」　5つの提言",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163184.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T04:12:21.000Z",
-      "summary": "Microsoftは8日(米国時間)、AIの安全性確保に向けた5つの提言を盛り込んだホワイトペーパーを公開した。危険性の高いAIの開発・利用に対する法的制限や、最先端AIモデルに対する政府による安全性評価などを提案。米連邦議会に対し、2027年上半期に超党派で包括的なAI安全法制を成立させるよう求めている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
     },
     {
       "id": "item_59e582118d0e74b4",
@@ -650,56 +1261,6 @@
         "LLM",
         "教材",
         "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_55ceccd82e5fc66d",
-      "title": "インスタに「テレビ」アプリ　日本でスタート",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163158.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T03:49:37.000Z",
-      "summary": "Metaは8日(米国時間)、「Instagram」のテレビ専用アプリを、日本を含む7カ国で新たに提供開始したと発表した。Apple TV、Google TV、Amazon Fire TVの各プラットフォームにて、アプリを追加すると利用できる。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_12d4205e9693580a",
-      "title": "渋谷ヒカリエ隣に「スナック横丁」開業　トレーラーハウス4台",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163161.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T03:34:05.000Z",
-      "summary": "東急、東急レクリエーションは渋谷ヒカリエ隣接地に、「渋谷 スナック横丁」を12月9日に開業する。各店舗8席を備えた約13m2(約4坪)のトレーラーハウス4台で構成され、常設3店舗と期間限定POP-UP1店舗を展開する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_1d6e70676724c942",
-      "title": "明治の板チョコ、アルミ箔から紙へ　約5年かけ開発",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163149.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T03:19:15.000Z",
-      "summary": "明治は、「明治ミルクチョコレート」を直接包むアルミ箔を紙主体の包材に替えた100周年記念商品「明治ミルクチョコレート紙パッケージ」(50g)を発表した。12月23日から30日まで開催する「明治ミルクチョコレート100周年展」で数量限定販売する。2027年1月頃には、一部の販売ルートでも数量限定で販売する予定。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
@@ -827,372 +1388,6 @@
       "priority_score": 60
     },
     {
-      "id": "item_a52c8b22ed7c4950",
-      "title": "LINEヤフー、新地図サービス「Maproom」 記事やSNSからマップを生成",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162293.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T02:00:00.000Z",
-      "summary": "LINEヤフーは9日、新たな地図サービス「Maproom」を公開した。これまでの地図アプリとは異なり、Webページからマップを生成し、「人と情報の新たな接点」を目指す。iOSとAndroidアプリを提供開始した。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_369a72cf5f964ad6",
-      "title": "グーグル、画像生成AI「Nano Banana 3」　ピンポイント編集やレイヤー対応",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163081.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T01:53:41.000Z",
-      "summary": "Googleは8日、画像生成モデルの最新バージョン「Nano Banana 3」を提供開始した。品質の向上だけでなく、画像内の任意のオブジェクトだけを取り出して編集できるほか、透過背景の作成やキャラクターの一貫性向上など多くの機能強化を盛り込んでいる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "生成AI",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_bf25f49038a444a6",
-      "title": "ベネッセ、小学生約1.3万人が回答小学生が選ぶ「今年気になったニュース」1位は？",
-      "url": "https://ict-enews.net/2026/12/09benesse-14/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:43:00.000Z",
-      "summary": "ベネッセコーポレーションが提供する、小学生の学習・生活を支援する通信教育講座「進研ゼミ 小学講座」は8日、小学生を対象に、2026年の出来事や流行、生活に関する意識調査を実施し、そ […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b283e1f13a6a1400",
-      "title": "学校教育特化型AIエージェント「AI-Bou」、提出物の添削データ2.4万件の分析結果公開",
-      "url": "https://ict-enews.net/2026/12/09trigger-x/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:42:49.000Z",
-      "summary": "トリガーは8日、学校教育特化型AIエージェント「AI-Bou（アイボウ）」において、「AI-Bou 評価・添削」の利用データ（提出24,091件）の分析結果を公開した。 AI-Bo […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_05bc2a9b9711603d",
-      "title": "帝国データバンク、「学習塾」の倒産、過去最多ペース　11月までに45件",
-      "url": "https://ict-enews.net/2026/12/09tdb-2/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:42:30.000Z",
-      "summary": "帝国データバンクは8日、学習塾の倒産発生状況について調査・分析を行った結果を発表した。 2026年1～11月に発生した「学習塾」の倒産は45件で、通年の件数が最多となった2025年 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_eccf973566f4be56",
-      "title": "正社員の「学び直し・自己投資」 約6割が自己負担でも学びたいと回答=ジェイック調べ=",
-      "url": "https://ict-enews.net/2026/12/09jaic-g/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:42:19.000Z",
-      "summary": "企業向けの社員研修事業と採用支援事業を展開するジェイックは8日、同社の短期間公開型の社員研修サービスを受講した正社員を対象に実施した、「学び直し・自己投資」に関するアンケート調査の […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_781594f58cf86ab3",
-      "title": "子どもの海外大学進学、親の期待は「語学力」43.3％ =Mirai Bridge調べ=",
-      "url": "https://ict-enews.net/2026/12/09raxus/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:42:06.000Z",
-      "summary": "ラグザスは7日、オーストラリア留学支援サービス「Mirai Bridge」が実施した、子どもの海外大学への正規進学に関する意識調査の結果を発表した。 それによると、対象の子どもが未 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_4f62514d0ed2ac13",
-      "title": "バス位置情報サービス「知らせるバス」、神奈川県立支援学校15校・計92台のスクールバスに導入",
-      "url": "https://ict-enews.net/2026/12/09saruga/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:41:47.000Z",
-      "summary": "サルガは8日、同社が提供するバス位置情報サービス「知らせるバス」が、2026年4月から順次、神奈川県立支援学校15校・計92台のスクールバスに導入されたと発表した。 本サービスの導 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_34094c51140ab43d",
-      "title": "ICT教材eboardの全国での利用状況を見える化した特設サイト「あなたのまちの eboard」公開",
-      "url": "https://ict-enews.net/2026/12/09eboard-4/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:41:35.000Z",
-      "summary": "eboard（イーボード）は8日、ICT教材eboardの全国での利用状況を見える化した特設サイト『あなたのまちの eboard』を公開した。 本サイトでは、住んでいる市区町村や生 […]",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_fa31201e196a4778",
-      "title": "TechTrain、東京工科大学で特別講義「AI時代を生き抜くために大学生が知るべきこと・やるべきこと」",
-      "url": "https://ict-enews.net/2026/12/09techtrain/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:41:22.000Z",
-      "summary": "TechBowlは7日、東京工科大学 八王子キャンパスにて特別講義「AI時代を生き抜くために大学生が知るべきこと・やるべきこと」を11月27日に実施したと発表した。 昨年に続き2回 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_a762f90915036d57",
-      "title": "「早稲田こどもフィールドサイエンス教室」無料体験教室を1月から開催",
-      "url": "https://ict-enews.net/2026/12/09w-as/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:41:05.000Z",
-      "summary": "早稲田大学アカデミックソリューションは7日、「早稲田こどもフィールドサイエンス教室」が、2027年4月の新年度スタートに向けて、2027年1月9日より「無料体験教室・説明会」を開催 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_ec0ffe190b551aaf",
-      "title": "エンジニア経験を活かして「教える仕事」に挑戦する～PE-BANK 『IT講師相談会』19日開催",
-      "url": "https://ict-enews.net/2026/12/09pe-bank/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:40:39.000Z",
-      "summary": "MCEAホールディングスのグループ会社で、 ITエンジニアの新しい働き方を提案するPE-BANKは、12月19日に『IT講師相談会』を開催する。 IT講師相談会は通常の全国ITフリ […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_6dae36ea8cfd1027",
-      "title": "TAC、「情報処理安全確保支援士・データベーススペシャリストの合格戦略を45分で解説」9日開催",
-      "url": "https://ict-enews.net/2026/12/09tac-21/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:40:26.000Z",
-      "summary": "TACは、「情報処理安全確保支援士」「データベーススペシャリスト」合格に向けた無料オンラインセミナーを12月9日に開催する。 本試験まで残り80日となるタイミングに向け、試験傾向の […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_328ee3b7b1171f53",
-      "title": "「第5回 高専GIRLS SDGs × Technology Contest」本選出場14チームを決定",
-      "url": "https://ict-enews.net/2026/12/09kosen-k-3/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:40:15.000Z",
-      "summary": "国立高等専門学校機構は7日、日本経済新聞社と共催で開催する「第5回 高専GIRLS SDGs × Technology Contest（高専GCON2026）」において、本選出場1 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_78f61cbbbee39695",
-      "title": "TAC、英語出題初導入の「令和9年公認会計士試験第I回短答式試験」後に向け全国・OL「個別学習相談」枠拡充",
-      "url": "https://ict-enews.net/2026/12/09tac-20/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:40:04.000Z",
-      "summary": "TACは7日、英語出題が初導入される「令和9年公認会計士試験第I回短答式試験」後に向け、全国・オンラインの「個別学習相談」枠を拡充したことを発表した。 「英語による出題」が初めて導 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_aa77bb418c8d206d",
-      "title": "NIJIN、不登校からの高校選び　冬の進路セミナー21日開催",
-      "url": "https://ict-enews.net/2026/12/09nijin-7/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:39:52.000Z",
-      "summary": "NIJINは、通信制高校サポート校「NIJIN高等学院」が、中学生・高校生・保護者を対象とした無料オンライン進路セミナー「『行ける高校』から『行きたい高校』へ。― 不登校から考える […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_f1fa546f09814bb7",
-      "title": "TAC、「早く始めるほど楽になる」公務員試験のリアル14日オンライン配信",
-      "url": "https://ict-enews.net/2026/12/09tac-19/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:39:42.000Z",
-      "summary": "TACは、公務員試験を検討している人へ向けて、無料オンラインイベント『【2028年受験・大学2年生など歓迎】将来に差がつく45分！合格者が本音で語る「早く始めるほど楽になる」公務員 […]",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "共通テスト",
-        "入試"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0e14947709ba8b61",
-      "title": "NITI Technology、塾生向けAI学習アプリ「ブレストAIアカデミー」に「図解モード」搭載",
-      "url": "https://ict-enews.net/2026/12/09niti-technology/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:39:18.000Z",
-      "summary": "新規事業立ち上げ・AIソリューション開発を手がけるNITI Technologyは8日、神奈川県横浜市・川崎市で学習塾「BREST／FULLMARKS」を展開するブレストホールディ […]",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "生成AI",
-        "AI活用",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_3ceb2156f42501bd",
-      "title": "フルノシステムズ、Wi-Fi 7対応 無線LANアクセスポイント「ACERA EW730」来春発売予定",
-      "url": "https://ict-enews.net/2026/12/09furunosystems-2/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:39:07.000Z",
-      "summary": "フルノシステムズは8日、Wi-Fi 7（IEEE802.11be）に対応した業務用無線LANアクセスポイント「ACERA（アセラ）EW730」を2027年3月に発売予定だと発表した […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e96f8bc19bc160ab",
-      "title": "インプレス、『いちばんやさしいClaudeの教本 人気講師が教えるAIまかせで実務が回る仕事術』発売",
-      "url": "https://ict-enews.net/2026/12/09impress-5/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:38:56.000Z",
-      "summary": "インプレスグループでIT・デザイン関連メディア事業を展開するインプレスは、登録者20万人超のYouTuberが、生成AI「Claude」の基本操作から、Claude Docs・Cl […]",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "生成AI",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_919213766d79f4f9",
-      "title": "キャリアボット、大学キャリアセンター向け「面接コーチAI」の提供を全国へ拡大",
-      "url": "https://ict-enews.net/2026/12/09careerbot/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:38:47.000Z",
-      "summary": "キャリアボットは7日、大学キャリアセンター向けのAI模擬面接サービス「面接コーチAI」の提供を全国に広げるとはっぴょうした。 企業が選考に使うAI面接とは違い、学生が自信を持って本 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c6ed5286f79de613",
-      "title": "Tribalworks、中学⽣向け学習サービス「クエスタ」公開",
-      "url": "https://ict-enews.net/2026/12/09tribalworks/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-09T01:38:32.000Z",
-      "summary": "Tribalworksは7日、中学生向けの学習サービス「クエスタ」を公開した。 キャラクターの「かける先生」が短い動画で単元を解説し、スマホやパソコンのブラウザで問題を解いて復習で […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_a8bf22e3c1ab01a3",
       "title": "MAG（ノア精密）のWi-Fi壁掛け時計がAmazonでセール中！　NTPクロック「W818A」シリーズが3775円から",
       "url": "https://internet.watch.impress.co.jp/docs/shopping/2163042.html",
@@ -1205,22 +1400,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e59d10c7aaf3683d",
-      "title": "吉田カバン、ポケモンとコラボ　アウトドアベストから着想を得たバッグ",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162955.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T01:00:00.000Z",
-      "summary": "吉田カバンは、「Pokémon(ポケモン)」の30周年を記念したコラボシリーズ「Pokemon × POTR」を発売する。バッグはバックパック、トートバッグ、ショルダーバッグなど5型をラインアップし、価格は42,900円から99,000円。Tシャツやキーチャームなども展開する。オフィシャルオンラインストアでは抽選販売で、応募期間は12月9日12時～15日12時、当選者発表日は12月17日。店舗発売…",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
@@ -1243,23 +1422,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_66563c432df42666",
-      "title": "NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-08T23:00:00.000Z",
-      "summary": "NECは、自社開発のAIモデル「cotomi」のウェイトを公開する計画は現状ないと明らかにした。CAIOの山田昭雄氏は、cotomiを同社が「完全に安全」だと確信できるAIと位置付け、透明性や継続性といった価値を説明した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_c0e8d687d453c0c4",
       "title": "3画面同時出力可能な12in1ドッキングステーション、サンワサプライが発売",
       "url": "https://internet.watch.impress.co.jp/docs/news/2162989.html",
@@ -1276,24 +1438,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_14971c2454dac8b4",
-      "title": "Anthropic、「Claude」での暗号解読を禁止",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-08T22:32:55.000Z",
-      "summary": "Anthropicは、AIアシスタント「Claude」の利用規約を改定し、広く使われている暗号を破る手法の開発や、安全性の前提となる数学的問題の解決にClaudeを使うことを禁止した。併せて「Opus 5.5」などでの保護措置も拡大し、「Cyber Verification Program」参加者を含む全顧客に適用する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_546cf9ca5d4d022b",
       "title": "フルノシステムズ、法人向けWi-Fi 7アクセスポイントのベーシックモデル「ACERA EW730」発表",
       "url": "https://internet.watch.impress.co.jp/docs/news/2162858.html",
@@ -1306,91 +1450,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b173277ecbe9388d",
-      "title": "AIエージェントで99％が“ヒヤリハット”経験　見直すべき4つの論点",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003826/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-08T22:00:00.000Z",
-      "summary": "AIエージェントに重要な業務判断を委ねる企業が増える一方、制御体制の遅れが深刻な課題となっている。人間の監視だけでは限界を迎える中、調査から「統制と成果」の関係が明らかになった。なぜ今、エージェントの管理手法が問われているのか。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_97434b41d74114a7",
-      "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で　日本でも広がる「AI駆動開発」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-08T22:00:00.000Z",
-      "summary": "Cognition AI Japan開催のイベントにみずほ証券らが登壇。人手なら数日かかるPHP脆弱性の影響調査を38分に短縮した事例など、自律型エージェント「Devin」の活用成果や日本市場の見通しを語った。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_f8b80ee9a73520d9",
-      "title": "社内掲示やイントラネットで使える「情シスからのお知らせ」フリー素材配布ページ（その1）",
-      "url": "https://internet.watch.impress.co.jp/docs/special/2146006.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-08T22:00:00.000Z",
-      "summary": "「情シスからのお知らせ素材」として、印刷して社内掲示に使ったり、イントラネットで使ったりできるフリー素材を配布します。注意事項をお読みのうえ、ご利用ください。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b65bb9c014b53a76",
-      "title": "北朝鮮系攻撃グループが日本の組織を狙い、PDFを装ったファイルを送りつける手口、JPCERT/CCが公表　見破りにくい「PDFのアイコンで表示される.lnkファイル」に注意！",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162927.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-08T21:30:00.000Z",
-      "summary": "一般社団法人JPCERTコーディネーションセンター（JPCERT/CC）は12月8日、サイバー攻撃グループ「Kimsuky」による日本の組織を狙った攻撃活動を10月に確認したとして、公式ブログ「JPCERT/CC Eyes」において攻撃方法などの詳細を公開した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_60354af798b8dcfb",
-      "title": "NTTと東芝、IOWN APNとクラウド型PLCで工場設備を遠隔制御、900km相当の遠隔地で制御応答性能20ms以内を達成",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162949.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-08T21:00:00.000Z",
-      "summary": "NTT株式会社と株式会社東芝は12月7日、IOWN APN（All-Photonics Network）とクラウド型PLCを利用した工場の生産設備の遠隔制御について、共同実験の結果を発表した。通信距離900km相当の環境で、制御応答時間が20ms以内に収まることを確認したという。",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "校務DX",
-        "GIGA"
       ],
       "priority_score": 50
     },
@@ -1429,57 +1488,6 @@
         "教育ニュース"
       ],
       "priority_score": 60
-    },
-    {
-      "id": "item_7726a85942294893",
-      "title": "3COINSなどの運営元の通販サイト「PAL CLOSET」に不正アクセス、会員情報約960万件が流出",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162830.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-08T04:57:14.000Z",
-      "summary": "株式会社パルは12月8日、同社が運営する通販サイト「PAL CLOSET」のシステムが不正アクセスを受け、会員の個人情報約960万件が「外部へ流出したものと判断しております」と発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_4c8e578afd7fc672",
-      "title": "エイデータ（Adata）のSSDがAmazonで安い！　スティックタイプのポータブルSSD「SC610」（500GB）は1万4630円",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2162666.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-08T02:30:00.000Z",
-      "summary": "Amazon.co.jpのエイデータ（Adata）ストアでは現在、同社のSSDのセールが行われている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_bba698e12a928be6",
-      "title": "子供がスマホなどを初めて手にする年齢、親の理想よりも平均2.7年早いとの調査結果【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2162712.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-08T02:05:22.000Z",
-      "summary": "子供たちがスマートフォンやタブレットなどの個人用デバイスを初めて手にする年齢は、親が理想と考えている年齢よりも2.7年早いことが、米国の調査により明らかになった。",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "校務DX",
-        "GIGA"
-      ],
-      "priority_score": 50
     },
     {
       "id": "item_6695e48f8bfb6cce",
