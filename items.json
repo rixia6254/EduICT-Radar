@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:08:09.598Z",
+  "generated_at": "2026-12-10T17:50:39.825Z",
   "total": 102,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-10T09:07:59.136Z",
+      "published_at": "2026-12-10T17:50:31.191Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-10T09:07:59.136Z",
+      "published_at": "2026-12-10T17:50:31.191Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-10T09:07:59.136Z",
+      "published_at": "2026-12-10T17:50:31.191Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,92 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_a88f4bb24db9911a",
+      "title": "ローソン、年末年始はホットミルクなど55円引き　冬休みの牛乳消費を応援",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163801.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T11:16:21.000Z",
+      "summary": "ローソンは、年末年始の牛乳の消費拡大を応援する取り組みとして、12月29日から2027年1月4日までの7日間、「ホットミルク」や「カフェラテ」などのマチカフェドリンク各種を55円引きで購入できるクーポンを配信する。対象は全国のローソンマチカフェ展開店舗約14,100店。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_d22a293ae6067394",
+      "title": "銀座イグジットメルサ、27年7月に営業終了　ワークマン等が出店",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163807.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T10:40:50.000Z",
+      "summary": "名鉄都市開発は、銀座五丁目の商業施設「EXITMELSA(イグジットメルサ)」について、2027年7月末日をもって営業終了すると発表した。約50年の歴史に幕を下ろすこととなる。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_4be86aad84eb9c9b",
+      "title": "Cygames、不正アクセスでゲーム利用データ漏えい　ウマ娘など5作品はAWSに移行",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163783.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-10T09:53:20.000Z",
+      "summary": "Cygamesは10日、サーバーへの不正アクセスにより、一部のゲームタイトルでゲームの利用に関するデータが漏えいしたと発表した。7日から「ウマ娘 プリティーダービー」など5タイトルで緊急メンテナンスを実施しており、早期復旧に向けて対象タイトルの運用環境をAmazon Web Services(AWS)に移行する。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c3edeb0135968c24",
+      "title": "Cygames、不正アクセスを受けメンテ中の「ウマ娘」「グラブル」など5タイトルを早期復旧のためAWSに移行　一部データの漏えいも確認",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2163761.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-10T09:04:23.000Z",
+      "summary": "株式会社Cygamesは12月10日、緊急メンテナンス中の同社運営のゲームについて、一部データの漏えいや今後の対応などの情報を発表した。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_846618ac2c1d4af2",
+      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-10T09:00:00.000Z",
+      "summary": "Dockerは、AIコーディングエージェントのトラブル連載ブログ第6回を公開した。読み取り専用エージェントが、存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策を推奨した問題を取り上げ、防ぐための6つのベストプラクティスも示している。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_ff881ddf2a54caf4",
@@ -1121,42 +1207,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_e1444c9a6f115d51",
-      "title": "OpenAI、AIエージェント「dots」にメールアドレス　メールで作業依頼",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163316.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T08:31:17.000Z",
-      "summary": "OpenAIは8日(米国時間)、ChatGPTの常時稼働型AIエージェント「dots」に専用のメールアドレスを付与できる「dotmail」を提供開始した。メールの送信や転送、CCへの追加を通じてAIエージェントに業務を依頼できる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "生成AI",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_522e657ef428a625",
-      "title": "モンベルに不正アクセス、個人情報が漏えい　対象は延べ約439万件",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163319.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T08:20:50.000Z",
-      "summary": "モンベルは、同社が運営する「モンベル・ウェブサイト」(montbell.jp)が不正アクセスを受け、顧客の個人情報が漏えいしたと発表した。対象は重複を含めて延べ約439万件。実際の人数は調査中で、同サイトのサービスは一時停止している。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_2e8e6d3ae8d5478e",
       "title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
       "url": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
@@ -1186,24 +1236,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_d1f1ff857a393de0",
-      "title": "Gemini Notebookに「コミック」作成機能",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163294.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-09T07:45:48.000Z",
-      "summary": "Googleは8日(米国時間)、「Gemini Notebook」でコミック作成機能を公開した。同日に発表・提供を開始した最新の画像生成モデル「Nano Banana 3」を使用した機能。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "生成AI",
-        "AI活用"
       ],
       "priority_score": 50
     },
@@ -1404,24 +1436,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_67fcf4a8c5b52c58",
-      "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-08T23:15:00.000Z",
-      "summary": "くるみバディは、飲食チェーンのAI活用事例32選を無料公開した。国内外32社の事例を収録した全42ページのPDFファイルと、自社の試行計画を作成できるExcelテンプレートを提供する。その内容を整理する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_c0e8d687d453c0c4",
       "title": "3画面同時出力可能な12in1ドッキングステーション、サンワサプライが発売",
       "url": "https://internet.watch.impress.co.jp/docs/news/2162989.html",
@@ -1429,22 +1443,6 @@
       "source_name": "INTERNET Watch",
       "published_at": "2026-12-08T23:00:00.000Z",
       "summary": "サンワサプライ株式会社は12月8日、3台のHDMIモニターに同時出力できるUSB Tyoe-Cドッキングステーション「USB-DKM14S」を発売した。市場想定価格は2万5300円。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_546cf9ca5d4d022b",
-      "title": "フルノシステムズ、法人向けWi-Fi 7アクセスポイントのベーシックモデル「ACERA EW730」発表",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162858.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-08T22:30:00.000Z",
-      "summary": "株式会社フルノシステムズは、Wi-Fi 7トライバンドに対応した法人向けアクセスポイント「ACERA EW730」を2027年3月に発売すると発表した。",
       "starred": false,
       "category": "tech",
       "tags": [
