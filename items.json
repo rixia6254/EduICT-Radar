@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:44:33.355Z",
+  "generated_at": "2026-12-11T19:08:26.489Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-11T10:44:22.937Z",
+      "published_at": "2026-12-11T19:08:16.001Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-11T10:44:22.937Z",
+      "published_at": "2026-12-11T19:08:16.001Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-11T10:44:22.937Z",
+      "published_at": "2026-12-11T19:08:16.001Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,22 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_97578565caea5cdd",
+      "title": "「ODN Webメール」がサービス終了、利用者は早めに確認しバックアップを",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164272.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-11T14:05:16.000Z",
+      "summary": "ソフトバンク株式会社は、インターネットサービス「ODN」の「ODN Webメール」提供の停止について告知している。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_7df510a1c9fe2856",
@@ -156,7 +172,7 @@
     },
     {
       "id": "item_6ab7028290dfcd17",
-      "title": "【追記あり】楽天証券、不正アクセスに関して会見を実施。年収情報などが漏えいした約271万件に2000円相当のお詫び",
+      "title": "【追記あり】楽天証券、不正アクセスに関して会見を実施。年収情報などが漏えいした約271万件に2000円相当のお詫び　なぜ本番データを使用したか、ステージング環境とは、など質疑応答の内容を追記",
       "url": "https://internet.watch.impress.co.jp/docs/news/2164133.html",
       "source_id": "internet_watch",
       "source_name": "INTERNET Watch",
@@ -1443,23 +1459,6 @@
         "セキュリティ",
         "教材",
         "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b3d9dc539aa011b1",
-      "title": "コダックが発売予定の「数世紀保存でき、サイバー攻撃にも無類の強さを誇るメディア」とは？【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163487.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-10T02:31:29.000Z",
-      "summary": "イーストマン・コダック社が、いったんは終了していたマイクロフィルムの生産を再開することを発表し、話題になっている。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
