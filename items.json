@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-12T02:19:33.489Z",
+  "generated_at": "2026-12-12T10:51:15.193Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-12T10:51:05.576Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-12T02:19:22.656Z",
+      "published_at": "2026-12-12T10:51:05.576Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -25,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-12T02:19:22.656Z",
+      "published_at": "2026-12-12T10:51:05.576Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,22 @@
       "priority_score": 60
     },
     {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-12T02:19:22.655Z",
-      "summary": "",
+      "id": "item_11218149f1bb1078",
+      "title": "OpenAI、最上位モデル「GPT‑6.3 Astra」　1日以上の自律動作、動画・音声を直接理解",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-12T02:19:16.000Z",
+      "summary": "OpenAIは11日(米国時間)、最も難しい仕事に取り組むための新フラッグシップモデル「GPT‑6.3 Astra」を発表した。コーディング、ビジュアルデザイン、専門業務などでの利用に優れ、ベンチマークのTerminal-Bench 4.1では「Gemini 4 Neon」と「Claude Fable 5.2」を上回るスコアを、Fableの10分の1のコストで達成するという。",
       "starred": false,
-      "category": "admin",
+      "category": "ai",
       "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用"
       ],
-      "priority_score": 60
+      "priority_score": 50
     },
     {
       "id": "item_9f530c6a3517d92d",
@@ -650,24 +668,6 @@
         "AI",
         "LLM",
         "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_7ae88aa4eff825cc",
-      "title": "【鈴木淳也のPay Attention】米国が急ぐ耐量子暗号(PQC)移行と次期マイナカードの課題",
-      "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2163872.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-11T01:47:20.000Z",
-      "summary": "米国国家サイバー局長室(ONCD)、国家安全保障局(NSA)、サイバーセキュリティ・インフラストラクチャセキュリティ庁(CISA)ら米政府の主要3機関が国家安全保障システム(NSS)の所有者や運用者、関連ベンダーに対して「耐量子計算機暗号(PQC：Post Quantum Cryptography)」への移行を直ちに加速するよう求める共同声明を12月2日(米国時間)に発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
