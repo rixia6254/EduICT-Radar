@@ -1,32 +1,14 @@
 {
-  "generated_at": "2026-12-11T19:08:26.489Z",
+  "generated_at": "2026-12-12T02:19:33.489Z",
   "total": 103,
   "items": [
-    {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-11T19:08:16.001Z",
-      "summary": "",
-      "starred": false,
-      "category": "admin",
-      "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
-      ],
-      "priority_score": 60
-    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-11T19:08:16.001Z",
+      "published_at": "2026-12-12T02:19:22.656Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +25,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-11T19:08:16.001Z",
+      "published_at": "2026-12-12T02:19:22.656Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -52,6 +34,92 @@
         "文科省",
         "制度",
         "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-12T02:19:22.655Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_9f530c6a3517d92d",
+      "title": "G-SHOCK新型グラビティマスター、パイロット仕様のナイロンベルト",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163217.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-12T01:00:00.000Z",
+      "summary": "カシオ計算機は、「G-SHOCK」MASTER OF Gシリーズのパイロットウォッチ「GRAVITYMASTER」(グラビティマスター)の新製品として、マルチファイバーストラップを採用するバリエーションモデル「GWR-B3000SC-1AJR」を発売した。Bluetooth電波ソーラーの腕時計で、価格は154,000円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7c8bec45bc779448",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-12T00:26:31.000Z",
+      "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_7c13f7c0aa2c8385",
+      "title": "【いつモノコト】「Nape Pro」でトラックボールデビュー　もう手放せない!",
+      "url": "https://www.watch.impress.co.jp/docs/series/itsmo/2163771.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-12T00:20:00.000Z",
+      "summary": "現代の生活、特に仕事でパソコンを使う人にとっては、マウスやタッチパッドなどのポインティングデバイスは欠かすことのできない道具です。しかしその中で、トラックボールは少数派かもしれません。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_ae7dda5421969a8c",
+      "title": "ChatGPTとCodex、1回利用での電力消費は「テレビ15秒分」 OpenAIが調査",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164275.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-11T23:30:00.000Z",
+      "summary": "OpenAIは9日、AIが質問に答えるために「どれほどの水と電力を使うのか」を調査した結果を発表した。ChatGPTとCodexが1件の質問への回答に使う電力は、中央値で0.33ワット時(テレビ約15秒分)という。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用"
       ],
       "priority_score": 60
     },
@@ -172,7 +240,7 @@
     },
     {
       "id": "item_6ab7028290dfcd17",
-      "title": "【追記あり】楽天証券、不正アクセスに関して会見を実施。年収情報などが漏えいした約271万件に2000円相当のお詫び　なぜ本番データを使用したか、ステージング環境とは、など質疑応答の内容を追記",
+      "title": "楽天証券、不正アクセスに関して会見を実施。年収情報などが漏えいした約271万件に2000円相当のお詫び　なぜ本番データを使用したか、ステージング環境とは、など質疑応答の内容を追記",
       "url": "https://internet.watch.impress.co.jp/docs/news/2164133.html",
       "source_id": "internet_watch",
       "source_name": "INTERNET Watch",
@@ -1080,24 +1148,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_80d293dd8d5358ba",
-      "title": "作品投稿が仕事につながるクリエイター向けサービス「Chiact」",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163763.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "summary": "ペイントアプリ「CLIP STUDIO PAINT」を展開するセルシスは、クリエイター・ファン・企業をつなぐ新サービス「Chiact(チアクト)」のオープンベータ版を提供開始した。クリエイター、ファンともに無料で登録・利用でき、2027年春頃に正式版リリースを予定している。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_e7bafabf1311147c",
       "title": "細く柔らかい4mm径、折れにくいツメ採用のCAT6A LANケーブル「KB-SL6ATSYS」シリーズ、サンワサプライが発売",
       "url": "https://internet.watch.impress.co.jp/docs/news/2163640.html",
@@ -1128,22 +1178,6 @@
         "AI",
         "LLM",
         "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_d7f14e640fdd5443",
-      "title": "月の地下に水はどれだけある? 日本の月極域探査機「LUPEX」の挑戦",
-      "url": "https://www.watch.impress.co.jp/docs/topic/2160981.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-10T23:20:00.000Z",
-      "summary": "JAXAは11月25日、インドと共同で開発する月極域探査機「LUPEX(ルペックス)」の探査車(ローバー)の開発状況を報道公開しました。日本は2024年に小型月着陸実証機「SLIM」で月面着陸を実現し、搭載した超小型ロボット「LEV-2」による月面活動にも成功しています。次の挑戦となるLUPEXは、より大型で本格的な探査車を月の南極域へ送り、月面の水資源を調べる計画です。月面を走り、地面を掘り、地…",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
@@ -1181,22 +1215,6 @@
         "生成AI",
         "AI",
         "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_eef721c04f8745c7",
-      "title": "プレミアムなガーミン「MARQ」第3世代 高級腕時計の意匠を取り入れ約40万円～",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163775.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-10T23:00:00.000Z",
-      "summary": "ガーミンジャパンは、最上位GPSウォッチ「MARQ」の第3世代「MARQ (Gen 3)」を12月下旬から順次発売する。アスリート、アウトドア、ゴルフ、航空、タクティカル、ダイビング向けの6モデルを展開し、価格は396,000円～495,000円。ダイビング向けの「Diver」は今回新たに加わった。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
@@ -1424,23 +1442,6 @@
         "AI",
         "LLM",
         "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_407675651f30a602",
-      "title": "「AIエージェント」を他社はどう生かしている？　全国62事例の「用途＆サービス名」Excelリスト",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-10T04:00:00.000Z",
-      "summary": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。その内容とは。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
       ],
       "priority_score": 50
     },
