@@ -1,14 +1,31 @@
 {
-  "generated_at": "2026-12-13T08:56:42.911Z",
+  "generated_at": "2026-12-13T17:10:10.386Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_bd1951ae70f98dac",
+      "title": "サイトマップはこちら",
+      "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-13T17:10:00.138Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度"
+      ],
+      "priority_score": 50
+    },
     {
       "id": "item_5a2c7864b68dcd43",
       "title": "過去の文部科学省ホームページ（※国立国会図書館ホームページへリンク）",
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-13T08:56:31.551Z",
+      "published_at": "2026-12-13T17:10:00.138Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +43,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-13T08:56:31.550Z",
+      "published_at": "2026-12-13T17:10:00.137Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -39,19 +56,22 @@
       "priority_score": 60
     },
     {
-      "id": "item_bd1951ae70f98dac",
-      "title": "サイトマップはこちら",
-      "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-13T08:56:31.550Z",
-      "summary": "",
+      "id": "item_d4f9eb52ac0e5b2c",
+      "title": "ANA、会員向けサービスを一時停止　不正アクセスの疑い",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164360.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-13T10:27:41.000Z",
+      "summary": "全日本空輸(ANA)は13日、一部システムにおいて不正アクセスの試みが確認されたとして「ANAマイレージクラブ会員ページ(マイページ)」を含む会員向けサービスを一時停止した。会員情報の保護を優先とする予防的措置として、関連するWebとアプリの利用を停止した。",
       "starred": false,
-      "category": "admin",
+      "category": "security",
       "tags": [
-        "行政",
-        "文科省",
-        "制度"
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル",
+        "教材",
+        "ツール"
       ],
       "priority_score": 50
     },
@@ -622,22 +642,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8231c49b34c45759",
-      "title": "「茶色い山手線」運行開始　12月15日から",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163972.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-11T03:14:32.000Z",
-      "summary": "JR東日本は、山手線環状運転101周年と「明治ミルクチョコレート」発売100周年のコラボレーション企画として、「茶色い山手線」1編成を12月15日から27年1月31日まで運行する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
