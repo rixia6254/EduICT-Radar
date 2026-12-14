@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-13T17:10:10.386Z",
+  "generated_at": "2026-12-14T00:42:10.089Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-14T00:41:59.725Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-13T17:10:00.138Z",
+      "published_at": "2026-12-14T00:41:59.725Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -25,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-13T17:10:00.138Z",
+      "published_at": "2026-12-14T00:41:59.725Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,262 @@
       "priority_score": 60
     },
     {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-13T17:10:00.137Z",
-      "summary": "",
+      "id": "item_ae4b940b883559d1",
+      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ　第三者機関の性能評価は",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-14T00:21:51.000Z",
+      "summary": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_0e40325d9b8eaa0b",
+      "title": "「ゼロからわかるITほんき入門＋マンガ　セキュリティのなかみ」がAmazon Kindleストアの日替わりセールに",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2164398.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-14T00:18:12.000Z",
+      "summary": "Amazon.co.jpKindleストアの日替わりセールで、「ゼロからわかるITほんき入門＋マンガ セキュリティのなかみ」がセール対象になっている。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6537ba8dd959f373",
+      "title": "発火リスクを抑えた次世代リチウムイオン電池搭載のモバイルバッテリー「DE-C100-5KH」、エレコムが法人向けに発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2163886.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-13T23:30:00.000Z",
+      "summary": "エレコム株式会社は、次世代リチウムイオン電池「Next Li+」を搭載した法人向けモバイルバッテリー「DE-C100-5KH」シリーズを、12月上旬に発売する。価格はオープンで、カラーはブラックとホワイト。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_2226e6e4ea1a8332",
+      "title": "【西田宗千佳のイマトミライ】AIの「元ネタ」を測る「貢献度判定」　ソニーコンテンツ制作新技術",
+      "url": "https://www.watch.impress.co.jp/docs/series/nishida/2164379.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-13T23:20:00.000Z",
+      "summary": "ソニーグループには「STEF」と呼ばれるイベントがある。Sony Technology Exchange Fairの略で、社内・グループを横断した技術交流会である。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c3fc589c420fb3ac",
+      "title": "JR東日本、信越本線 新駅「豊岡だるま駅」を3月13日開業",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164230.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-13T23:00:00.000Z",
+      "summary": "JR東日本は11日、信越本線の新駅「豊岡(とよおか)だるま駅」を2027年3月13日に開業すると発表した。同日のJR東日本のダイヤ改正にあわせて開業する。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7812dc99f93e0e7a",
+      "title": "開くと自分専用作業ブースになる「のぞき見防止できるPCバッグ」、サンコーが発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164265.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-13T23:00:00.000Z",
+      "summary": "サンコー株式会社は12月7日、13インチのノートPCに対応した「のぞき見防止できるPCバッグ」を発売した。公式オンラインストア「THANKO」での販売価格は5480円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_43ffbc4967408b86",
+      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-13T22:52:31.000Z",
+      "summary": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c8fb68675f29a0e7",
+      "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-13T22:30:00.000Z",
+      "summary": "AVEVAは事業戦略と産業用AIビジョンを発表した。データ基盤CONNECTを軸に、BASFのプラント自律運転などの事例を紹介。日本市場では2027年に向け、食品やデータセンターなど新規4領域への注力を進める。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_a27f457dce46b3f9",
+      "title": "サンワサプライ、ドッキングステーション一体型のKVMスイッチ「SW-KVM22HCCDK」発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164016.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-13T22:30:00.000Z",
+      "summary": "サンワサプライ株式会社は12月11日、USB Type-Cケーブル1本で2台のPC環境を切り替えられるドッキングステーション一体型の切替器「SW-KVM22HCCDK」を発売した。市場想定価格は3万8280円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_8f5570afb7ca7d99",
+      "title": "経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-13T22:00:00.000Z",
+      "summary": "AI時代、日本の競争力をどう伸ばせばよいのか。経産省の担当者が「5年、10年後の競争力を決める」「競争力の大きな差になる」と語ったものとは。",
       "starred": false,
       "category": "admin",
       "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
         "行政",
-        "文科省",
-        "制度",
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_d8ef1691367d4f60",
+      "title": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-13T22:00:00.000Z",
+      "summary": "2026年12月第2週は、複数ツールを横断して業務を代行するGoogle Cloudの「Gemini agent」が展開を開始した他、チームで共同操作できるCursorのクラウドエージェントなどが登場した。日本語対応した「Sheets canvas」や管理コンソールの新仕様を含め、情シスやIT担当者が押さえるべきニュースをピックアップ。重要度順に要点を整理する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "校務DX",
+        "GIGA",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_854bf648f6d0af3e",
+      "title": "多発する企業への不正アクセス、だが約6割は自社の対策が不十分と感じる～トビラシステムズ調査",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164259.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-13T21:30:00.000Z",
+      "summary": "トビラシステムズ株式会社は12月10日、企業への不正アクセスによる個人情報漏えいが多発している状況を受け、企業における従業員向けのセキュリティ教育や対策の実態について調査の結果を発表した。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル",
         "教育ニュース"
       ],
-      "priority_score": 60
+      "priority_score": 50
+    },
+    {
+      "id": "item_0cfb3b9de32847f5",
+      "title": "本命はどれだ？　10Gbps×8ポートのスイッチ6製品を実測＆比較する！【イニシャルB】",
+      "url": "https://internet.watch.impress.co.jp/docs/column/shimizu/2160894.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-13T21:00:00.000Z",
+      "summary": "せっかく10Gbps対応のスイッチを購入するなら、将来の増設も考えて8ポートの製品を選びたい。そう考えている人も少なくないことだろう。しかし、スイッチは似たような製品が多く、違いがわかりにくい。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b6053c77e927ee82",
+      "title": "ソースネクストが不正アクセスで最終報、2023年から会員情報が取得可能な状態だった　情報流出件数は2251万9986件",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164335.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-13T20:30:00.000Z",
+      "summary": "ソースネクスト株式会社は12月11日、10月に発生した不正アクセスについて調査が完了したとして、最終報となる情報を発表した。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_fee01fa408aa1d9f",
+      "title": "JPRSがサーバー証明書の失効対応を要請、セコムトラストシステムズのプログラムに不備　セコムトラストシステムズでも同様の問題。12月19日0時までに対応を",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164370.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-13T20:00:00.000Z",
+      "summary": "株式会社日本レジストリサービス（JPRS）は12月13日、「JPRSサーバー証明書発行サービス」が発行したサーバー証明書の失効対応依頼を発表した。12月19日0時までの再発行・入れ替えが必要だとしている。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_d4f9eb52ac0e5b2c",
@@ -574,24 +832,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_e9de2ba59e21a4bb",
-      "title": "109シネマズ、オンラインチケット販売再開　14日以降は通常通り",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163998.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-11T03:47:29.000Z",
-      "summary": "109シネマズは、不正アクセスの影響で停止していたオンラインチケット販売を12月11日から順次再開する。14日以降の上映回については、通常の販売スケジュールに戻る。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_1f6a57bcceba8e5a",
       "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
@@ -608,24 +848,6 @@
         "AI活用",
         "教材",
         "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_1fc2489ee07d2bf2",
-      "title": "全国銀行協会、12万人分の情報漏えいの可能性　本人申告・開示など",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163975.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-11T03:30:22.000Z",
-      "summary": "全国銀行協会は10日、全国銀行個人信用情報センター(個信センター/KSC)における、インターネット本人申告・本人開示システムに対する不正アクセスにより、本人申告・本人開示サービス利用者の個人情報の一部が外部へ流出した可能性があると発表した。現時点では、約12.4万人の情報漏えいの可能性があるという。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
@@ -1207,22 +1429,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_e7bafabf1311147c",
-      "title": "細く柔らかい4mm径、折れにくいツメ採用のCAT6A LANケーブル「KB-SL6ATSYS」シリーズ、サンワサプライが発売",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2163640.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-10T23:30:00.000Z",
-      "summary": "サンワサプライ株式会社は12月10日、ツメ折れ防止カバー付きのCAT6A LANケーブル「KB-SL6ATSYS」シリーズを発売した。ラインアップ（長さ）と市場想定価格は、0.5mが990円、1mが1166円、2mが1452円、3mが1760円、5mが2134円、10mが3630円。カラーはブラックとブルー。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_c08f50136c7e9a98",
       "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
@@ -1278,22 +1484,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_8fe4ede95c436439",
-      "title": "第41回：介護保険証とマイナンバーカードの一体化が進む中、高齢者施設に残る「管理不可」という問題。どうすれば正解？【天国へのプロトコル】",
-      "url": "https://internet.watch.impress.co.jp/docs/column/tengoku/2162731.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-10T23:00:00.000Z",
-      "summary": "ここ数年の間に運転免許証や健康保険証など、さまざまな公的な証明書がマイナンバーカードと融合していますが、2026年度から介護保険証との一体化も進められていることをご存知でしょうか？",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_f8f7d0be4405134f",
       "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
@@ -1308,199 +1498,6 @@
         "AI",
         "LLM",
         "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_90e0474484600584",
-      "title": "部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒　上司はどう対応すべき？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-10T22:00:00.000Z",
-      "summary": "新人が、生成AIによるメール文面をそのまま顧客に送信し、クレームが届いた……。本人は「AIがそう言ったので」の一点張り。AIを禁止すべきなのか。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_69c14865e8ceba0f",
-      "title": "なぜ、リスクを把握していても生データを入力するのか？　生成AI利用に関する実態調査",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-10T22:00:00.000Z",
-      "summary": "インターグの調査によると、業務で生成AIを使う人の58％が、会社の許可を得ずに外部の生成AIを使う「シャドーAI」を経験していた。伏せ字にしても情報漏えいのリスクは残ると答えた人も、63％は社内情報を加工せずに入力していた。無許可で使う最多の理由は何か。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_662a631b5daf33b2",
-      "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」　OpenAI自ら算出",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-10T22:00:00.000Z",
-      "summary": "OpenAIが「ChatGPT」と「Codex」の1回当たりの電力・水消費を自ら算出して公表した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_1050325f17c84af4",
-      "title": "「2026年末 あなたの職場のセキュリティ事情アンケート」を実施します　12月21日まで。抽選で1名様にAmazonギフトカード3万円分プレゼント",
-      "url": "https://internet.watch.impress.co.jp/docs/special/2163280.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-10T22:00:00.000Z",
-      "summary": "2026年後半と言えば情報漏えいのニュースが連日、聞かない日はないぐらい。もちろん悪いのは攻撃してくる犯罪者ですが、現実には情報漏えいをした企業も集団訴訟を起こされるなど、セキュリティの被害に関する扱いが1段階進んだ印象です。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_9ae7a8203cbc6957",
-      "title": "Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制など3つの課題を提示　12月16日にウェビナー開催",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2163802.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-10T21:45:00.000Z",
-      "summary": "Rapid7は12月10日、英語圏向けのウェビナー「Top Cybersecurity Predictions for 2027」を実施し、2027年のサイバーセキュリティに関する主要な予測を発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_6d15c321f7c9e0a7",
-      "title": "シスコ、日本の政府機関や重要インフラ向けデジタル基盤「Sovereign Critical Infrastructure」発表",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2163617.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-10T21:30:00.000Z",
-      "summary": "シスコシステムズ合同会社（シスコ）は12月10日、日本市場向けに「Sovereign Critical Infrastructure」（ソブリン クリティカル インフラストラクチャ）の提供を開始すると発表した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b8845c86d79207c2",
-      "title": "企業の情報漏えいに自宅のWi-Fiルーターが関係してる？　安全に使う方法とオススメ機種を動画で紹介[Sponsored]",
-      "url": "https://internet.watch.impress.co.jp/docs/topic/special/2163754.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-10T21:00:00.000Z",
-      "summary": "11月11日は「Wi-Fiルーター見直しの日」。みなさんご自宅のWi-Fiルーターはアップデートできていますか？ 古くなっていないですか？",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c3edeb0135968c24",
-      "title": "Cygames、不正アクセスを受けメンテ中の「ウマ娘」「グラブル」など5タイトルを早期復旧のためAWSに移行　一部データの漏えいも確認",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2163761.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-10T09:04:23.000Z",
-      "summary": "株式会社Cygamesは12月10日、緊急メンテナンス中の同社運営のゲームについて、一部データの漏えいや今後の対応などの情報を発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_846618ac2c1d4af2",
-      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-10T09:00:00.000Z",
-      "summary": "Dockerは、AIコーディングエージェントのトラブル連載ブログ第6回を公開した。読み取り専用エージェントが、存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策を推奨した問題を取り上げ、防ぐための6つのベストプラクティスも示している。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c2d67b1201edc3c8",
-      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-10T08:15:00.000Z",
-      "summary": "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った。産官学を挙げたAI開発は、さながら総力戦の様相を呈している。GENIACやノエトラなど“最強の布陣”の全容は？",
-      "starred": false,
-      "category": "admin",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "行政",
-        "文科省"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_9bb773834a5d2210",
-      "title": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-10T02:32:30.000Z",
-      "summary": "AmazonがKindleのソフトウェアアップデートで従来のコレクション機能を廃止し、新たにタグ機能をサポートしたことが明らかになった。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "教材",
-        "ツール"
       ],
       "priority_score": 50
     },
