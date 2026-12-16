@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:23:32.581Z",
+  "generated_at": "2026-12-16T14:01:26.612Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-16T09:23:24.250Z",
+      "published_at": "2026-12-16T14:01:16.467Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-16T09:23:24.250Z",
+      "published_at": "2026-12-16T14:01:16.467Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-16T09:23:24.250Z",
+      "published_at": "2026-12-16T14:01:16.467Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,61 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_8b8583e24fd0ea4a",
+      "title": "高一の定期テスト勉強法。科目が多い高校1年のテストの勉強計画と、歴史総合・地理総合・公共・情報Ⅰの対策",
+      "url": "https://note.com/sukimazemi/n/n01a0066034ab",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-12-16T12:14:26.000Z",
+      "summary": "高校に入って最初の定期テストの範囲表を見て、科目の多さに驚いた人は少なくないと思います。中学では1つだった国語は、高校では「現代の国語」と「言語文化」の2科目です。数学も「数学Ⅰ」と「数学A」に分かれます。そこへ、中学では聞いたことのなかった歴史総合、地理総合、公共、情報Ⅰが加わります。 範囲表の科目を数えたら13もあった。どこから手をつけるか決められないまま数学の問題集を開き、気がつけば、情報Ⅰ…",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "共通テスト",
+        "入試",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_835260fa747f099d",
+      "title": "伊藤忠テクノソリューションズ「StageCrew」、不正アクセスにより一部の認証情報が漏えい",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2165460.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-16T11:43:15.000Z",
+      "summary": "伊藤忠テクノソリューションズ株式会社（CTC）は12月16日、同社のクラウドサービス「StageCrew」が不正アクセスを受け、一部の認証情報が漏えいし、契約者の情報が漏えいした可能性があると発表した。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "校務DX",
+        "GIGA",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_fad9dc4c620170b0",
+      "title": "KDDIの5G“普及期”戦略　屋内・低遅延・AI",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165395.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-16T09:36:08.000Z",
+      "summary": "KDDIは16日、普及期に入っているという5Gネットワークについて、これまでの取り組みを解説し、今後の方針を明らかにした。屋内エリア拡大や低遅延に取り組んでいくほか、新設備の導入や、AIの活用で通信品質の強化や改善速度の向上を図っていくことも解説された。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_25795aae6841af46",
@@ -1204,24 +1259,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_1e8ed2f77b8ee5db",
-      "title": "ANA、会員向けサービスを一部再開　不正アクセス検知も流出なし",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165053.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-15T09:52:15.000Z",
-      "summary": "全日本空輸(ANA)は、不正アクセスの検知に伴い一時停止していた「ANAマイレージクラブ会員専用ページ(マイページ)」など、一部の会員向けサービスを14日21時頃から再開した。同件に起因する個人情報の漏えいはなかったという。なお、一部サービスでは引き続き利用制限を設けている。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_16093285a1b737b4",
       "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
@@ -1441,24 +1478,6 @@
         "ツール"
       ],
       "priority_score": 80
-    },
-    {
-      "id": "item_b7bc7a8fa2a52a21",
-      "title": "IIJ、患者・家族向けツール「ここのーと」に災害時の「自助型安否確認機能」追加、スマホで必要な支援も報告　長野県松本市で12月18日に実証訓練を予定",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2164658.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-14T22:30:00.000Z",
-      "summary": "株式会社インターネットイニシアティブ（IIJ）は12月14日、医療・介護・福祉分野の専門職が情報を連携・共有するプラットフォーム「IIJ電子＠連絡帳サービス」（電子＠連絡帳）の患者・家族向けツール「ここのーと」に、災害時の安否確認機能「自助型安否確認機能」を追加した。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
     },
     {
       "id": "item_ea5d654b572cdf88",
@@ -1796,25 +1815,6 @@
         "教材"
       ],
       "priority_score": 50
-    },
-    {
-      "id": "item_b9b4ab6f6a063812",
-      "title": "共通テスト「情報Ⅰ」のプログラム問題は「表に書いて追う」で解く｜変数の表の作り方",
-      "url": "https://note.com/boki_lab/n/nae748e8e8963",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-11-25T03:21:08.000Z",
-      "summary": "共通テスト『情報Ⅰ』の第3問（25点）は、プログラムの問題です。 大学入試センターの報告書によると、プログラムの「動きを追う」設問の正答率は、令和7年度・令和8年度とも約2割でした。条件や場面を読み取る設問は、8割以上ができています。 続きをみる",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材",
-        "共通テスト",
-        "入試"
-      ],
-      "priority_score": 80
     }
   ],
   "clips": []
