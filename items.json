@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:01:26.612Z",
+  "generated_at": "2026-12-16T19:23:04.540Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-16T14:01:16.467Z",
+      "published_at": "2026-12-16T19:22:55.690Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-16T14:01:16.467Z",
+      "published_at": "2026-12-16T19:22:55.690Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-16T14:01:16.467Z",
+      "published_at": "2026-12-16T19:22:55.690Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -979,6 +979,24 @@
       "priority_score": 50
     },
     {
+      "id": "item_dd495fea3c22c784",
+      "title": "なぜAIは「数学問題の証明」ができても生成コードが“使えない”のか？　AI活用を阻む2つのボトルネック",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news042.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-15T23:00:00.000Z",
+      "summary": "IDCは、AIによる数学の未解決問題解明を踏まえ、企業のAI戦略における「検証」の重要性を説くブログを公開した。生成コードの無修正採用が2.6％にとどまる現状から、企業が今取るべき5つの対策を提言している。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
       "id": "item_809db20671b8b7c9",
       "title": "セイコー、大谷翔平のための特別モデル「Seiko Star Time」製品化 110万円",
       "url": "https://www.watch.impress.co.jp/docs/news/2164980.html",
@@ -1353,23 +1371,6 @@
       "source_name": "ITmedia AI+",
       "published_at": "2026-12-15T04:00:00.000Z",
       "summary": "丸紅情報システムズは、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を開始すると発表した。AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に活用できる3Dモデルを生成する。STEP形式に加え、各種パラメトリック3D CADのネイティブファイル形式でのデータ取得にも対応する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_734e79ec150235cb",
-      "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-15T03:45:00.000Z",
-      "summary": "テックタッチは、AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」を発表した。APIがないWebシステムでも改修不要で入力から添付までを自動実行できる。",
       "starred": false,
       "category": "ai",
       "tags": [
