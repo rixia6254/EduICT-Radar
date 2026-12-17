@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:24:08.848Z",
+  "generated_at": "2026-12-17T15:42:09.685Z",
   "total": 102,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-17T09:23:58.435Z",
+      "published_at": "2026-12-17T15:41:59.952Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-17T09:23:58.435Z",
+      "published_at": "2026-12-17T15:41:59.952Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-17T09:23:58.435Z",
+      "published_at": "2026-12-17T15:41:59.952Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,42 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_a115c4e786ee4cc3",
+      "title": "グーグル、見る・聞く・話すを同時にできる「Gemini Live Duplex 1」",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165822.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-17T11:24:51.000Z",
+      "summary": "Googleは16日(米国時間)、リアルタイムの音声・映像による対話モデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表した。Google AI StudioおよびLive Interactions APIで提供開始し、モバイル版Geminiアプリの「Gemini Live」にもGemini Live 1を導入する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_e5104255bcdcc5c1",
+      "title": "サンシャインシティ、「100年建築」目指し“建て替えない”再開発",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165789.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-17T09:29:34.000Z",
+      "summary": "サンシャインシティは「100年建築」を目指して、「サンシャインシティ」を含む東池袋三・四丁目地区において、建替えず、既存建物の活用を前提とした再開発を行なう。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_aad29434a21b8c3f",
@@ -312,7 +348,7 @@
     },
     {
       "id": "item_d1b85c7d5320d4a0",
-      "title": "ChatGPTに「PayPay」プラグイン　クーポン」の検索・獲得が可能に",
+      "title": "ChatGPTに「PayPay」プラグイン　クーポンの検索・獲得が可能に",
       "url": "https://www.watch.impress.co.jp/docs/news/2165586.html",
       "source_id": "impress_watch",
       "source_name": "Impress Watch",
@@ -1188,38 +1224,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_76494b9135072f02",
-      "title": "西武池袋線 西所沢駅に西口駅舎・新改札",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165367.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-16T08:26:16.000Z",
-      "summary": "西武鉄道は、西武池袋線 西所沢駅に西口駅舎および改札口を整備する。工事着手は12月下旬以降で、2028年度の工事完了を予定している。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_597b599998e0ed06",
-      "title": "東京・上野・品川・熱海駅で手荷物預かりの事前予約　30日前から",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165375.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-16T07:45:31.000Z",
-      "summary": "ジェイアール東日本物流は、東京駅、上野駅、品川駅、熱海駅の4駅で「手荷物一時預かりサービス」のオンライン事前予約を21日10時から開始する。同日利用分から受け付け、料金は荷物1個あたり700円から。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
       ],
       "priority_score": 50
     },
