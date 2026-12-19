@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-19T14:55:37.055Z",
+  "generated_at": "2026-12-19T23:40:20.961Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-19T23:40:11.206Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-19T14:55:27.368Z",
+      "published_at": "2026-12-19T23:40:11.206Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -25,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-19T14:55:27.368Z",
+      "published_at": "2026-12-19T23:40:11.206Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,58 @@
       "priority_score": 60
     },
     {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-19T14:55:27.367Z",
-      "summary": "",
+      "id": "item_129514a0b5f81522",
+      "title": "ChatGPTが「聞く・話す・見る」を同時に対応　新音声モデル「GPT‑Live‑1.2」",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166316.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-19T23:30:00.000Z",
+      "summary": "OpenAIは18日(米国時間)、OpenAI史上最も賢く、自然な声で話す音声モデルという「GPT‑Live‑1.2」を提供開始した。Plus(3,000円)、Pro(16,800円～)、Business、Enterpriseユーザー向けのChatGPTとCodexでは、GPT‑Live‑1.2がデフォルトの音声モデルになる。",
       "starred": false,
-      "category": "admin",
+      "category": "ai",
       "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_90be8754af15467c",
+      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-19T23:17:45.000Z",
+      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_e08fd423f7a09a99",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-19T22:32:15.000Z",
+      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "教育ニュース"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_e5ae90780cac7875",
@@ -1218,22 +1272,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_7b83e01d3227d7ac",
-      "title": "JR原宿駅に旧駅舎を再現した新商業施設 27年4月に開業",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165867.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-17T23:00:00.000Z",
-      "summary": "JR東日本は、東京・原宿駅に隣接した新たな商業施設を2027年4月に開業する。約100年にわたり使われてきた、旧原宿駅の外観を再現する地上4階建ての商業施設で、明治神宮の杜など近隣の景観との調和を重視した建築デザインとする。運営会社はルミネ。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_e1242365caaee20f",
       "title": "コネクタに浮かぶ“表情”で充電状況がわかる100W対応のUSBケーブル、エレコムが発売",
       "url": "https://internet.watch.impress.co.jp/docs/news/2165673.html",
@@ -1429,23 +1467,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_9c1adb704476eec8",
-      "title": "AIエージェントのID管理が「限界」に　大企業の3分の1がブロックチェーン導入へ【IDC予測】",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-17T05:00:00.000Z",
-      "summary": "IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の製品では何が足りないのか。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_9a155d073462bc90",
       "title": "個人情報保護委員会、不正アクセスの件を受けパーク24とタイムズモビリティに行政指導",
       "url": "https://internet.watch.impress.co.jp/docs/news/2165577.html",
@@ -1463,24 +1484,6 @@
         "文科省"
       ],
       "priority_score": 50
-    },
-    {
-      "id": "item_e6b998482070a770",
-      "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-17T02:37:24.000Z",
-      "summary": "例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 60
     },
     {
       "id": "item_8b8583e24fd0ea4a",
