@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-19T00:01:29.472Z",
-  "total": 83,
+  "generated_at": "2026-12-19T08:57:37.290Z",
+  "total": 103,
   "items": [
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-19T08:57:27.193Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-19T00:01:21.232Z",
+      "published_at": "2026-12-19T08:57:27.193Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -25,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-19T00:01:21.232Z",
+      "published_at": "2026-12-19T08:57:27.193Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,76 @@
       "priority_score": 60
     },
     {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-19T00:01:21.231Z",
-      "summary": "",
+      "id": "item_6c06f09e42877279",
+      "title": "インプレスグループで不正アクセス、「CLUB Impress」などの会員情報漏えいの可能性　インプレス、山と渓谷社、リットーミュージックの会員サービスが影響",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166312.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-19T08:06:00.000Z",
+      "summary": "株式会社インプレスホールディングスは12月18日、自社が管理する会員管理サーバーが不正アクセスを受け、個人情報が漏えいした可能性があるとして、情報を発表した。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_5c232d68556f133b",
+      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-19T04:00:00.000Z",
+      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_020a2e5416e90391",
+      "title": "グーグル、軽量で高速なAIモデル「Gemini ヘリウム」 無料版にも展開",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166268.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-19T00:58:12.000Z",
+      "summary": "Googleは18日(米国時間)、Gemini 4シリーズで最も軽量で高速なAIモデル「Gemini Helium(ヘリウム)」を提供開始した。Geminiアプリで全ユーザーが利用できるほか、Google AI Pro/Ultraの契約者は検索のAIモードで対応する。また、Gemini for business、Gemini API、Google AI Studio、Google Antigrav…",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_176689054efe4a0c",
+      "title": "【いつモノコト】散歩ルートを記録したい　Xiaomi Smart Band 10 ProのGPSが魅力",
+      "url": "https://www.watch.impress.co.jp/docs/series/itsmo/2164568.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-19T00:30:00.000Z",
+      "summary": "筆者はリモートワークをしているのですが、家で仕事をしている間はほとんどスマホを見ません。その間の通知は手首のスマートバンドで確認していました。これまでは、友人から譲ってもらった「Xiaomi Smart Band 8 Active」をメインスマホのGalaxy Z Fold8と接続して使っていました。",
       "starred": false,
       "category": "admin",
       "tags": [
+        "テクノロジー",
+        "デジタル",
         "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
+        "文科省"
       ],
-      "priority_score": 60
+      "priority_score": 50
     },
     {
       "id": "item_a76b98bc1897d1bd",
@@ -638,6 +710,352 @@
       "priority_score": 50
     },
     {
+      "id": "item_b55c715e7fbf885c",
+      "title": "Backspaceで戻って打ち直す「カケルタイピング」、ホームポジションを覚える「指づかいドリル」を公開",
+      "url": "https://ict-enews.net/2026/12/18kakeru-typing/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T01:00:40.000Z",
+      "summary": "【寄稿】 植松亮大郎（Melloworks／カケルタイピング） カケルタイピングは、入力を間違えたときにBackspaceキーでその文字を消してから打ち直す、無料のタイピング練習サ […]",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_73148566a3c95eab",
+      "title": "スパトレ、兵庫県教委の研究指定校となる県立高校20校に学校向けAI英語学習「VerbSpark」提供",
+      "url": "https://ict-enews.net/2026/12/18sptr-5/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:56:08.000Z",
+      "summary": "オンライン英語トレーニングを提供するスパトレは17日、兵庫県教育委員会の「兵庫県立高等学校等英語学習支援アプリ導入業務」を受託し、県の「英語力向上のための研究と実践事業」の研究指定 […]",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール",
+        "行政",
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_2965a36a979acb8a",
+      "title": "3keys、言葉にならない10代のモヤモヤから相談先へつなぐチャットボット「Mexコンパス」試験提供開始",
+      "url": "https://ict-enews.net/2026/12/183keys/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:55:33.000Z",
+      "summary": "3keys（スリーキーズ）は17日、運営している10代向け支援サービス検索・相談サイト「Mex（ミークス）」に、言葉にしづらい悩みや曖昧な感情から適切な相談先・居場所や読み物を案内 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_004d085246336aec",
+      "title": "スパイラルローキャス、教育現場向け連絡システム「すぐーる」が岡山市立学校で導入",
+      "url": "https://ict-enews.net/2026/12/18spiral-locas-2/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:55:02.000Z",
+      "summary": "スパイラルローキャスは17日、同社が提供する教育現場向け連絡システム「すぐーる」が、岡山市立学校（小・中学校、高等学校および事務局を含む計127拠点）における「保護者連絡システム」 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_902f31a8ace8222d",
+      "title": "仕事で生成 AI を利用している働き手の割合は、全体の約5割=アデコ調べ=",
+      "url": "https://ict-enews.net/2026/12/18adeccogroup-2/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:54:40.000Z",
+      "summary": "人財サービスのグローバルリーダーであるAdecco Groupの日本法人で、総合人事・人財サービスを展開するアデコは17日、全国の20代から50代の働き手2050人（年代：20代 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_fe48f17c5fb4b204",
+      "title": "フリースクールへの利用意向は半数超もアクセス環境に課題=ベネッセ調べ=",
+      "url": "https://ict-enews.net/2026/12/18benesse-18/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:54:22.000Z",
+      "summary": "ベネッセコーポレーションは17日、小6～中学生向けフリースクール「ベネッセ高等学院 中等部」の取り組みの一環として、不登校の経験がある、あるいは行き渋りの傾向のある小学生～中学生の […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_a6f60e395608eeef",
+      "title": "高校受験の勉強時間、直前期も平日は3時間未満が約7割=「塾選」調べ=",
+      "url": "https://ict-enews.net/2026/12/18delta-x-5/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:54:01.000Z",
+      "summary": "DeltaXが運営する塾選びサービス『塾選』は17日、「高校受験の勉強時間」について調査しその結果を発表した。 高校受験を控えた中学生の保護者のなかには、「うちの子は勉強時間が少な […]",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_5ccdacff6d20ee9e",
+      "title": "久留米工業大学、共同開発した自動走行モビリティ「PARTNER MOBILITY ONE」がイベントに登場",
+      "url": "https://ict-enews.net/2026/12/18kurume-it/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:53:42.000Z",
+      "summary": "久留米工業大学のインテリジェント・モビリティ研究所と、パーソルクロステクノロジー、Le DESIGN（久留米工業大学発ベンチャー）が共同開発した自動走行モビリティ「PARTNER […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_80f10fe0c6b30090",
+      "title": "東京都、小中学生のデジタル創作体験「出張版くりらぼベース」小金井市で開催",
+      "url": "https://ict-enews.net/2026/12/18tokyo-8/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:53:25.000Z",
+      "summary": "東京都は、有楽町の常設体験拠点「くりらぼベース」で提供しているゲーム制作や3Dプリンタ体験などのデジタル創作を、多摩地域でも体験できる「出張版くりらぼベース」を今年度から実施してい […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7350087679d2d518",
+      "title": "HDL、ドローンプログラミングの授業事例・教材・端末準備をまとめた導入ガイド公開",
+      "url": "https://ict-enews.net/2026/12/18hdl-edu/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:53:03.000Z",
+      "summary": "HDLは16日、これまで先生に個別に伝えてきた授業事例・教材見本・端末や会場の準備を、学校向け導入ガイドとして公式サイトに公開した。 先生は、問い合わせや見積もりの前に、自校の端末 […]",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "校務DX",
+        "GIGA",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_2c932c6638096ccd",
+      "title": "Toyme、描いた線が立体作品になる「トイミー3Dペン」販売開始",
+      "url": "https://ict-enews.net/2026/12/18toyme/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:52:47.000Z",
+      "summary": "トイミーは16日、知育玩具ブランド「Toyme（トイミー）」から、推し活グッズを「描いて、作って、持ち運べる」、描いた線が立体作品になる「トイミー3Dペン」を販売開始した。 小学生 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_9286db50bc67a2d6",
+      "title": "「SAITAMA カップ 2026」2027年1月30日開催　審査委員16名が決定",
+      "url": "https://ict-enews.net/2026/12/18seigakuin-univ/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:52:16.000Z",
+      "summary": "聖学院大学は16日、教育と探求社が主催する「SAITAMA エンジン」の成果発表イベント「SAITAMA カップ 2026」が、同大学を会場として2027年1月30日に開催されるこ […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_feab680f57879b89",
+      "title": "河野塾、年末年始にオンライン模試「第3回共通テスト型KONO模試」を無料実施",
+      "url": "https://ict-enews.net/2026/12/18stardy-3/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:51:58.000Z",
+      "summary": "Stardyは、同社が運営するオンライン予備校「河野塾」が、12月29日～2027年1月4日の7日間、三が日を含む年末年始に、オンライン模試「第3回共通テスト型KONO模試」を無料 […]",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_1c93ddff119aa36d",
+      "title": "ロジクール、教育現場向け有線ヘッドセット「Zone Learn」を発売",
+      "url": "https://ict-enews.net/2026/12/18logicool/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:51:41.000Z",
+      "summary": "革新的なビジネスツールを世界に提供するLogitech Internationalの日本法人、ロジクールは17日、教育現場向けの「ロジクール Zone Learn 有線ヘッドセット […]",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_f2e491af4e07ee50",
+      "title": "KADOKAWA、『天才！マインクラフト算数タワードリル』発売",
+      "url": "https://ict-enews.net/2026/12/18kadokawa-3/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:51:15.000Z",
+      "summary": "KADOKAWAは17日、『天才！ マインクラフト算数タワードリル』（著者：州崎真弘）を発売した。 小学校3・4年生になると、計算が複雑になり、小数や分数など新たな内容も登場するた […]",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_6c33ac85c2797843",
+      "title": "AIworker、「AIエージェントの管理台帳の作り方 進め方レポート」無料公開",
+      "url": "https://ict-enews.net/2026/12/18aiworker/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:50:59.000Z",
+      "summary": "AIworkerは17日、「AIエージェントの管理台帳の作り方 進め方レポート」2026年12月版を無料で公開した。 総務省「令和8年版 情報通信白書」によると、何らかの業務で生成 […]",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "行政",
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_f0dac8dc5dc9aaab",
+      "title": "ROKKAKU、AIとSNSを実践で学ぶオンライン講座「ソダテルくん」の提供開始",
+      "url": "https://ict-enews.net/2026/12/18rokkaku/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:50:33.000Z",
+      "summary": "ROKKAKUは16日、仕事でAIやSNSを活用したい個人と、社員研修を検討する企業に向けて、オンライン講座「ソダテルくん」の提供を開始した。無料講座は、クレジットカードを登録せず […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_476bf1edbfcf2d00",
+      "title": "累計受験者数400万人突破のサーティファイ、2027年度の資格検定試験の公開日程発表",
+      "url": "https://ict-enews.net/2026/12/18sikaku/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:50:17.000Z",
+      "summary": "サーティファイは17日、同社が主催する資格検定試験の累計受験者数は、2026年10月時点で400万人を突破したと発表した。また、同社は、2027年度（2027年4月～2028年3月 […]",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_8de1b623702910b1",
+      "title": "学習プラットフォーム「公務員ライト」で「1on1ミーティング研修」学習動画を公開",
+      "url": "https://ict-enews.net/2026/12/18sevenfoldbliss/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:49:56.000Z",
+      "summary": "セブンフォールド・ブリスは17日、オンライン学習プラットフォーム「公務員ライト」で、同社代表・本田氏が講師を務める「心理的安全性ができ、メンバーの意欲が上がる 1on1ミーティング […]",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_83ade56b73acae05",
+      "title": "Via Vico、友達と対戦できる英単語アプリ「Memori英単語」最大20人の早押し連戦可能に",
+      "url": "https://ict-enews.net/2026/12/18viavico/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-18T00:49:33.000Z",
+      "summary": "Via Vicoは16日、英単語学習アプリ「Memori英単語（メモリ）」で、友達と遊ぶための機能をまとめて強化したことを発表した。 12月の最新版（バージョン 3.53.0）では […]",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "教育ニュース",
+        "ICT",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
       "id": "item_d82e53a07bc1bd30",
       "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
@@ -938,42 +1356,6 @@
       "priority_score": 80
     },
     {
-      "id": "item_a115c4e786ee4cc3",
-      "title": "グーグル、見る・聞く・話すを同時にできる「Gemini Live Duplex 1」",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165822.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-17T11:24:51.000Z",
-      "summary": "Googleは16日(米国時間)、リアルタイムの音声・映像による対話モデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表した。Google AI StudioおよびLive Interactions APIで提供開始し、モバイル版Geminiアプリの「Gemini Live」にもGemini Live 1を導入する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "生成AI",
-        "AI活用",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e5104255bcdcc5c1",
-      "title": "サンシャインシティ、「100年建築」目指し“建て替えない”再開発",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165789.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-17T09:29:34.000Z",
-      "summary": "サンシャインシティは「100年建築」を目指して、「サンシャインシティ」を含む東池袋三・四丁目地区において、建替えず、既存建物の活用を前提とした再開発を行なう。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_7d630bb7c01d315f",
       "title": "「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
@@ -1061,22 +1443,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_11a19b3b53890526",
-      "title": "InstagramとFacebookは1日合計2時間まで！ 子どもへの新しい利用制限を米国で導入へ【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2165544.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-17T03:14:16.000Z",
-      "summary": "13歳から17歳の子どもはInstagramとFacebookを1日合計2時間までしか利用できない制限が、米国で導入されることが明らかになった。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_e6b998482070a770",
       "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
@@ -1113,24 +1479,6 @@
       "priority_score": 60
     },
     {
-      "id": "item_7825de23b812fb68",
-      "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-17T01:26:43.000Z",
-      "summary": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_8b8583e24fd0ea4a",
       "title": "高一の定期テスト勉強法。科目が多い高校1年のテストの勉強計画と、歴史総合・地理総合・公共・情報Ⅰの対策",
       "url": "https://note.com/sukimazemi/n/n01a0066034ab",
@@ -1149,6 +1497,24 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_56b6456a23a0a5cb",
+      "title": "管理栄養士がオンライン家庭教師続けてみた",
+      "url": "https://note.com/rien2525/n/n5f93abffa089",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-12-16T07:24:13.000Z",
+      "summary": "オンライン家庭教師始めて、3週間目？くらいなんですが、ちょいちょい家庭教師のお仕事いただきまして。 その記録になります。 主はteachにしているんですが、生徒さんへのオファーは送れるし、次の授業提案もできる。 生徒側が募集制で先生方を集める場合もある。 まあマッチング制が基本って感じですね。 それで、生徒側は気に入った先生がいたら継続かそうでないか判断もできる。 この時代と感染症の多くなる冬には…",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "教育ニュース"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_00766b9a14c66fc7",
@@ -1319,6 +1685,24 @@
       "priority_score": 60
     },
     {
+      "id": "item_e30db977dabbd42f",
+      "title": "管理栄養士がオンライン家庭教師やってみた",
+      "url": "https://note.com/rien2525/n/n2dce940c01a4",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-12-07T02:05:58.000Z",
+      "summary": "表題通りです、はい。 ちょっと気になっててやってみたんですよね、オンライン家庭教師。 小中高向けなんですけど。 まあ高校時代にも友人に教えてて、赤点回避と点数伸ばすのを手伝ってたので、物は試しに、と思ってやりました。 teachで始めた結果、冬休み前のテスト期間だったんですかね？多分。 数日で授業が入りました。 ご本人さんへの説明は丁寧にしながら、図を用いながら解説しました。 ご自身で振り返りとテ…",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "教育ニュース"
+      ],
+      "priority_score": 50
+    },
+    {
       "id": "item_d12ab3efcdcababb",
       "title": "学校のプログラミング（Scratch）と、声でPythonを書くロボットは何が違うのか（アラクネをつくる4）",
       "url": "https://note.com/algoi_zero/n/nc54daf529ec9",
@@ -1452,43 +1836,6 @@
         "入試"
       ],
       "priority_score": 80
-    },
-    {
-      "id": "item_d67dc5b5b68d67e7",
-      "title": "【東大式逆転合格ラボ】制作期間1年11ヶ月 現役東大生が本気でつくった 共テ情報Ⅰ攻略ノート｜後悔させません。全力で作ったからこそ見てほしい",
-      "url": "https://note.com/holmes_todai/n/n66877d73f93e",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-11-28T15:33:21.000Z",
-      "summary": "こんにちは！現役東大2年生のるい先生です！ 渋谷教育学園幕張の出身です。現役東大生2名で、東大式逆転合格ラボという塾をやっています。家庭教師としてこれまでに100名以上を指導してきて、私が直接教えた生徒からは、慶應義塾大学 経済学部と京都大学 工学部への合格が出ています。 続きをみる",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材",
-        "共通テスト",
-        "入試",
-        "教育ニュース"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_2b1a842f26f6037e",
-      "title": "カフェのベテランに学ぶ仕事術（アヤ編）── 「先読み」と分岐予測【英語会話・対訳つき】",
-      "url": "https://note.com/plum_tree/n/n77de1beebba4",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-11-28T05:39:43.000Z",
-      "summary": "本日のカフェのベテラン枠はアヤさん。何かと先回りして動くアヤさんの姿を見たケンタさんは、CPUの高速化技術「分岐予測」の気配を感じ取って……。 ※この記事は「シフト作りの悩み、XORで解決」の続編です。単独でもお楽しみいただけます。 続きをみる",
-      "starred": false,
-      "category": "lesson",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材"
-      ],
-      "priority_score": 50
     }
   ],
   "clips": []
