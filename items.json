@@ -1,32 +1,14 @@
 {
-  "generated_at": "2026-12-19T08:57:37.290Z",
+  "generated_at": "2026-12-19T14:55:37.055Z",
   "total": 103,
   "items": [
-    {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-19T08:57:27.193Z",
-      "summary": "",
-      "starred": false,
-      "category": "admin",
-      "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
-      ],
-      "priority_score": 60
-    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-19T08:57:27.193Z",
+      "published_at": "2026-12-19T14:55:27.368Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +25,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-19T08:57:27.193Z",
+      "published_at": "2026-12-19T14:55:27.368Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -52,6 +34,62 @@
         "文科省",
         "制度",
         "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-19T14:55:27.367Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_e5ae90780cac7875",
+      "title": "ChatGPTがパソコン操作する新UI「Skydive」がWindowsに対応",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166314.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-19T09:30:00.000Z",
+      "summary": "OpenAIは、音声でコンピューターを操作できる新インターフェース「Skydive」をWindowsのChatGPTデスクトップアプリで提供開始した。15日にMac版のアプリを発表していたが、Windowsでも利用可能となった。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_d0cdac8e09830262",
+      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-19T09:13:57.000Z",
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
       ],
       "priority_score": 60
     },
@@ -1269,22 +1307,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_5eb8afa64fea4814",
-      "title": "PayPay、Googleウォレット(海外QR決済)やWiseなど訪日客対応を強化",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165815.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-17T22:00:00.000Z",
-      "summary": "PayPayは17日、海外のキャッシュレスサービスとの連携強化を発表した。「Google ウォレット(海外QR決済)」など15の海外キャッシュレス決済サービスに12月から順次対応し、国内のPayPay加盟店において、訪日外国人の約9割を占める国や地域の海外のキャッシュレス決済サービスに対応する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_31abb26115452f8a",
       "title": "AI時代もユーザーの手元に「簡単、安心、快適」を！　横浜の新拠点で未来を見据える～エレコム　PCデスクから出発した同社が、通信機器でも追求する「手触り」の価値",
       "url": "https://internet.watch.impress.co.jp/docs/special/30thinterview/2162265.html",
@@ -1450,24 +1472,6 @@
       "source_name": "ITmedia AI+",
       "published_at": "2026-12-17T02:37:24.000Z",
       "summary": "例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
-      "id": "item_9332f93341d68ee5",
-      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-17T01:57:52.000Z",
-      "summary": "Adobeは、「Photoshop」と「Lightroom」に生成AI機能を一括でオフにできる設定を追加したと発表した。環境設定でチェックを外すと「生成塗りつぶし」などが無効になるが、従来の非生成AI機能は引き続き使える。報道写真家などの要望を受けた措置で、2027年1月には「Illustrator」などにも拡大する計画だ。",
       "starred": false,
       "category": "ai",
       "tags": [
