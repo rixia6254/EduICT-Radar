@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:06:09.860Z",
+  "generated_at": "2026-12-20T15:10:18.660Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-20T09:06:00.327Z",
+      "published_at": "2026-12-20T15:10:08.032Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-20T09:06:00.327Z",
+      "published_at": "2026-12-20T15:10:08.032Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-20T09:06:00.327Z",
+      "published_at": "2026-12-20T15:10:08.032Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,24 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_e3350c27ba869758",
+      "title": "ドンキの電子マネー「majica」で顧客情報約75万件漏えい",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166345.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-20T09:53:23.000Z",
+      "summary": "パン・パシフィック・インターナショナルホールディングス(PPIH)は18日、ドン・キホーテやロビン・フッドなどの電子マネー「majica(マジカ)」において、第三者によるサーバーへの不正アクセスが発生し、利用者からの問い合わせ記録、majica会員情報、取引先様情報の一部が漏えいしたと発表した。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_a082d2a4313b38db",
@@ -1177,24 +1195,6 @@
         "生成AI",
         "AI",
         "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c0064b4bc89e466f",
-      "title": "AIエージェントの時代。Muse・サイバー攻撃・革ジャン問題 2026年を振り返る【1】",
-      "url": "https://www.watch.impress.co.jp/docs/watchplus/2164730.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "summary": "Impress Watchシリーズの会員限定記事です。記事を全文読むには会員登録をお願いします(無料)。登録はこちらから。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
