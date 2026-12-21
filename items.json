@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-20T15:10:18.660Z",
+  "generated_at": "2026-12-21T00:03:07.010Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_5a2c7864b68dcd43",
+      "title": "過去の文部科学省ホームページ（※国立国会図書館ホームページへリンク）",
+      "url": "https://warp.ndl.go.jp/waid/3475",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-21T00:02:57.101Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
     {
       "id": "item_21f8651de3f2baea",
       "title": "文部科学省ホームページトップはこちら",
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-20T15:10:08.032Z",
+      "published_at": "2026-12-21T00:02:57.100Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +44,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-20T15:10:08.032Z",
+      "published_at": "2026-12-21T00:02:57.100Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -38,22 +56,198 @@
       "priority_score": 50
     },
     {
-      "id": "item_5a2c7864b68dcd43",
-      "title": "過去の文部科学省ホームページ（※国立国会図書館ホームページへリンク）",
-      "url": "https://warp.ndl.go.jp/waid/3475",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-20T15:10:08.032Z",
-      "summary": "",
+      "id": "item_edca78cdb5513e0b",
+      "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-20T23:29:15.000Z",
+      "summary": "Metaは、ローカルで動作するオープンウェイトのAIモデル「Muse Glimmer 1.5」を公開した。300億パラメータで動画入力や約105万トークンのコンテキストに対応し、400億未満の同種モデルで性能首位を獲得。4ビット量子化版や推論エンジンも用意し、Apache 2.0で商用利用もできる。",
       "starred": false,
-      "category": "admin",
+      "category": "ai",
       "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_d42247ba7572f082",
+      "title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-20T23:00:00.000Z",
+      "summary": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c70118ea34aa57cd",
+      "title": "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-20T23:00:00.000Z",
+      "summary": "2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
         "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_8f602ad3c03fffd2",
+      "title": "AI時代にWindowsは必要なのか?　新OS「KORA」が描くコンピュータの未来",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166286.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-20T23:00:00.000Z",
+      "summary": "生成AIの活用がクラウドからローカル環境へと広がりを見せる中、AIを前提としてゼロから設計された新OS「KORA OS」の説明会が都内で開かれた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用",
+        "校務DX",
+        "GIGA"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_14d6704ef70d4e68",
+      "title": "USB Type-CからHDMI/DisplayPortどちらにも出力できる変換アダプター「AD-ALCHDDP」、サンワサプライが発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2165444.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-20T23:00:00.000Z",
+      "summary": "サンワサプライ株式会社は12月16日、HDMIとDisplayPortに対応した変換アダプター「AD-ALCHDDP」を発売した。市場想定価格は5280円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_5152f4dd5089888b",
+      "title": "NTT、波長帯域の拡張により既設光ファイバー網の伝送容量を約5倍に拡大する技術を実証",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166211.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-20T22:30:00.000Z",
+      "summary": "NTT株式会社（NTT）は12月18日、既設の分散シフトファイバー（DSF）を用いた光ネットワークの大容量化に向け、従来利用されてきた光の波長帯であるL帯（4THz）に加え、短波長側のS帯および長波長側のU帯を活用した、10THz級の広帯域光増幅中継デジタルコヒーレント伝送に成功したと発表した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_8c8e6d51749a5c6a",
+      "title": "ノートPCのバッテリー劣化を抑制する「保護モード」つきUSB急速充電器「Anker Laptop Charger Pro」、Ankerが発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166120.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-20T22:30:00.000Z",
+      "summary": "アンカージャパン株式会社は、USB急速充電器「Anker Laptop Charger Pro」を12月25日よりAnker Japan 公式オンラインストア、直営店 Anker Store、Amazon、楽天市場および一部家電量販店にて発売する。価格は8990円。カラーはシルバーとダークグレー。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_06aff717d115e722",
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-20T22:25:27.000Z",
+      "summary": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c7cae95c8bf22a33",
+      "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-20T22:00:00.000Z",
+      "summary": "「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11?17日のニュースをピックアップ。重要度順に要点を整理する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_1afce88e5c57d5fa",
+      "title": "ネットギア、屋外対応Wi-Fi 7アクセスポイント「WBE700Y」とProAV向けモデル「WBE708Y」発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2165950.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-20T22:00:00.000Z",
+      "summary": "ネットギアジャパン合同会社は12月17日、屋外に設置できるWi-Fi 7アクセスポイント2製品を販売開始する。販売価格は、企業のIT部門やMSP（Managed Service Provider）向けの「WBE700Y」が16万3240円、ホテルやスタジアムなどProAV（プロフェッショナルAV）向けの「WBE708Y」が27万6760円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_8cf7899a8572e354",
+      "title": "従業員100人以上の企業で10G回線利用が拡大～ソニービズネットワークス調査",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166087.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-20T21:30:00.000Z",
+      "summary": "ソニービズネットワークス株式会社は12月16日、企業や事業でインターネット回線の選定に関わる人を対象とした、法人向け10G回線の導入に関する実態調査の結果を発表した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_e3350c27ba869758",
@@ -802,24 +996,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_045f99d371d981ba",
-      "title": "Meta、Museのボイスモードを日本で開始　アバターが動き声も選べる",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165890.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-18T01:31:57.000Z",
-      "summary": "Metaは18日より、パーソナルAIエージェント「Muse」のボイスモード(音声会話機能)を日本でも提供開始した。iOS/Android、Webブラウザー(muse.ai)、MacのMuseアプリを利用する際に、画面右上の電話アイコンをタップするだけで、Museとリアルタイムで音声による対話ができるようになる。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_4aa0927ae39b24c3",
       "title": "ゲーミングルーターから低価格モデルまで、ZTEのWi-Fiルーターが安い！　Wi-Fi 7ゲーミングルーター「Inazuma BE7200 Pro＋」が1万8600円に",
       "url": "https://internet.watch.impress.co.jp/docs/shopping/2165887.html",
@@ -1255,23 +1431,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_850de407e171463e",
-      "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-17T23:00:00.000Z",
-      "summary": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_e1242365caaee20f",
       "title": "コネクタに浮かぶ“表情”で充電状況がわかる100W対応のUSBケーブル、エレコムが発売",
       "url": "https://internet.watch.impress.co.jp/docs/news/2165673.html",
@@ -1308,94 +1467,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_5d34905eedab92f5",
-      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-17T22:10:50.000Z",
-      "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c90850e8ee2b18c7",
-      "title": "日本は「世界のデータセンター置き場」として勝てる？　カギは「半導体と電力」",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-17T22:00:00.000Z",
-      "summary": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_31abb26115452f8a",
-      "title": "AI時代もユーザーの手元に「簡単、安心、快適」を！　横浜の新拠点で未来を見据える～エレコム　PCデスクから出発した同社が、通信機器でも追求する「手触り」の価値",
-      "url": "https://internet.watch.impress.co.jp/docs/special/30thinterview/2162265.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-17T22:00:00.000Z",
-      "summary": "エレコムは家庭向け・法人向けのPC周辺機器をはじめ、幅広い製品ラインアップを提供する。その出自は少々ユニークで、創業者の葉田順治氏（取締役会長）の家業は製材工場であり、1986年にOA家具メーカーとしてエレコムを創業して、まずPCデスクの販売を手がけた。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_f9d14da026d7149e",
-      "title": "キヤノン、「プリンターEDR」に脅威情報をMicrosoft Defender・Microsoft Sentinelと連携する機能を提供",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2165712.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-17T21:30:00.000Z",
-      "summary": "キヤノン株式会社は12月14日、オフィス複合機・プリンターのセキュリティに関する脅威を検知・通知するプリンターEDRと、「Microsoft Defender」「Microsoft Sentinel」との連携を2027年第1四半期から開始すると発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル",
-        "行政",
-        "文科省"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_d48bc3f53fac98bb",
-      "title": "“つながる体感5年連続No.1”の秘訣は「2.6GHz帯」と「低遅延」、KDDIが通信品質改善の取り組みを説明　AI制御の仮想化基地局など新施策も",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2165768.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-17T21:00:00.000Z",
-      "summary": "KDDI株式会社は12月16日、同社のモバイル通信環境改善の取り組みに関する記者説明会を実施した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_8b7a352af812ab45",
       "title": "高校情報1のプログラミングがわからない人へ。トレース表で1行ずつ追う読み方と、定期テストで押さえる5つの型",
       "url": "https://note.com/sukimazemi/n/n3fbc7b70781b",
@@ -1414,76 +1485,6 @@
         "教育ニュース"
       ],
       "priority_score": 80
-    },
-    {
-      "id": "item_7d630bb7c01d315f",
-      "title": "「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-17T08:30:00.000Z",
-      "summary": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_be1840af30908c28",
-      "title": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを　「WLX202」は使用を停止し買い替えの検討を",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2165733.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-17T07:36:15.000Z",
-      "summary": "ヤマハ株式会社は提供する無線アクセスポイント製品の一部に脆弱性が存在するとして、同社および脆弱性対策情報ポータルサイト「JVN（Japan Vulnerability Notes）」が情報を公開した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_03c6af7e3fe592d2",
-      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶”",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-17T05:00:00.000Z",
-      "summary": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_9a155d073462bc90",
-      "title": "個人情報保護委員会、不正アクセスの件を受けパーク24とタイムズモビリティに行政指導",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2165577.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-17T04:03:58.000Z",
-      "summary": "個人情報保護委員会（PPC）は12月16日、パーク24株式会社とその子会社のタイムズモビリティ株式会社に対して個人情報の保護に関する法律第147条に基づく指導を行ったと発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル",
-        "行政",
-        "文科省"
-      ],
-      "priority_score": 50
     },
     {
       "id": "item_8b8583e24fd0ea4a",
