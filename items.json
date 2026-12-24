@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:26:09.583Z",
+  "generated_at": "2026-12-24T01:01:30.866Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-23T16:25:59.999Z",
+      "published_at": "2026-12-24T01:01:21.242Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-23T16:25:59.999Z",
+      "published_at": "2026-12-24T01:01:21.242Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-23T16:25:59.999Z",
+      "published_at": "2026-12-24T01:01:21.242Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,341 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_3bdf9b023a7c2bdc",
+      "title": "年末年始の高速道路、年内は25日と30日がピーク　年初は1月2日",
+      "url": "https://www.watch.impress.co.jp/docs/topic/2166209.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-24T01:00:00.000Z",
+      "summary": "年末年始の帰省や旅行シーズンを前に、NEXCO東日本など高速道路各社は、高速道路の渋滞予測を発表しています。対象となる期間は2026年12月25日(金)～2027年1月4日(月)の11日間です。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_8a4c1f504c78341f",
+      "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T00:40:42.000Z",
+      "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_521febcbde6206ca",
+      "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T00:30:00.000Z",
+      "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c6fed285e46e0253",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T00:23:21.000Z",
+      "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_953fe1a28cef8d25",
+      "title": "「BINDから卒業すれば安全という時代は完全に終わった」――かつてない脆弱性数の増加にどう立ち向かうべきか【Internet Week 2026】",
+      "url": "https://internet.watch.impress.co.jp/docs/event/2167450.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-23T23:33:08.000Z",
+      "summary": "「Internet Week 2026」において11月26日、恒例のランチセミナー「ランチのおともにDNS」が行われ、「かつてない脆弱性数の増加にどう立ち向かうべきか」と題して、株式会社日本レジストリサービス（JPRS）の森下泰宏氏と熊谷維魅（くまがい いみ）氏が講演した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_06901a6f4d2768f3",
+      "title": "100インチ、100kgまで対応の電動ディスプレイスタンド「100-PL044BK」、サンワサプライが発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167436.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-23T23:30:00.000Z",
+      "summary": "サンワサプライ株式会社は12月22日、50〜100インチまでの画面をボタン操作で見やすい高さに調整できる電動昇降ディスプレイスタンド「100-PL044BK」を発売した。直販サイト「サンワダイレクト」での販売価格は4万9800円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_16a4be6c28d7a33d",
+      "title": "子どもの写真、SNSに載せて大丈夫?　AI時代に親が知っておくべきリスク",
+      "url": "https://www.watch.impress.co.jp/docs/topic/2166555.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-23T23:20:00.000Z",
+      "summary": "クリスマスに帰省、お正月の初詣と、年末年始は子どもの写真を撮る機会が一気に増える時期です。久しぶりに会った祖父母との一枚を、SNSに載せたくなる人も多いでしょう。ただ、生成AIの普及によって、写真1枚でできることはこの数年で大きく変わりました。これまでと同じ感覚で投稿して大丈夫なのか、改めて考えてみます。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_cc41acf536b6cbd8",
+      "title": "フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-23T23:00:00.000Z",
+      "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7677a0fe02b9b6ca",
+      "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-23T23:00:00.000Z",
+      "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_fa6420fee375c078",
+      "title": "ケンタッキー、KFCアプリ会員の情報漏えい可能性　最大1745万人",
+      "url": "https://www.watch.impress.co.jp/docs/news/2167497.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-23T23:00:00.000Z",
+      "summary": "日本ケンタッキー・フライド・チキンは23日、同社が利用する外部事業者のクラウド型データ分析サービスにおいて第三者による不正アクセスが発生し、顧客の個人情報の一部が外部に流出した可能性があると発表した。対象となるのは、KFCアプリ会員の情報で最大約1,745万人分。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "校務DX",
+        "GIGA",
+        "セキュリティ",
+        "情報モラル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_0d3485522ef6d8fd",
+      "title": "忙しい日も温かい料理を簡単に、ニトリがボタン1つで調理できる「スリム調理ポット」がラインアップ拡大　ライフスタイルに合わせて3サイズを展開",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167380.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-23T23:00:00.000Z",
+      "summary": "株式会社ニトリは、ボタン1つでおまかせ調理ができる「スリム調理ポット」を一部ニトリ店舗及びニトリネットで販売開始した。サイズはS（容量350mL）／M（容量600mL）/L（容量1000mL）の3種類で、販売価格は4990円、5990円、7990円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_f080562ee4e5ed5e",
+      "title": "プラグが180°回転する小型電源タップ「700-TAP084」シリーズ、サンワサプライが発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167480.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-23T22:30:00.000Z",
+      "summary": "サンワサプライ株式会社は12月23日、プラグの向きを180°回転できる小型電源タップ2製品を発売した。「700-TAP084」と、雷ガード付きの「700-TAP084SP」で、いずれも2個セットでの販売。直販サイト「サンワダイレクト」での価格は1280円、1580円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7e7ed393d4f55dbd",
+      "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-23T22:00:00.000Z",
+      "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。デジタル化の先に起きる「揺り戻し」と、AI時代に人間にしかできない仕事とは何なのか。細田監督に聞…",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c7185bf08daa1ebe",
+      "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-23T22:00:00.000Z",
+      "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_8154439950667d51",
+      "title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-23T22:00:00.000Z",
+      "summary": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_d5b1633f0c895183",
+      "title": "Synology、Microsoft Exchange Serverからの移行ツール「MailPlus Migration Assistant」発表",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167476.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-23T22:00:00.000Z",
+      "summary": "Synology Japan株式会社は12月23日、「Microsoft Exchange Server」からのデータ移行ツール「MailPlus Migration Assistant」を発表した。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_2241b3f4b6d1b2cf",
+      "title": "AI駆動型セキュリティ人材拠点「WISH」、IPAが立ち上げ。“攻撃者視点での対策”を実施",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167434.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-23T21:30:00.000Z",
+      "summary": "独立行政法人情報処理推進機構（IPA）は12月22日、「AI駆動型サイバーセキュリティ人材拠点」（WISH：White-hat Innovation & Security Hub）の立ち上げを発表した。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "情報モラル",
+        "行政",
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7d0806abd2e7caac",
+      "title": "「eo光」評判の理由は？ 関西で顧客満足度No.1を獲得した光回線の通信品質・料金・サポートの裏側を現場担当者に聞く！[Sponsored]",
+      "url": "https://internet.watch.impress.co.jp/docs/topic/special/2157670.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-23T21:00:00.000Z",
+      "summary": "光回線（インターネット接続回線）サービスは、どのような基準で選ぶのがいいだろうか？ インターネットで動画配信やオンラインゲーム、Web会議などを快適に使うには、通信速度と安定性が必須だ。もちろん料金も重要だし、申し込みが簡単で開通が早いことも重視したい。割引サービスもあるとありがたいし、サポートもしっかりしていてほしい。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7c8230e8a35955f2",
+      "title": "ICT教育ニュース、サーバーメンテナンスのお知らせ",
+      "url": "https://ict-enews.net/2026/12/24icten-3/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-23T15:00:40.000Z",
+      "summary": "ICT教育ニュースは、本日（12月24日）昼頃まで、サーバーメンテンスを行います。 新規の記事掲載は、午後からになる予定です。 また、ニュースサイトの表示に問題は無い予定ですが、一 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_957500e76d958ace",
@@ -870,24 +1205,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_a0dd064a9335fa84",
-      "title": "サンワサプライ、iPadをノートPCのように使えるタッチパッド搭載のケース一体型キーボード発売",
-      "url": "https://ict-enews.net/2026/12/23sanwa-7/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-23T00:33:51.000Z",
-      "summary": "サンワサプライは21日、iPad A16・第10世代専用のケース付き一体型キーボード「SKB-IP9BK」を発売した。 iPad内蔵のType-Cコネクタを挿すだけの簡単接続で、大 […]",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "校務DX",
-        "GIGA"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_56c1e87b77461d3b",
       "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
@@ -1092,95 +1409,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_d50e1150e3b9b55f",
-      "title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-22T22:01:37.000Z",
-      "summary": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_7b83dd4935680454",
-      "title": "「人間は作業禁止」の企業現る　「3つの仕事」以外はAIで　国内AI開発企業",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-22T22:00:00.000Z",
-      "summary": "メタリアルが、同社とロゼッタの全従業員を対象に「作業禁止令」を導入。人間の仕事を3つに限り、それ以外の作業はAIに任せる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_95be3fa3f7c78a0d",
-      "title": "鴻池組、音声AIで仕上検査を33％短縮　自社の現場用語を辞書化し「言い方のクセ」を吸収",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-22T22:00:00.000Z",
-      "summary": "準大手ゼネコンの鴻池組は、話すだけで仕上検査の指摘事項を記録できる音声入力AI機能を共同開発した。自社の蓄積用語を辞書に使うことで、「汚れ」と「シミ」のような言い方の違いもAIが吸収する。実証実験では、検査時間を従来機能より平均33％短縮した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_68e73d73cca01903",
-      "title": "“AI覆面調査員”が探るサイバー犯罪者取引　横浜国大セキュリティ研究で見えた闇市場の実態",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-22T22:00:00.000Z",
-      "summary": "水道やダム、病院の水処理プラントなどの重要施設で、管理画面などが外部から見えていた例が1000件以上確認された。発見したのは横浜国大の研究チームだ。同チームが観測する犯罪者SNSでは、企業への侵入経路や漏えいデータも売買されている。情シスが知るべき脅威の現状を紹介する。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_af1af3f9edc67ab6",
-      "title": "データセンターのために「人工太陽」をつくるのか？　細田守監督と核融合ベンチャーCEOが描く、人類の次章",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-22T22:00:00.000Z",
-      "summary": "生成AIの普及によって世界のデータセンター電力消費量が2030年に倍増すると予測される中「核融合」に熱い視線が注がれている。2030年代の発電実証を目指すHelical Fusionの田口昂哉CEOは「データセンターに電力を捧げるためだけなら面白くない」と話す。映画『サマーウォーズ』の細田守監督とともに、失敗を避けられるAI時代にこそ問われる経営者の決断と、産業・人類の次章を語る。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
       "id": "item_1ce31757733151f2",
       "title": "“場所の意味”をAIに理解させるための新技術も。地理空間データ活用の近未来、TomTomのCEOらが語る【地図と位置情報】",
       "url": "https://internet.watch.impress.co.jp/docs/column/chizu3/2166533.html",
@@ -1197,56 +1425,6 @@
         "AI活用",
         "授業実践",
         "情報Ⅰ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_59302b44413c90b5",
-      "title": "東京都と中小企業振興公社、「緊急強化BCP実践促進助成金」募集。25日から　ポータブル電源、バックアップ用機器なども対象",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166850.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-22T21:30:00.000Z",
-      "summary": "東京都と公益財団法人東京都中小企業振興公社は、中小企業の事業継続計画（BCP）の実践に必要な設備・物品の導入費用を助成する「緊急強化BCP実践促進助成金」の募集を12月25日から開始する。自然災害への対策を強化するため、従来の制度から助成率を引き上げ、浸水対策に関する設備などを新たに対象に追加する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_fa1fb165064aac37",
-      "title": "NURO 光、「ゲーミングルーター」オプション提供、ラグとマッチングエラーを低減",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166993.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-22T21:15:00.000Z",
-      "summary": "ソニーネットワークコミュニケーションズ株式会社は12月22日、光回線サービス「NURO 光」において、オンラインゲームや配信などの通信環境を最適化する新たなオプションサービス「ゲーミングルーター」と「ゲーミングルーター 10ギガ」の提供を開始した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_2844a50a144e4656",
-      "title": "大量生産で「コスパ」と「安定供給」を実現！　中小企業の期待にも応えるTP-Linkの屋外ネットワークと監視ソリューション[Sponsored]",
-      "url": "https://internet.watch.impress.co.jp/docs/topic/special/2160899.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-22T21:00:00.000Z",
-      "summary": "道路を挟んだ駐車場を見守りたい。仮設工事現場に監視カメラを設置したい。屋外イベントで来場者にWi-Fiを提供したい。こうした要望があっても、回線や電源の工事、予算、設置後の管理まで考えると、なかなか導入に踏み切れないことがある。",
-      "starred": false,
-      "category": "admin",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "行政",
-        "文科省"
       ],
       "priority_score": 50
     },
@@ -1286,180 +1464,6 @@
         "ツール",
         "行政",
         "文科省"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_6068625dc0588ddc",
-      "title": "墨汁の「開明」、アストラム(旧ぺんてる)に事業譲渡　明治31年創業",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167045.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-22T09:33:43.000Z",
-      "summary": "開明は、26年12月31日をもってアストラム(旧ぺんてる)に事業譲渡する。アストラムは27年1月1日から開明ブランドの墨汁製品の取り扱いを開始する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_9e81fd5b74d643d2",
-      "title": "マイナポータル連携サービスに不正アクセス　引越しやパスポート申請など停止",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167000.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-22T08:29:26.000Z",
-      "summary": "デジタル庁は22日、「マイナポータル」から利用する複数サービスへの不正アクセスを確認し、一部サービスを停止したと発表した。対象となるシステムは、マイナポータルから手続き可能な地方自治体への電子申請システムと、法人設立等ワンストップサービス。",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "校務DX",
-        "GIGA",
-        "セキュリティ",
-        "情報モラル",
-        "行政",
-        "文科省"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_5ea00193d0ef76fb",
-      "title": "NURO光、ラグを抑える「ゲーミングルーター」 月額1078円から",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166995.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-22T08:18:27.000Z",
-      "summary": "ソニーネットワークコミュニケーションズは、光回線サービス「NURO 光」向けの新オプション「ゲーミングルーター」と「ゲーミングルーター 10ギガ」の提供を開始した。月額料金は2ギガ向けが1,078円、10ギガ向けが2,530円。いずれも初期手数料は3,300円で、契約期間や解約金は設定されていない。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_09b26349f3c31649",
-      "title": "経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166911.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-22T05:45:00.000Z",
-      "summary": "経済産業省と独立行政法人情報処理推進機構（IPA）は12月22日、2027年以降の情報処理技術者試験および情報処理安全確保支援士試験の制度について発表した。",
-      "starred": false,
-      "category": "admin",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "行政",
-        "文科省"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_5c6d32580431016e",
-      "title": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-22T05:06:28.000Z",
-      "summary": "Museのコネクタ設定画面でメルカリにログインし、アクセス権限を付与すれば、Museから出品したり、出品した商品を管理したりできる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_3d9b1f678da3c9ef",
-      "title": "「Claude Codeを使いこなす社内FDE」を育てるには？　具体策をまとめた無料資料",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-22T04:00:00.000Z",
-      "summary": "AIで業務改善を進めたいという各部署の要望に、情報システム部門だけで応えるには限界がある。解決策になり得るのが、現業部門の従業員を“開発の担い手”に育てることだ。その進め方をまとめた資料の内容とは。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_3d215591e3fc5ed7",
-      "title": "マイナポータルが不正アクセスを受け、自治体への電子申請などを停止中　急ぐ場合は窓口の利用を",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166841.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-22T03:29:52.000Z",
-      "summary": "古川俊治デジタル大臣は12月22日の記者会見において、マイナポータルが不正アクセスを受け、一部申請を停止中であると発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_2a4914408d4c8455",
-      "title": "「AI検索の普及で、情報元のサイトへアクセスする人は減少している」とのブログ記事をGoogleが掲載するも即削除【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2166795.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-22T03:08:55.000Z",
-      "summary": "ウェブサイトの運営側にとって、検索エンジンにおけるAI要約の導入以降、情報元ソースであるウェブサイトへのアクセスが激減しているのは共通の認識だが、Googleはこれを認めず、「AI検索の導入後もウェブサイトへのトラフィックは安定している」と主張している。ところが、このような同社の従来からの主張を否定する記事がGoogle Cloudブログに掲載され、すぐに取り下げられるという一幕があった。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_aa4de0a325c3fc6f",
-      "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-22T03:00:00.000Z",
-      "summary": "大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market」は、大規模言語モデル（LLM）で…",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c7e121c82b5509ad",
-      "title": "公共の場で突如として音楽が？ 一部のGalaxyスマホでランダムに音楽が再生される怪現象【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2166783.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-22T02:55:13.000Z",
-      "summary": "サムスンのスマートフォン「Galaxy」シリーズの一部製品で、ランダムに音楽が再生される怪現象が報告され、話題になっている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
       ],
       "priority_score": 50
     },
