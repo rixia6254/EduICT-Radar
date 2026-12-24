@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:56:59.288Z",
+  "generated_at": "2026-12-24T16:16:07.215Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-24T09:56:49.286Z",
+      "published_at": "2026-12-24T16:15:57.625Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-24T09:56:49.286Z",
+      "published_at": "2026-12-24T16:15:57.625Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-24T09:56:49.286Z",
+      "published_at": "2026-12-24T16:15:57.625Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,77 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_4b65c43b168d29b0",
+      "title": "GMO、不正アクセス受けた「お名前.com デスクトップクラウド」を終了、希望者には代替サービス提供",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167862.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-24T12:04:19.000Z",
+      "summary": "GMOインターネット株式会社は12月24日、FX自動売買専用VPS「お名前.com デスクトップクラウド」のサービス終了を発表した。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "校務DX",
+        "GIGA",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_ccb9dd1ad057fae1",
+      "title": "【共通テスト対策】情報Ⅰ プログラム問題の解き方｜正答率約2割の問いはトレース表で追う",
+      "url": "https://note.com/holy_toucan4299/n/n117fd4d816da",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-12-24T11:39:30.000Z",
+      "summary": "■ プログラム問題の無料プリント18回を公開しています https://manabiprintlab.com/series/info-prog/ 共通テスト「情報Ⅰ」のプログラムを、1行ずつ追って読む練習プリントです。登録や購入は不要です。 この記事では、プログラムの動きを追うときに使う「トレース表」の書き方を、例題1問で説明します。プログラミングが苦手な人向けです。 ■ 正答率が約2割だったのは…",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "共通テスト",
+        "入試"
+      ],
+      "priority_score": 80
+    },
+    {
+      "id": "item_62e91c36d46b1a72",
+      "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T11:25:45.000Z",
+      "summary": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_b4725b16192e2f7f",
+      "title": "大阪万博レガシー継承の夢洲記念公園、大屋根リングを展望台に",
+      "url": "https://www.watch.impress.co.jp/docs/news/2167809.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-24T09:56:01.000Z",
+      "summary": "大阪府と大阪市は、大阪・関西万博の会場となった夢洲に整備する夢洲記念公園の検討状況を公表した。大屋根リングを人が登れる形で展望台として改修することなどを検討している。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_7c1c32fa8782de58",
@@ -1328,22 +1399,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_54d49823b3237733",
-      "title": "流山おおたかの森駅に駅直結の商業施設　駐輪場も大幅拡充",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167352.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-23T06:54:26.000Z",
-      "summary": "つくばエクスプレス(TX)を運営する首都圏新都市鉄道は23日、流山おおたかの森駅のつくば方高架下に新たな商業施設と駐輪場を整備する「流山おおたかの森駅高架下整備計画」を発表した。着工は2027年夏を予定しており、駐輪場は27年冬頃から順次利用開始、商業施設は28年度内の開業を予定している。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_e39db681659d6569",
       "title": "「MapFan」の地図サイト30周年の節目を控え、新たな事業展開。新サイト「Commu-city」オープン　まずは“探してます”的な新サービスなどを提供",
       "url": "https://internet.watch.impress.co.jp/docs/news/2167299.html",
@@ -1376,24 +1431,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_99135f4abc2d2acb",
-      "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-23T02:16:25.000Z",
-      "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_b95434d0ef62904e",
       "title": "「Apple Watch」がAmazonでセール中！　ワークアウトや睡眠の記録などに対応。40mmが3万5400円、44mmが4万400円",
       "url": "https://internet.watch.impress.co.jp/docs/shopping/2167141.html",
@@ -1417,22 +1454,6 @@
       "source_name": "INTERNET Watch",
       "published_at": "2026-12-23T01:29:08.000Z",
       "summary": "Xのタイムラインから返信、リポスト、「いいね」の件数すべてを非表示する可能性も示唆される内容をイーロン・マスク氏がポストし、界隈に動揺が走っている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_aabfddc5fc31c77e",
-      "title": "保護シートやフィルムはNG！ iPhone Duoを保護する方法をまとめたサポート文書が公開【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167134.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-23T01:28:22.000Z",
-      "summary": "iPhone Duoを損傷から保護する方法について解説したサポート文書を、Appleが公開している。",
       "starred": false,
       "category": "tech",
       "tags": [
@@ -1777,26 +1798,6 @@
         "教材"
       ],
       "priority_score": 50
-    },
-    {
-      "id": "item_4459f2cacf3def66",
-      "title": "大学入試の新常識：令和8年度版⑥ 一橋大学「学校推薦型選抜」とソーシャル・データサイエンス——文系・理系の枠を越えて社会を読み解く力",
-      "url": "https://note.com/t_e039/n/nbd088d47a65a",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-12-03T08:12:12.000Z",
-      "summary": "「うちの子は国語が好きだから、きっと文系かな」 「算数は少し苦手だけど、文系に進めばなんとかなるよね」 続きをみる",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材",
-        "共通テスト",
-        "入試",
-        "教育ニュース"
-      ],
-      "priority_score": 70
     }
   ],
   "clips": []
