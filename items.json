@@ -1,32 +1,14 @@
 {
-  "generated_at": "2026-12-24T16:16:07.215Z",
+  "generated_at": "2026-12-25T00:59:28.174Z",
   "total": 103,
   "items": [
-    {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-24T16:15:57.625Z",
-      "summary": "",
-      "starred": false,
-      "category": "admin",
-      "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
-      ],
-      "priority_score": 60
-    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-24T16:15:57.625Z",
+      "published_at": "2026-12-25T00:59:18.963Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +25,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-24T16:15:57.625Z",
+      "published_at": "2026-12-25T00:59:18.963Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +36,285 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-25T00:59:18.962Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_e555b5f35a52e0e1",
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-25T00:10:01.000Z",
+      "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_171609e9a896c274",
+      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T23:30:00.000Z",
+      "summary": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7de7b2880d503a15",
+      "title": "サンワサプライ、風量を無段階調整できる最大40m/sの電源式エアダスター発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167762.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-24T23:30:00.000Z",
+      "summary": "サンワサプライ株式会社は12月24日、無段階風量調整が可能なAC電源式電動エアダスター「200-CDADE009」を発売した。直販サイト「サンワダイレクト」での価格は5980円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_e60ed00af903021b",
+      "title": "【鈴木淳也のPay Attention】Suica「ウォークスルー改札」のカギを握る空間認証 ソニー「AirAuth」の戦略",
+      "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2167736.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-24T23:20:00.000Z",
+      "summary": "東日本旅客鉄道(JR東日本)は、11月に同社が現在準備を進めているUWB(Ultra Wide Band)技術を活用した「ウォークスルー改札」について、来年2027年春の体験導入と2028年春の本格導入に関するスケジュールを発表した。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_5572aba6b8932655",
+      "title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T23:00:00.000Z",
+      "summary": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_3f87d1743577faa4",
+      "title": "横浜花博の建設現場見学　再利用される大屋根リング木材の構造を間近で見る",
+      "url": "https://www.watch.impress.co.jp/docs/news/2167662.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-24T23:00:00.000Z",
+      "summary": "清水建設は12月23日、「横浜花博」(GREEN×EXPO 2027/2027年国際園芸博覧会)に出展する施設「シミズ 森のまち」を報道公開した。横浜花博の会期は、2027年3月19日～9月26日の192日間。会場は、横浜市瀬谷区・旭区(旧上瀬谷通信施設)。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_4875bfbc9cf69478",
+      "title": "LEDランプと自動停止機能を搭載した充電式電動ドライバー2タイプ、エレコムが発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167731.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-24T23:00:00.000Z",
+      "summary": "エレコム株式会社は、LEDランプと自動停止機能を搭載した充電式電動ドライバー2タイプを12月下旬に発売する。ラインアップは、5in1変形電動ドライバーセット「TL-EDL4」と6in1電動ドライバーセット「TL-EDI4」。市場想定価格はいずれも5137円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_4da021242b746a13",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T22:42:53.000Z",
+      "summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_fbfddd33cf92f117",
+      "title": "最も活用している共通ポイントは「楽天ポイント」～MMD研究所がポイント経済圏に関する調査",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167840.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-24T22:30:00.000Z",
+      "summary": "MMDLabo株式会社（MMD研究所）は12月24日、「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を公表した。予備調査では18歳〜79歳の男女2万5000人、本調査ではポイント経済圏メイン利用者3000人を対象に、2026年12月2日〜7日の期間に調査したもの。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_5f9a20003665e759",
+      "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T22:00:00.000Z",
+      "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_3528ced8eb0ceea4",
+      "title": "九州電力がCopilotエージェントを全社展開　共有で閲覧権限が広がるリスクをどう防いだ？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T22:00:00.000Z",
+      "summary": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "校務DX",
+        "GIGA"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_0b6371bdd375c570",
+      "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-24T22:00:00.000Z",
+      "summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_fe83faac527515a5",
+      "title": "TP-Link、最大5km・32拠点を無線接続できる屋内外用Wi-Fiブリッジ「Sector Bridge 5」「Flex Bridge 5」を1月発売",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167812.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-24T22:00:00.000Z",
+      "summary": "ティーピーリンクジャパン株式会社（TP-Link）は、法人向けブランド「Omada」から、セントラルハブ「Sector Bridge 5」と長距離Wi-Fiブリッジ「Flex Bridge 5」を2027年1月に発売する。市場想定価格は前者が4万9900円、後者が4万4900円。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_d17170d3445f1d0d",
+      "title": "ニトリ、半固体モバイルバッテリー3タイプ発売。5000mAhで1990円から　ガジェットの新シリーズ「life+one」第1弾",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167808.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-24T21:30:00.000Z",
+      "summary": "株式会社ニトリは12月24日、ガジェットの新シリーズ「life+one」の展開を開始した。シリーズ第1弾は、燃えにくい半固体電池を採用したモバイルバッテリー3種類とケーブル、チャージャーを発売する。全国のニトリ店舗およびニトリネットで購入可能。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_72b6edf24dd675d2",
+      "title": "Rapid7、NVIDIAとの協業で「Metasploit Framework」にAIセキュリティテスト機能を追加",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167663.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-24T21:00:00.000Z",
+      "summary": "Rapid7は12月16日（現地時間）、NVIDIAとの協業により、ペネトレーションテスト用オープンソースソフトウェア「Metasploit Framework」（Metasploit）にAIセキュリティテスト機能を追加したと発表した。大規模言語モデル（LLM）の脆弱性を検査するオープンソースツール「NVIDIA garak」を統合し、既存のワークフローでAIサービスを特定し、対応するモデルやアプ…",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "インターネット",
+        "セキュリティ",
+        "生成AI",
+        "AI活用",
+        "情報モラル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_4b65c43b168d29b0",
@@ -1070,41 +1331,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_c7185bf08daa1ebe",
-      "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-23T22:00:00.000Z",
-      "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8154439950667d51",
-      "title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-23T22:00:00.000Z",
-      "summary": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 60
-    },
-    {
       "id": "item_d5b1633f0c895183",
       "title": "Synology、Microsoft Exchange Serverからの移行ツール「MailPlus Migration Assistant」発表",
       "url": "https://internet.watch.impress.co.jp/docs/news/2167476.html",
@@ -1210,59 +1436,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_fad62cf73744e088",
-      "title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-23T09:22:23.000Z",
-      "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "校務DX",
-        "GIGA"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e96b34298ac2e953",
-      "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-23T08:50:00.000Z",
-      "summary": "エディオンなんば本店で、人型ロボットが接客していた。エディオンはなぜ「売り物ではないロボット」を店舗に置いたのか。実際に見てきて、狙いを探った。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_65e559770cfc90d3",
-      "title": "インプレス、不正アクセスに関して続報。「Watch+」「インプレスID」にも影響",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2167414.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-23T08:27:16.000Z",
-      "summary": "株式会社インプレスは12月23日、不正アクセスによる個人情報漏えいの可能性について、第二報を発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_9a3d67228c8c534b",
       "title": "【無料配布】Python No.3 授業資料｜input()とint()【スライド36枚＋ワークシート】",
       "url": "https://note.com/jolly_avocet119/n/n0e4d54fe5d91",
@@ -1296,169 +1469,6 @@
       "tags": [
         "テクノロジー",
         "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_5278925f7a0275a2",
-      "title": "個人向けAI「Muse」、日本では何に使われている？　上位3つの用途は",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-23T07:33:44.000Z",
-      "summary": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_5e997e51a21822f9",
-      "title": "18階建て木造ビル「日本橋&forest」、外も中も木質感にあふれていた",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167367.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-23T07:32:17.000Z",
-      "summary": "三井不動産と竹中工務店は、18階建て木造ビル「日本橋本町三井ビルディング &forest」(以下、日本橋 &forest)の竣工内覧会を実施した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_0fd9226355236500",
-      "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ　freeeなど7社と連携",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-23T07:23:43.000Z",
-      "summary": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_19341228d17a2b4a",
-      "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-23T07:19:01.000Z",
-      "summary": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_7f7805bf97f7d1e9",
-      "title": "Meta、六本木でパーソナルAIエージェント「Muse」のポップアップイベント開催、12月27日まで　クッキーがもらえてグッズも当たる！　ストアで「1日を除いて首位を維持」の人気",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2167374.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-23T07:12:32.000Z",
-      "summary": "Metaは、パーソナルAIエージェント「Muse」の期間限定ポップアップイベント「Meet your Muse」を、12月23日～27日まで六本木ヒルズ アリーナ（東京都港区六本木6-10-1）で開催している。入場は無料で、開催時間は11時30分～20時。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_00883670891b8bcc",
-      "title": "Meta「Muse」日本で本格展開　TimeTree・freee・アソビュー!など連携",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167361.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-23T07:12:31.000Z",
-      "summary": "Metaは23日、パーソナルAIエージェント「Muse」の日本における利用動向や今後の展開について説明会を開催した。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e39db681659d6569",
-      "title": "「MapFan」の地図サイト30周年の節目を控え、新たな事業展開。新サイト「Commu-city」オープン　まずは“探してます”的な新サービスなどを提供",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2167299.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-23T05:11:13.000Z",
-      "summary": "ジオテクノロジーズ株式会社は12月23日、世の中のトレンドや街の新たな魅力に出会えるサービスやコンテンツを提供するサイト「Commu-city」をオープンした。同社が提供する「MapFan」の地図サイトが来年7月に30周年を迎えることを受け、「長年培ってきた独自のデジタル地図データの強みを活かした、発見・体験・つながりが得られるサイト」として展開するものだという。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_38084914182f025a",
-      "title": "Nakamichiのイヤホン・ヘッドセットがAmazonでセール　ENCノイズリダクション通話対応の片耳ヘッドセット「N3」は3580円",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2167144.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-23T02:30:00.000Z",
-      "summary": "Amazon.co.jpのNakamichiストアページでは現在、同社の完全ワイヤレスイヤホンがセール価格で販売中だ。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b95434d0ef62904e",
-      "title": "「Apple Watch」がAmazonでセール中！　ワークアウトや睡眠の記録などに対応。40mmが3万5400円、44mmが4万400円",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2167141.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-23T01:30:00.000Z",
-      "summary": "Amazon.co.jpのAppleストアページでは現在、同社のApple Watchがセール中だ。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_3641fd4e4c6901fd",
-      "title": "「重要なのは投稿の質」イーロン・マスク氏、Xからリポストや「いいね」の件数を非表示化することを示唆？【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167135.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-23T01:29:08.000Z",
-      "summary": "Xのタイムラインから返信、リポスト、「いいね」の件数すべてを非表示する可能性も示唆される内容をイーロン・マスク氏がポストし、界隈に動揺が走っている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
       ],
       "priority_score": 50
     },
