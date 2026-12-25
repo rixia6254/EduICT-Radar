@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:59:13.213Z",
+  "generated_at": "2026-12-25T16:24:04.064Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-25T09:59:03.571Z",
+      "published_at": "2026-12-25T16:23:53.927Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-25T09:59:03.571Z",
+      "published_at": "2026-12-25T16:23:53.927Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-25T09:59:03.571Z",
+      "published_at": "2026-12-25T16:23:53.927Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,38 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_dd52b91c5b20878b",
+      "title": "手軽にホームシアターを楽しむ、Ankerのプロジェクター「Nebula」シリーズがAmazonでセール中　角度を調整可能なフリップ式スピーカー搭載「Nebula P1i」が4万4990円など",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2167515.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-25T11:45:00.000Z",
+      "summary": "Amazon.co.jpのAnkerストアページでは同社のプロジェクター「Nebula」シリーズのセールが行われている。OSに「Google TV」を搭載し、Netflixなどの視聴が可能だ。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_3133fb1663426110",
+      "title": "日本郵便とサカイ引越センター、単身者向け引越しパックを共同展開",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168259.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-25T10:08:35.000Z",
+      "summary": "日本郵便とサカイ引越センターは、両社の全国ネットワークや車両・拠点などの物流資産を相互に活用する業務提携に合意したと発表した。引越・配送領域で新サービスの提供や業務効率化に取り組む。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_8862037075e76b87",
@@ -1276,22 +1308,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_e8e4007851826257",
-      "title": "SpaceX、ウクライナでのStarlink通信制限について説明　軍事利用は「契約対象外」",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167627.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-24T03:32:01.000Z",
-      "summary": "SpaceXは、ウクライナにおけるStarlinkおよびStarshieldの運用について声明を発表した。2026年10月に実施した通信速度制限について、米国政府との契約に含まれないドローンでの軍事利用を防ぐための措置だったと説明している",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_8b2c8bd617f05f2b",
       "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
@@ -1357,26 +1373,6 @@
         "インターネット",
         "セキュリティ",
         "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_07af2e3a503e31bb",
-      "title": "英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】",
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-24T02:41:50.000Z",
-      "summary": "供述書作成を支援する警察向けのAIツールが、節約できる作成時間よりも誤りをチェックする時間がかかるとして、英国で採用が見送られたことが明らかになった。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "インターネット",
-        "セキュリティ",
-        "生成AI",
-        "AI活用",
-        "教材",
-        "ツール"
       ],
       "priority_score": 50
     },
