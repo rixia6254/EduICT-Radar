@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:24:04.064Z",
+  "generated_at": "2026-12-26T00:46:37.467Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-25T16:23:53.927Z",
+      "published_at": "2026-12-26T00:46:28.395Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-25T16:23:53.927Z",
+      "published_at": "2026-12-26T00:46:28.395Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-25T16:23:53.927Z",
+      "published_at": "2026-12-26T00:46:28.395Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,78 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_61331b2ad16cc9e7",
+      "title": "【小寺信良のくらしDX】個人情報大漏えいの2026年。情報社会に暮らす私たちにできること",
+      "url": "https://www.watch.impress.co.jp/docs/series/kodera/2167659.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-26T00:15:00.000Z",
+      "summary": "そろそろ今年を総括する時期に入ってきた。もし筆者が「今年の漢字」を選定できるとしたら、「漏」じゃなかったかと思う。それだけ個人情報漏えいが、もはや他人ごとではなくなった年だった。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_20c7587e37685c1c",
+      "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-25T23:00:00.000Z",
+      "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c97177cda5f781bf",
+      "title": "デジタル庁、暗号安全性向上へ「PQC」移行推進　次世代マイナカードは計画通りに",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168345.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-25T23:00:00.000Z",
+      "summary": "デジタル庁は25日、「暗号安全確保・PQC移行タスクフォース」を庁内に設置し、同庁のシステムなどのPQC移行に関する対策を検討することを決め、第1回会合を開催した。政府情報システム、ガバメントクラウドなどに加え、マイナンバーカードについても検討課題とし、次世代暗号への早期移行を推進していくことを目指す。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "校務DX",
+        "GIGA",
+        "行政",
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_9eb54add9b7a3bcc",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-25T22:00:00.000Z",
+      "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_dd52b91c5b20878b",
@@ -1272,42 +1344,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_8eccc5124e9ed241",
-      "title": "Notta、サービス停止から復旧　有料ユーザーに7日間の延長補償",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167699.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-24T05:33:29.000Z",
-      "summary": "AIボイスレコーダーなどを展開するNottaは、12月に発生したサービス停止について、調査の進捗やセキュリティ対策、利用者への補償内容を発表した。同社ではシステムに対する外部からの攻撃を検知したため12月20日からサービスを一時停止したしていたが、主要サービスは22日5時24分に復旧。現時点で、録音や画面録画、文字起こしデータへの影響や外部への漏えいは確認されていないという。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_91f61dbd5a51cf3f",
-      "title": "ドスパラ、727万人超の情報漏えいのおそれ　じゃんぱらも78万件",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167689.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-24T05:17:03.000Z",
-      "summary": "「ドスパラ」を運営するサードウェーブは23日、外部からの不正アクセスにより、727万5,328件の個人情報が漏えいした可能性があると発表した。同日、じゃんぱらも業務委託先を経由した不正アクセスにより、780,673件の個人情報が漏えいしたと発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_8b2c8bd617f05f2b",
       "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
@@ -1426,43 +1462,6 @@
         "AI",
         "LLM",
         "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_521febcbde6206ca",
-      "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-24T00:30:00.000Z",
-      "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_c6fed285e46e0253",
-      "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-24T00:23:21.000Z",
-      "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
