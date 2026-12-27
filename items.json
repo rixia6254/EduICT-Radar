@@ -1,14 +1,31 @@
 {
-  "generated_at": "2026-12-26T15:36:48.390Z",
+  "generated_at": "2026-12-27T00:16:32.154Z",
   "total": 103,
   "items": [
+    {
+      "id": "item_bd1951ae70f98dac",
+      "title": "サイトマップはこちら",
+      "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-27T00:16:21.709Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度"
+      ],
+      "priority_score": 50
+    },
     {
       "id": "item_5a2c7864b68dcd43",
       "title": "過去の文部科学省ホームページ（※国立国会図書館ホームページへリンク）",
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-26T15:36:39.588Z",
+      "published_at": "2026-12-27T00:16:21.709Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +43,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-26T15:36:39.587Z",
+      "published_at": "2026-12-27T00:16:21.708Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -39,19 +56,88 @@
       "priority_score": 60
     },
     {
-      "id": "item_bd1951ae70f98dac",
-      "title": "サイトマップはこちら",
-      "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-26T15:36:39.587Z",
-      "summary": "",
+      "id": "item_cdf6a80bb2d3497a",
+      "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-26T23:00:00.000Z",
+      "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
       "starred": false,
-      "category": "admin",
+      "category": "tools",
       "tags": [
-        "行政",
-        "文科省",
-        "制度"
+        "生成AI",
+        "AI",
+        "LLM",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_1d7aab7addd3a751",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-26T23:00:00.000Z",
+      "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_d66a7d07b6b0b138",
+      "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-26T23:00:00.000Z",
+      "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_04d0f0b08ee08371",
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-26T23:00:00.000Z",
+      "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_8d3d7bd00f36a51c",
+      "title": "1月2日から「Appleの初売り」　ダルマの新AirTagや6色のケース“ガチャ”",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168292.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-26T22:00:00.000Z",
+      "summary": "アップルは、2027年1月2日から「Appleの初売り」を開始する。対象製品を購入すると、最大48,000円のApple Gift Cardをプレゼントするほか、対象のiPhone購入者には先着11万5,000名限定で2027年デザインの「Daruma」AirTagを配布する。期間は5日まで。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
       ],
       "priority_score": 50
     },
@@ -1328,22 +1414,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_7bc2da4e35420ee0",
-      "title": "エレコム、タフなアウトドア向け大容量モバイルバッテリー",
-      "url": "https://www.watch.impress.co.jp/docs/news/2167670.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-24T07:07:57.000Z",
-      "summary": "エレコムは、アウトドアギアブランド「NESTOUT」(ネストアウト)の新製品として、防水・防塵・耐衝撃性能を備えた大容量モバイルバッテリーを12月下旬から順次発売する。直販価格はB-N90が19,800円、B-N180が27,800円、B-N270が32,800円。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_8b2c8bd617f05f2b",
       "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
@@ -1379,23 +1449,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_19cdb7d2ad8b8717",
-      "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-24T03:04:00.000Z",
-      "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_82fca4eb6be157a5",
       "title": "「お名前.com レンタルサーバー」不正アクセスによりサービス一時停止。20日に復旧した直後",
       "url": "https://internet.watch.impress.co.jp/docs/news/2167606.html",
@@ -1409,59 +1462,6 @@
         "インターネット",
         "セキュリティ",
         "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_7ef68f8713e530d9",
-      "title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-24T01:53:17.000Z",
-      "summary": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b2efc75028a3a400",
-      "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-24T01:51:08.000Z",
-      "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8a4c1f504c78341f",
-      "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-24T00:40:42.000Z",
-      "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
       ],
       "priority_score": 50
     },
