@@ -1,32 +1,14 @@
 {
-  "generated_at": "2026-12-27T09:55:41.157Z",
+  "generated_at": "2026-12-27T15:58:40.776Z",
   "total": 103,
   "items": [
-    {
-      "id": "item_21f8651de3f2baea",
-      "title": "文部科学省ホームページトップはこちら",
-      "url": "https://www.mext.go.jp/",
-      "source_id": "mext",
-      "source_name": "文部科学省",
-      "published_at": "2026-12-27T09:55:32.516Z",
-      "summary": "",
-      "starred": false,
-      "category": "admin",
-      "tags": [
-        "行政",
-        "文科省",
-        "制度",
-        "教育ニュース"
-      ],
-      "priority_score": 60
-    },
     {
       "id": "item_bd1951ae70f98dac",
       "title": "サイトマップはこちら",
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-27T09:55:32.516Z",
+      "published_at": "2026-12-27T15:58:30.319Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +25,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-27T09:55:32.516Z",
+      "published_at": "2026-12-27T15:58:30.319Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +36,43 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_21f8651de3f2baea",
+      "title": "文部科学省ホームページトップはこちら",
+      "url": "https://www.mext.go.jp/",
+      "source_id": "mext",
+      "source_name": "文部科学省",
+      "published_at": "2026-12-27T15:58:30.318Z",
+      "summary": "",
+      "starred": false,
+      "category": "admin",
+      "tags": [
+        "行政",
+        "文科省",
+        "制度",
+        "教育ニュース"
+      ],
+      "priority_score": 60
+    },
+    {
+      "id": "item_c152b0db17172793",
+      "title": "お父さん、ログインできない！？（3/4） ── パスキーとスマホの置き忘れ【英語会話・対訳つき】",
+      "url": "https://note.com/plum_tree/n/n1c70f5b8667c",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-12-27T13:06:11.000Z",
+      "summary": "前回、ケンタさんから「もうパスワードをやめてパスキーを使ってみたら？」とすすめられ、さっそくスマホでパスキーを設定したお父さん。これでログインの悩みからは解放されたはず……と思いきや、今度は会社のパソコンの前で頭を抱えているようです。 ※この記事は「お父さん、ログインできない！？（1/4） ── 複雑さと記憶の限界」および「（2/4） ── パスワードマネージャーと同期の落とし穴」の続編です。単独…",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_014513020915315b",
@@ -1789,25 +1808,6 @@
         "教育ニュース"
       ],
       "priority_score": 50
-    },
-    {
-      "id": "item_d12ab3efcdcababb",
-      "title": "学校のプログラミング（Scratch）と、声でPythonを書くロボットは何が違うのか（アラクネをつくる4）",
-      "url": "https://note.com/algoi_zero/n/nc54daf529ec9",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-12-06T12:01:23.000Z",
-      "summary": "「学校でもプログラミングを習っているんですけど、これとは違うんですか？」 アラクネを紹介するときに、いちばんきちんと答えを用意しておきたかったのが、この質問です。HPの「よくある質問」にも入れています。今日はその答えを、少し長めに書いてみます。 続きをみる",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材",
-        "ツール",
-        "教育ニュース"
-      ],
-      "priority_score": 60
     }
   ],
   "clips": []
