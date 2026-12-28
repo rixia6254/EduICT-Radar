@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:58:35.604Z",
+  "generated_at": "2026-12-28T19:55:14.379Z",
   "total": 103,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-28T10:58:25.272Z",
+      "published_at": "2026-12-28T19:55:03.136Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-28T10:58:25.272Z",
+      "published_at": "2026-12-28T19:55:03.136Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-28T10:58:25.272Z",
+      "published_at": "2026-12-28T19:55:03.136Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,26 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_670543cd8546c2ea",
+      "title": "LINE MUSICに不正アクセス　“使っていない人”も被害",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168675.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-28T12:30:26.000Z",
+      "summary": "LINEヤフーは28日、音楽配信サービス「LINE MUSIC」のWeb版アプリに対する不正ログインが発生し、12月13〜14日にかけて一部ユーザーの情報が第三者に閲覧された可能性があると発表した。影響を受けたユーザー数は日本で約1,200人、国外で約14,000人。",
+      "starred": false,
+      "category": "security",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "セキュリティ",
+        "情報モラル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_5e0c6172216d3945",
@@ -1351,28 +1371,6 @@
         "デジタル",
         "セキュリティ",
         "情報モラル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_e60363f31d87ad62",
-      "title": "マイナポータルで個人情報漏えいの可能性、約30万人の住所など　一部マイナンバーも",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168095.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-25T05:04:49.000Z",
-      "summary": "デジタル庁は25日、「マイナポータル」を利用した電子申請システムと法人設立等ワンストップサービスにおいて、外部からの不正アクセスがあり、個人情報の一部が外部に漏えいした可能性があると発表した。漏えいの可能性がある対象は約30万人で、住所などのほか、一部はマイナンバーや口座番号も含んでいる。",
-      "starred": false,
-      "category": "dx",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "校務DX",
-        "GIGA",
-        "セキュリティ",
-        "情報モラル",
-        "行政",
-        "文科省"
       ],
       "priority_score": 50
     },
