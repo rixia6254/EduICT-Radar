@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T19:55:14.379Z",
-  "total": 103,
+  "generated_at": "2026-12-29T03:21:41.570Z",
+  "total": 102,
   "items": [
     {
       "id": "item_21f8651de3f2baea",
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-28T19:55:03.136Z",
+      "published_at": "2026-12-29T03:21:32.678Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-28T19:55:03.136Z",
+      "published_at": "2026-12-29T03:21:32.678Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2026-12-28T19:55:03.136Z",
+      "published_at": "2026-12-29T03:21:32.678Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,230 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_a3c20c41484a1917",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-29T02:54:02.000Z",
+      "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM",
+        "AI活用",
+        "校務DX",
+        "GIGA",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_3f3bc2b6b1975f84",
+      "title": "マイナポータル、年末年始は計画停止　1月4日朝まで",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168695.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-29T01:37:25.000Z",
+      "summary": "デジタル庁は、年末年始に「マイナポータル」と関連サービスを計画停止する。停止期間は、12月29日午前0時頃から2027年1月4日午前8時30分頃。年末年始のメンテナンスに伴うもの。",
+      "starred": false,
+      "category": "dx",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "校務DX",
+        "GIGA",
+        "行政",
+        "文科省"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_4c4a9bec22f4bedc",
+      "title": "パーソナルAIの到来と、13年ぶりのGTA【私の2026】",
+      "url": "https://www.watch.impress.co.jp/docs/topic/2168502.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-29T01:00:00.000Z",
+      "summary": "【私の2026】編集部員が2026年に使って気に入ったモノ・サービスなどを紹介します。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_7d0e526ed0d57b3c",
+      "title": "【レビュー】ついにARグラスが独立デバイスに?　Android XR搭載「XREAL AURA」を使ってみた",
+      "url": "https://www.watch.impress.co.jp/docs/review/review/2167782.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-29T00:30:00.000Z",
+      "summary": "メガネのようにかけるだけで目の前に大画面が広がるARグラスは、これまで「スマートフォンやPCの画面を大きく映す外部モニター」として使われるのが一般的でした。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_8e6b9c953a7405e8",
+      "title": "大晦日の終夜運転を実施しない鉄道も　首都圏・関西の年越し運行26-27年",
+      "url": "https://www.watch.impress.co.jp/docs/topic/2167844.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "summary": "大晦日から元旦にかけての終夜運転実施の有無は鉄道会社により異なります。実施するJR東日本の電車で乗換駅までは来たものの、そこからの私鉄が動いていなかったということにならないよう、あらかじめチェックしてお出かけしましょう。例えば、東京メトロ、都営地下鉄、小田急、京急などは終夜運転を実施しません。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "テクノロジー",
+        "デジタル"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_93a2626a8b8bbb2c",
+      "title": "「TDXラジオ」Teacher’s ［Shift］File.299  敬和学園高等学校 教務主任 青栁 希望 先生（前編）",
+      "url": "https://ict-enews.net/movie/29tdxradio-4/",
+      "source_id": "ict_edu_news",
+      "source_name": "ICT教育ニュース",
+      "published_at": "2026-12-28T23:00:36.000Z",
+      "summary": "TDXラジオは28日、教育ICTを活用した「新しい学び」と「先生の働き方改革」を応援するTeacher’s ［Shift］ File.299「敬和学園高等学校 教務主任 青栁 希望 […]",
+      "starred": false,
+      "category": "edu_news",
+      "tags": [
+        "教育ニュース",
+        "ICT"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_c9278811e2bca45a",
+      "title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-28T23:00:00.000Z",
+      "summary": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_17345b9c1e78e1b9",
+      "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-28T23:00:00.000Z",
+      "summary": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_50d7222a6e2f4bf4",
+      "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-28T23:00:00.000Z",
+      "summary": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_a267c13400ccc1f2",
+      "title": "SBI新生銀行、アプリ復活は27年1月下旬以降に",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168679.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2026-12-28T23:00:00.000Z",
+      "summary": "SBI新生銀行は28日、12月18日から一時停止している「SBI新生銀行アプリ」の再開見通しを2027年1月下旬以降と発表した。「安全性の確認に時間を要する」としており、利用者にはインターネットバンキング「パワーダイレクト」での手続きを呼びかけている。",
+      "starred": false,
+      "category": "tools",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "教材",
+        "ツール"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_72ab5c93a93075e6",
+      "title": "ダイキン「問い合わせ仕分け」に限界　年間4000件をオラクルのAIでどうさばく？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+      "source_id": "itmedia_ai",
+      "source_name": "ITmedia AI+",
+      "published_at": "2026-12-28T22:00:00.000Z",
+      "summary": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "生成AI",
+        "AI",
+        "LLM"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_d0357a3feb12d142",
+      "title": "ニトリのボタン1つで調理できる「スリム調理ポット」ラインアップ拡大の記事に注目が集まる【アクセスランキング】",
+      "url": "https://internet.watch.impress.co.jp/docs/news/ranking/2167472.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-28T21:55:00.000Z",
+      "summary": "前週に閲覧数の多かった記事を、カテゴリーごとに上位5位までレポートします。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
+    },
+    {
+      "id": "item_0f521daee8b13d5d",
+      "title": "【注目記事】Wi-Fiより10倍速い!? 筆者の好きな「有線LAN」を移住先の10LDK住宅に構築しました",
+      "url": "https://internet.watch.impress.co.jp/docs/readitnow/2168278.html",
+      "source_id": "internet_watch",
+      "source_name": "INTERNET Watch",
+      "published_at": "2026-12-28T21:00:00.000Z",
+      "summary": "「今すぐ読みたい注目記事」コーナーでは、過去に掲載した記事の中から、「今読んでほしい記事」を再紹介しています。記事内容は掲載当時のもので、最新の状況とは異なる場合もあります。",
+      "starred": false,
+      "category": "tech",
+      "tags": [
+        "インターネット",
+        "セキュリティ"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_670543cd8546c2ea",
@@ -619,42 +843,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_6a7c29c327a3a38e",
-      "title": "RGS、質問アプリ「Rakumon【塾・学校・予備校向けプラン】」を松陰塾 鶴見末吉校が導入",
-      "url": "https://ict-enews.net/2026/12/28rgs/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-28T01:03:04.000Z",
-      "summary": "RGSは24日、子会社のラクモンが提供する「Rakumon【塾・学校・予備校向けプラン】」を、松陰塾 鶴見末吉校が導入したことを発表した。 同塾は、大学受験に向けた専門的な質問にも […]",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "教育ニュース",
-        "ICT",
-        "共通テスト",
-        "入試",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_3090ee0eba0ca6fb",
-      "title": "「東京カメラ部10選U-22フォトコンテスト2026」の受賞作品が決定",
-      "url": "https://ict-enews.net/2026/12/28nikon/",
-      "source_id": "ict_edu_news",
-      "source_name": "ICT教育ニュース",
-      "published_at": "2026-12-28T01:02:55.000Z",
-      "summary": "ニコンの子会社であるニコンイメージングジャパンは23日、「東京カメラ部」とのタイアップ企画として開催した「東京カメラ部10選U-22フォトコンテスト2026」で、応募総数1万263 […]",
-      "starred": false,
-      "category": "edu_news",
-      "tags": [
-        "教育ニュース",
-        "ICT"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_d5a04e5ee1f14978",
       "title": "全自動ごみ箱からガンプラ熱再燃まで【私の2026】",
       "url": "https://www.watch.impress.co.jp/docs/topic/2168275.html",
@@ -951,41 +1139,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_0928c24105f4c9b6",
-      "title": "AI主要3社が2026年に発表したモデルを振り返る　「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-27T22:00:00.000Z",
-      "summary": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "AI活用"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_94452fe6213ec2da",
-      "title": "その技術、実は問題だらけ？　情シス、エンジニアを騒がせた2026年のIT論争",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-27T22:00:00.000Z",
-      "summary": "AIがコードを書く時代になっても、悩みは尽きない。長年の定番技術にもツッコミが入り、昔のCPUが再び話題になるなど、2026年のIT業界は何かと騒がしかった。今回は「金曜Black★ピット」の人気記事10本で、そんな1年を振り返ってみよう。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_3d55b6998c3c1ff1",
       "title": "「やじうまWatch」が伝えた“サ終”ネタで2026年を振り返る……jigブラウザ、Yahoo!きっず、uploader.jp、ベッコアメなど全32記事 - INTERNET Watch",
       "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2165559.html",
@@ -1101,59 +1254,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_cdf6a80bb2d3497a",
-      "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-26T23:00:00.000Z",
-      "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
-      "starred": false,
-      "category": "tools",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM",
-        "教材",
-        "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_1d7aab7addd3a751",
-      "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-26T23:00:00.000Z",
-      "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_d66a7d07b6b0b138",
-      "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
-      "source_id": "itmedia_ai",
-      "source_name": "ITmedia AI+",
-      "published_at": "2026-12-26T23:00:00.000Z",
-      "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
-      "starred": false,
-      "category": "ai",
-      "tags": [
-        "生成AI",
-        "AI",
-        "LLM"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_8d3d7bd00f36a51c",
       "title": "1月2日から「Appleの初売り」　ダルマの新AirTagや6色のケース“ガチャ”",
       "url": "https://www.watch.impress.co.jp/docs/news/2168292.html",
@@ -1240,54 +1340,6 @@
       "priority_score": 50
     },
     {
-      "id": "item_3133fb1663426110",
-      "title": "日本郵便とサカイ引越センター、単身者向け引越しパックを共同展開",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168259.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-25T10:08:35.000Z",
-      "summary": "日本郵便とサカイ引越センターは、両社の全国ネットワークや車両・拠点などの物流資産を相互に活用する業務提携に合意したと発表した。引越・配送領域で新サービスの提供や業務効率化に取り組む。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_8862037075e76b87",
-      "title": "JT、Ploom用たばこスティック全銘柄をアップグレード",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168226.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-25T08:57:06.000Z",
-      "summary": "JTは、「Ploom」用たばこスティック「エボ」「メビウス」「キャメル」の全銘柄をリニューアルし、27年1月下旬から順次発売する。価格の変更はなく、エボが620円、メビウスが590円、キャメルが570円。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_256fd652a95e2f60",
-      "title": "KDDI、「INFOBAR ZERO」発売　通話・SMS特化の“ダムフォン”",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168154.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-25T08:25:18.000Z",
-      "summary": "KDDIは、通話やSMSなどのシンプルな機能に特化した携帯電話「INFOBAR ZERO」を12月25日に発売した。価格は32,780円。欧米の若い世代に注目されている“ダムフォン”スタイルで、今後は海外展開も検討する。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_bd859e5f7b05510e",
       "title": "「OCN」が30周年、ユーザー向けに最大3000ポイントのdポイントが当たるキャンペーンも実施",
       "url": "https://internet.watch.impress.co.jp/docs/news/2168199.html",
@@ -1325,22 +1377,6 @@
       "priority_score": 60
     },
     {
-      "id": "item_b49cb33bd6c8cb8f",
-      "title": "伊丹空港“千里川土手”豊中つばさ公園、3月全面開園　飛行機を真下から見られる",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168110.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-25T06:00:00.000Z",
-      "summary": "豊中市は、大阪国際空港(伊丹空港)南側の豊中つばさ公園「ma-zika」を、3月20日13時に全面開園する。飛行機撮影の聖地として知られる「千里川土手」の使用範囲も一部拡大し、公園から直接行き来できるようにする。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "テクノロジー",
-        "デジタル"
-      ],
-      "priority_score": 50
-    },
-    {
       "id": "item_7d752e0bc94b9011",
       "title": "実質月額5000円以下（税込）で我が家を10ギガ回線に!!　いざという時にバックアップ回線も使える「auひかりプラス by BIGLOBE」導入レポート[Sponsored]",
       "url": "https://internet.watch.impress.co.jp/docs/topic/teleworkgoods_sp/2164076.html",
@@ -1353,24 +1389,6 @@
       "tags": [
         "インターネット",
         "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_b0050d3666d26d93",
-      "title": "セカンドストリートで5.4万件の情報漏洩　カード番号・セキュリティコードも",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168078.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-25T05:12:16.000Z",
-      "summary": "セカンドリテイリングは25日、「セカンドストリート」公式サイトへの不正アクセスにより、ECサイト利用者のクレジットカード情報や個人情報54,059件が漏えいしたと発表した。対象者にはクレジットカードの再発行を求めており、再発行費用は同社が負担する。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
@@ -1442,38 +1460,6 @@
         "セキュリティ",
         "校務DX",
         "GIGA"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_9f118d1938e60a71",
-      "title": "日本のインターネットの発展を牽引してきたWIDEプロジェクトの40周年記念書「俺たちのインターネットをすべての人へ」、インプレスが発売",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2167967.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-25T02:40:29.000Z",
-      "summary": "株式会社インプレスは12月25日、産学連携研究組織「WIDEプロジェクト」の40周年記念書となる「俺たちのインターネットをすべての人へ WIDEプロジェクト40年の挑戦とAI前提社会への展望」（編者：WIDEプロジェクト）を発売した。小売希望価格（税別）は、電子書籍版が2800円、印刷書籍版（B5判／322ページ）が3800円。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_43ad97be653c18e3",
-      "title": "Amazonで最大75％OFFの「Kindle本 年末年始セール」、最新AI関連書も対象　人工超知能がたらす変化を解説した「知能爆発」は1375円",
-      "url": "https://internet.watch.impress.co.jp/docs/shopping/2167917.html",
-      "source_id": "internet_watch",
-      "source_name": "INTERNET Watch",
-      "published_at": "2026-12-25T02:30:00.000Z",
-      "summary": "Amazon.co.jpのKindleストアでは、1月7日までの期間限定で「最大75％OFF Kindle本 年末年始セール」が開催中。5万冊以上の電子書籍が最大75％OFFで販売中で、AI関連書も多数ラインアップされている。",
-      "starred": false,
-      "category": "tech",
-      "tags": [
-        "インターネット",
-        "セキュリティ"
       ],
       "priority_score": 50
     },
