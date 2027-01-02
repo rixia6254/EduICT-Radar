@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:59:37.844Z",
+  "generated_at": "2027-01-02T16:04:24.754Z",
   "total": 102,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.mext.go.jp/",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2027-01-02T09:59:28.136Z",
+      "published_at": "2027-01-02T16:04:16.289Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -26,7 +26,7 @@
       "url": "https://www.mext.go.jp/sitemap/sitemap.htm",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2027-01-02T09:59:28.136Z",
+      "published_at": "2027-01-02T16:04:16.289Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -43,7 +43,7 @@
       "url": "https://warp.ndl.go.jp/waid/3475",
       "source_id": "mext",
       "source_name": "文部科学省",
-      "published_at": "2027-01-02T09:59:28.136Z",
+      "published_at": "2027-01-02T16:04:16.289Z",
       "summary": "",
       "starred": false,
       "category": "admin",
@@ -54,6 +54,24 @@
         "教育ニュース"
       ],
       "priority_score": 60
+    },
+    {
+      "id": "item_015829ff59cf40cf",
+      "title": "アンソロピック、Claudeのチャットタイトルなどを第三者に誤送信",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168857.html",
+      "source_id": "impress_watch",
+      "source_name": "Impress Watch",
+      "published_at": "2027-01-02T11:52:58.000Z",
+      "summary": "Anthropicは31日(米国時間)、Claudeにおけるチャットのタイトルや位置情報を、不正検知・防止ベンダーのSiftに対し、意図せず提供していたと発表した。",
+      "starred": false,
+      "category": "ai",
+      "tags": [
+        "テクノロジー",
+        "デジタル",
+        "生成AI",
+        "AI活用"
+      ],
+      "priority_score": 50
     },
     {
       "id": "item_2b85c0fb3224c1a2",
@@ -395,6 +413,27 @@
         "デジタル"
       ],
       "priority_score": 50
+    },
+    {
+      "id": "item_c84a178915d14fb2",
+      "title": "【2027年共通テスト対策】情報Ⅰの出題内容・出題範囲を総まとめ！ 4分野の重要項目と勉強法",
+      "url": "https://note.com/deepphoenix1/n/nfb82ac169c4f",
+      "source_id": "note_joho1",
+      "source_name": "note（情報科教員）",
+      "published_at": "2026-12-31T06:09:48.000Z",
+      "summary": "大学入学共通テストでは、2025年から「情報Ⅰ」が出題されています。 情報Ⅰというとプログラミングを思い浮かべる人も多いと思いますが、実際には情報セキュリティ、情報デザイン、ネットワーク、データ分析なども含まれる科目です。 続きをみる",
+      "starred": false,
+      "category": "exam",
+      "tags": [
+        "授業実践",
+        "情報Ⅰ",
+        "教材",
+        "共通テスト",
+        "入試",
+        "セキュリティ",
+        "情報モラル"
+      ],
+      "priority_score": 80
     },
     {
       "id": "item_3f805eef497cdad1",
@@ -1015,24 +1054,6 @@
         "情報モラル",
         "教材",
         "ツール"
-      ],
-      "priority_score": 50
-    },
-    {
-      "id": "item_5e0c6172216d3945",
-      "title": "イオンネットスーパー、不正アクセスでサービス停止　再開未定",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168666.html",
-      "source_id": "impress_watch",
-      "source_name": "Impress Watch",
-      "published_at": "2026-12-28T10:13:48.000Z",
-      "summary": "イオンリテールは28日、ネットスーパーの「おうちでイオン イオンネットスーパー」において第三者による不正アクセスを確認し、サイトを一時停止していると発表した。影響範囲は現在調査中としている。",
-      "starred": false,
-      "category": "security",
-      "tags": [
-        "テクノロジー",
-        "デジタル",
-        "セキュリティ",
-        "情報モラル"
       ],
       "priority_score": 50
     },
@@ -1785,25 +1806,6 @@
         "入試"
       ],
       "priority_score": 60
-    },
-    {
-      "id": "item_fe18e8777acc6cd7",
-      "title": "【零度の実戦演習】共通テスト「情報I」プログラミング",
-      "url": "https://note.com/view_from0/n/nd83f9296cef2",
-      "source_id": "note_joho1",
-      "source_name": "note（情報科教員）",
-      "published_at": "2026-12-12T11:37:33.000Z",
-      "summary": "以前の記事で、私はこう書いた。 「市販の予想問題集は、重箱の隅の知識と雑な誘導で受験生の思考力を破壊する偽物だ」 続きをみる",
-      "starred": false,
-      "category": "exam",
-      "tags": [
-        "授業実践",
-        "情報Ⅰ",
-        "教材",
-        "共通テスト",
-        "入試"
-      ],
-      "priority_score": 80
     }
   ],
   "clips": []
